@@ -1,7 +1,7 @@
 {
   "source": "https://aiprice.club/",
   "license": "CC BY 4.0，转载请注明来源 AI价网（aiprice.club）并附 https://aiprice.club/ 链接",
-  "updated_at": "2026-12-01T11:36:40+08:00",
+  "updated_at": "2026-12-01T15:36:48+08:00",
   "count": 18,
   "fields": [
     "date",
@@ -35,27 +35,27 @@
       "date": "2026-12-01",
       "plan": "GPT Pro 100 (GPT Pro 5x)",
       "url": "https://aiprice.club/official-price/gpt-pro-100",
-      "us_price": "$100.00（约 ¥666）",
-      "cheapest_region": "墨西哥官网 MX$1,700.00（约 ¥577）",
-      "cheapest_cny": 577,
+      "us_price": "$100.00（约 ¥667）",
+      "cheapest_region": "墨西哥官网 MX$1,700.00（约 ¥576）",
+      "cheapest_cny": 576,
       "regions": 233
     },
     {
       "date": "2026-12-01",
       "plan": "GPT Pro 200 (GPT Pro 20x)",
       "url": "https://aiprice.club/official-price/gpt-pro-200",
-      "us_price": "$200.00（约 ¥1333）",
-      "cheapest_region": "菲律宾官网 ₱9,990.00（约 ¥1043）",
-      "cheapest_cny": 1043,
+      "us_price": "$200.00（约 ¥1334）",
+      "cheapest_region": "菲律宾官网 ₱9,990.00（约 ¥1045）",
+      "cheapest_cny": 1045,
       "regions": 233
     },
     {
       "date": "2026-12-01",
       "plan": "GPT Pro 500",
       "url": "https://aiprice.club/official-price/gpt-pro-500",
-      "us_price": "$500.00（约 ¥3332）",
-      "cheapest_region": "墨西哥官网 MX$8,500.00（约 ¥2885）",
-      "cheapest_cny": 2885,
+      "us_price": "$500.00（约 ¥3334）",
+      "cheapest_region": "墨西哥官网 MX$8,500.00（约 ¥2878）",
+      "cheapest_cny": 2878,
       "regions": 233
     },
     {
@@ -71,18 +71,18 @@
       "date": "2026-12-01",
       "plan": "Claude Max 5x (Max $100)",
       "url": "https://aiprice.club/official-price/claude-max-5x",
-      "us_price": "$100.00（约 ¥666）",
-      "cheapest_region": "加拿大官网 CA$140.00（约 ¥655）",
-      "cheapest_cny": 655,
+      "us_price": "$100.00（约 ¥667）",
+      "cheapest_region": "加拿大官网 CA$140.00（约 ¥654）",
+      "cheapest_cny": 654,
       "regions": 237
     },
     {
       "date": "2026-12-01",
       "plan": "Claude Max 20x (Ultra)",
       "url": "https://aiprice.club/official-price/claude-max-20x",
-      "us_price": "$200.00（约 ¥1333）",
-      "cheapest_region": "加拿大官网 CA$280.00（约 ¥1309）",
-      "cheapest_cny": 1309,
+      "us_price": "$200.00（约 ¥1334）",
+      "cheapest_region": "加拿大官网 CA$280.00（约 ¥1308）",
+      "cheapest_cny": 1308,
       "regions": 237
     },
     {
@@ -143,7 +143,7 @@
       "date": "2026-12-01",
       "plan": "Grok Super",
       "url": "https://aiprice.club/official-price/grok-super",
-      "us_price": "$100.00（约 ¥666）",
+      "us_price": "$100.00（约 ¥667）",
       "cheapest_region": "巴基斯坦 App Store Rs 24,900.00（约 ¥600）",
       "cheapest_cny": 600,
       "regions": 160
@@ -152,9 +152,9 @@
       "date": "2026-12-01",
       "plan": "Grok Ultra",
       "url": "https://aiprice.club/official-price/grok-ultra",
-      "us_price": "$200.00（约 ¥1333）",
-      "cheapest_region": "美国官网 $200.00（约 ¥1333）",
-      "cheapest_cny": 1333,
+      "us_price": "$200.00（约 ¥1334）",
+      "cheapest_region": "美国官网 $200.00（约 ¥1334）",
+      "cheapest_cny": 1334,
       "regions": 1
     },
     {
