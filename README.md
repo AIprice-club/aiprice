@@ -1,79 +1,111 @@
-# AI价网：卡网比价与 AI 价格比较数据
+<div align="center">
+  <a href="https://aiprice.club/"><img src="assets/logo.svg" width="88" height="88" alt="AI价网"></a>
+  <h1>AI价网 · 卡网比价与 AI 订阅价格数据</h1>
+  <p>把 1,948 家卡网店铺的 ChatGPT、Claude、Gemini、Grok 报价，和官方订阅在 247 个国家和地区的价格放在一起比。</p>
+  <p>
+  <a href="https://aiprice.club/"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-aiprice.club-15803d" alt="AI价网"></a>
+  <a href="https://github.com/AIprice-club/aiprice/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/AIprice-club/aiprice/update.yml?label=%E6%AF%8F%E6%97%A5%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0" alt="每日自动更新"></a>
+  <a href="#开放数据"><img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E8%AE%B8%E5%8F%AF-CC%20BY%204.0-2563eb" alt="数据许可 CC BY 4.0"></a>
+  <a href="scripts/LICENSE"><img src="https://img.shields.io/badge/%E8%84%9A%E6%9C%AC-MIT-64748b" alt="脚本许可 MIT"></a>
+  <a href="https://qm.qq.com/q/lxPfzzp0XK"><img src="https://img.shields.io/badge/QQ%20%E7%BE%A4-1039798234-12b7f5?logo=qq" alt="QQ 群 1039798234"></a>
+  <a href="https://github.com/AIprice-club/aiprice/stargazers"><img src="https://img.shields.io/github/stars/AIprice-club/aiprice?style=social" alt="GitHub Stars"></a>
+  </p>
+  <p><a href="#为什么用-ai价网">为什么用 AI价网</a> · <a href="#卡网最低价">卡网最低价</a> · <a href="#官方订阅哪个地区最便宜">官方订阅价</a> · <a href="#给-ai-读的价格数据">给 AI 读</a> · <a href="#开放数据">开放数据</a> · <a href="#姊妹站-tokenprice">TokenPrice</a> · <a href="#english-summary">English</a></p>
+</div>
 
-[AI价网（aiprice.club）](https://aiprice.club/)收录 1,939 家卡网店铺、62,350 条报价，每小时采集 ChatGPT Plus、Claude Pro/Max、Gemini、Grok 等 AI 账号与订阅的卡网价格和库存，并对比官方订阅在两百多个国家和地区的价格。本仓库每天同步一次汇总数据。
+<a href="https://aiprice.club/"><img src="assets/screenshot-home.webp" alt="AI价网首页：各标准商品的卡网有货最低价、库存和最低价店铺" width="100%"></a>
 
-数据时间：2026-11-30 17:46（北京时间）。实时价格见 [aiprice.club](https://aiprice.club/)。
+<sub>截图拍摄于 2026-12-01，页面上的数字以 [aiprice.club](https://aiprice.club/) 实时显示为准。</sub>
+
+[AI价网（aiprice.club）](https://aiprice.club/)是 AI 会员订阅比价网站：每小时采集卡网上 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok、Cursor 等账号与订阅的价格和库存，按标准商品归类后给出有货最低价；同时对比官方订阅在各国家和地区的官网价和 App Store 价。网站只比价、不卖货。
+
+本仓库由 GitHub Actions 每天自动同步一次汇总数据。数据时间：2026-12-01 11:36（北京时间）。
 
 ## 为什么用 AI价网
 
-- **收录最多**：1,939 家卡网店铺、62,350 条报价，同类卡网比价站收录的店铺都在一千家以内。
-- **每小时更新**：价格和库存每小时采集一次，最低价只算有货的报价。
-- **同款归到一起**：报价按 GPT Plus、Claude Max 5x 等标准商品归类，一眼看到全网最低价；同一款商品多家在卖时折叠显示价格区间。
-- **看清买的是什么**：每条报价标出成品号、代充、卡密、车位，以及质保天数。
-- **三种渠道一起比**：卡网价、AI 官方订阅在两百多个国家和地区的价格、4000 多家 API 中转站的模型价格。
-- **只比价不卖货**：不参与交易，最终价格以商家页面为准。
+下面的数字由脚本在 2026-12-01 从网站读取，每天自动刷新，都可以在网站上核实。
 
-## 卡网最低价（2026-11-30）
+| 项目 | 数字 | 在哪核实 |
+| --- | --- | --- |
+| 卡网店铺 | 1,948 家（只算核验在线、有在售商品的店铺） | [首页](https://aiprice.club/)标题下方 |
+| 卡网报价 | 62,583 条 | [首页](https://aiprice.club/)、[全部报价](https://aiprice.club/market) |
+| 官方订阅价 | 18 个套餐，覆盖 247 个国家和地区，官网和 App Store 共 4,572 条 | [官方订阅价格对比](https://aiprice.club/official-price) |
+| 更新频率 | 卡网价格和库存每小时采集一轮；官方订阅价每 12 小时一次 | [数据说明](https://aiprice.club/methodology) |
+| API 中转站 | 4,060 家（姊妹站 TokenPrice） | [tokenprice.cc](https://tokenprice.cc/) |
 
-有货商品的最低价。点商品名看全部店铺的报价、库存和交付方式。
+- **同款归到一起**：报价按 GPT Plus、Claude Max 5x 等标准商品归类，直接看到全网有货最低价和最低价店铺。
+- **看清买的是什么**：每条报价标出成品号、代充、卡密、车位，以及质保天数；日抛、短质保、功能受限等非标商品单独标出，不和标准商品一起比。
+- **最低价只算真实有货**：缺货、打烊、下线的店铺自动剔除，引流价和异常低价不进最低价，规则写在[数据说明](https://aiprice.club/methodology)。
+- **只比价不卖货**：不参与交易，广告单独标注“赞助”或“官方合作”，最终价格以商家页面为准。
+- 和其他 AI 比价站怎么选：网站上的[同类网站对比](https://aiprice.club/guide/kawang-bijia-tools)按各站首页公开数字逐家列了收录规模和更新频率。
+
+<details>
+<summary>比价页截图：GPT Plus 各店铺报价</summary>
+
+<a href="https://aiprice.club/market/category/gpt-plus"><img src="assets/screenshot-gpt-plus.webp" alt="AI价网 GPT Plus 比价页：价格速览和渠道报价表" width="100%"></a>
+
+</details>
+
+## 卡网最低价
+
+2026-12-01 的有货最低价，共 43 个商品。点商品名看全部店铺的报价、库存和交付方式。
 
 | 商品 | 最低价 | 店铺数 | 有货报价 |
 | --- | --- | --- | --- |
-| [GPT Plus](https://aiprice.club/market/category/gpt-plus) | ¥11.98 | 1310 | 9167 |
-| [接码](https://aiprice.club/market/category/phone-verification) | ¥0.01 | 959 | 7022 |
-| [中转站](https://aiprice.club/market/category/api-gateway) | ¥7.70 | 922 | 5000 |
-| [GPT Pro 100](https://aiprice.club/market/category/gpt-pro-100) | ¥369.00 | 951 | 3416 |
-| [GPT Pro 200](https://aiprice.club/market/category/gpt-pro-200) | ¥585.00 | 939 | 3177 |
-| [Gmail](https://aiprice.club/market/category/gmail) | ¥0.02 | 600 | 1861 |
-| [GPT Team](https://aiprice.club/market/category/gpt-team) | ¥18.00 | 463 | 1223 |
-| [Gemini Pro](https://aiprice.club/market/category/gemini-pro) | ¥18.00 | 554 | 705 |
-| [Outlook](https://aiprice.club/market/category/outlook) | ¥0.02 | 395 | 1431 |
-| [Muse](https://aiprice.club/market/category/muse) | ¥0.02 | 369 | 1254 |
-| [KYC](https://aiprice.club/market/category/kyc) | ¥55.00 | 289 | 1348 |
-| [GPT Free](https://aiprice.club/market/category/gpt-free) | ¥0.02 | 343 | 1291 |
-| [GPT](https://aiprice.club/market/category/gpt) | ¥6.90 | 372 | 1222 |
-| [GPT Team 5x](https://aiprice.club/market/category/gpt-team-5x) | ¥15.00 | 254 | 298 |
-| [GPT Pro 500](https://aiprice.club/market/category/gpt-pro-500) | ¥1188.00 | 412 | 1197 |
-| [Gemini Ultra 20x](https://aiprice.club/market/category/gemini-ultra-20x) | ¥169.00 | 331 | 754 |
-| [iCloud 邮箱](https://aiprice.club/market/category/icloud) | ¥0.02 | 273 | 597 |
-| [Gemini Ultra 5x](https://aiprice.club/market/category/gemini-ultra-5x) | ¥120.00 | 341 | 776 |
-| [GPT Go](https://aiprice.club/market/category/gpt-go) | ¥18.75 | 391 | 758 |
-| [Claude Pro](https://aiprice.club/market/category/claude-pro) | ¥139.85 | 325 | 387 |
-| [Grok Premium](https://aiprice.club/market/category/grok-premium) | ¥67.00 | 309 | 420 |
-| [Claude Max 5x](https://aiprice.club/market/category/claude-max-5x) | ¥720.00 | 280 | 575 |
-| [Grok Plus](https://aiprice.club/market/category/grok-plus) | ¥50.00 | 298 | 551 |
-| [Gemini](https://aiprice.club/market/category/gemini) | ¥5.00 | 266 | 319 |
-| [Claude Max 20x](https://aiprice.club/market/category/claude-max-20x) | ¥1050.00 | 230 | 492 |
-| [Grok Ultra](https://aiprice.club/market/category/grok-ultra) | ¥513.00 | 229 | 404 |
-| [Claude Free](https://aiprice.club/market/category/claude-free) | ¥0.90 | 171 | 309 |
-| [Grok Super](https://aiprice.club/market/category/grok-super) | ¥285.99 | 218 | 342 |
-| [Cursor](https://aiprice.club/market/category/cursor) | ¥28.00 | 156 | 262 |
-| [Gemini Plus](https://aiprice.club/market/category/gemini-plus) | ¥1.00 | 175 | 101 |
-| [虚拟卡](https://aiprice.club/market/category/vcc) | ¥12.00 | 81 | 205 |
-| [Grok Free](https://aiprice.club/market/category/grok-free) | ¥0.02 | 135 | 125 |
-| [TikTok](https://aiprice.club/market/category/tiktok) | ¥1.38 | 76 | 179 |
-| [Apple ID](https://aiprice.club/market/category/apple-id) | ¥1.10 | 38 | 146 |
-| [Claude](https://aiprice.club/market/category/claude) | ¥26.40 | 88 | 137 |
-| [X](https://aiprice.club/market/category/x) | ¥0.40 | 64 | 116 |
-| [Telegram](https://aiprice.club/market/category/telegram) | ¥0.18 | 41 | 87 |
+| [GPT Plus](https://aiprice.club/market/category/gpt-plus) | ¥11.99 | 1317 | 9316 |
+| [接码](https://aiprice.club/market/category/phone-verification) | ¥0.01 | 962 | 6975 |
+| [中转站](https://aiprice.club/market/category/api-gateway) | ¥7.80 | 924 | 5024 |
+| [GPT Pro 100](https://aiprice.club/market/category/gpt-pro-100) | ¥369.00 | 936 | 3151 |
+| [GPT Pro 200](https://aiprice.club/market/category/gpt-pro-200) | ¥585.00 | 944 | 3181 |
+| [Gmail](https://aiprice.club/market/category/gmail) | ¥0.02 | 605 | 2067 |
+| [GPT Team](https://aiprice.club/market/category/gpt-team) | ¥15.00 | 472 | 1344 |
+| [Gemini Pro](https://aiprice.club/market/category/gemini-pro) | ¥18.00 | 570 | 815 |
+| [Outlook](https://aiprice.club/market/category/outlook) | ¥0.02 | 398 | 1464 |
+| [Muse](https://aiprice.club/market/category/muse) | ¥0.02 | 377 | 1327 |
+| [KYC](https://aiprice.club/market/category/kyc) | ¥55.00 | 293 | 1370 |
+| [GPT Free](https://aiprice.club/market/category/gpt-free) | ¥0.02 | 345 | 1276 |
+| [GPT](https://aiprice.club/market/category/gpt) | ¥7.26 | 380 | 1245 |
+| [GPT Pro 500](https://aiprice.club/market/category/gpt-pro-500) | ¥1265.00 | 414 | 1192 |
+| [GPT Team 5x](https://aiprice.club/market/category/gpt-team-5x) | ¥30.00 | 243 | 187 |
+| [Gemini Ultra 20x](https://aiprice.club/market/category/gemini-ultra-20x) | ¥169.00 | 348 | 723 |
+| [Gemini Ultra 5x](https://aiprice.club/market/category/gemini-ultra-5x) | ¥115.00 | 362 | 801 |
+| [iCloud 邮箱](https://aiprice.club/market/category/icloud) | ¥0.02 | 272 | 599 |
+| [GPT Go](https://aiprice.club/market/category/gpt-go) | ¥18.75 | 396 | 774 |
+| [Claude Pro](https://aiprice.club/market/category/claude-pro) | ¥139.85 | 329 | 392 |
+| [Claude Max 5x](https://aiprice.club/market/category/claude-max-5x) | ¥720.00 | 283 | 577 |
+| [Grok Plus](https://aiprice.club/market/category/grok-plus) | ¥50.00 | 302 | 561 |
+| [Grok Premium](https://aiprice.club/market/category/grok-premium) | ¥93.09 | 299 | 416 |
+| [Gemini](https://aiprice.club/market/category/gemini) | ¥5.00 | 274 | 349 |
+| [Claude Max 20x](https://aiprice.club/market/category/claude-max-20x) | ¥1050.00 | 232 | 500 |
+| [Grok Ultra](https://aiprice.club/market/category/grok-ultra) | ¥513.00 | 234 | 413 |
+| [Claude Free](https://aiprice.club/market/category/claude-free) | ¥0.90 | 171 | 311 |
+| [Grok Super](https://aiprice.club/market/category/grok-super) | ¥285.99 | 223 | 331 |
+| [Cursor](https://aiprice.club/market/category/cursor) | ¥25.00 | 156 | 260 |
+| [Gemini Plus](https://aiprice.club/market/category/gemini-plus) | ¥5.90 | 175 | 63 |
+| [虚拟卡](https://aiprice.club/market/category/vcc) | ¥8.80 | 82 | 239 |
+| [Grok Free](https://aiprice.club/market/category/grok-free) | ¥0.02 | 138 | 128 |
+| [TikTok](https://aiprice.club/market/category/tiktok) | ¥1.38 | 77 | 180 |
+| [Apple ID](https://aiprice.club/market/category/apple-id) | ¥1.10 | 40 | 155 |
+| [Claude](https://aiprice.club/market/category/claude) | ¥26.40 | 89 | 145 |
+| [X](https://aiprice.club/market/category/x) | ¥0.40 | 65 | 122 |
+| [Telegram](https://aiprice.club/market/category/telegram) | ¥0.18 | 43 | 91 |
 | [SuperGrok Heavy](https://aiprice.club/market/category/supergrok-heavy) | ¥396.00 | 33 | 6 |
 | [Grok](https://aiprice.club/market/category/grok) | ¥0.02 | 39 | 50 |
-| [Claude Max](https://aiprice.club/market/category/claude-max-5x) | ¥9.50 | 27 | 23 |
-| [Claude Team](https://aiprice.club/market/category/claude-team) | ¥1230.00 | 15 | 18 |
-| [Copilot](https://aiprice.club/market/category/copilot) | ¥1.00 | 9 | 12 |
+| [Claude Team](https://aiprice.club/market/category/claude-team) | ¥1230.00 | 14 | 18 |
+| [Copilot](https://aiprice.club/market/category/copilot) | ¥1.00 | 10 | 12 |
 | [PayPal](https://aiprice.club/market/category/paypal) | ¥8.00 | 12 | 4 |
 | [X Premium](https://aiprice.club/market/category/x-premium) | ¥65.00 | 4 | 6 |
 
-## AI 官方订阅哪个地区最便宜（2026-11-30）
+## 官方订阅哪个地区最便宜
 
-官网直购价和 App Store 内购价，按当日汇率折算人民币。
+2026-12-01 的数据。官网直购价和 App Store 内购价，按当日汇率折算人民币。点套餐名看全部地区排名。
 
 | 订阅 | 美区 | 最便宜地区 | 地区数 |
 | --- | --- | --- | --- |
 | [GPT Go](https://aiprice.club/official-price/gpt-go) | $8.00（约 ¥53） | 埃及官网 EGP 220.00（约 ¥27） | 233 |
 | [GPT Plus](https://aiprice.club/official-price/gpt-plus) | $20.00（约 ¥133） | 菲律宾 App Store ₱ 999.00（约 ¥104） | 233 |
 | [GPT Pro 100 (GPT Pro 5x)](https://aiprice.club/official-price/gpt-pro-100) | $100.00（约 ¥666） | 墨西哥官网 MX$1,700.00（约 ¥577） | 233 |
-| [GPT Pro 200 (GPT Pro 20x)](https://aiprice.club/official-price/gpt-pro-200) | $200.00（约 ¥1333） | 菲律宾 App Store ₱ 9,990.00（约 ¥1043） | 233 |
+| [GPT Pro 200 (GPT Pro 20x)](https://aiprice.club/official-price/gpt-pro-200) | $200.00（约 ¥1333） | 菲律宾官网 ₱9,990.00（约 ¥1043） | 233 |
 | [GPT Pro 500](https://aiprice.club/official-price/gpt-pro-500) | $500.00（约 ¥3332） | 墨西哥官网 MX$8,500.00（约 ¥2885） | 233 |
 | [Claude Pro](https://aiprice.club/official-price/claude-pro) | $20.00（约 ¥133） | 巴基斯坦 App Store Rs 4,900.00（约 ¥118） | 237 |
 | [Claude Max 5x (Max $100)](https://aiprice.club/official-price/claude-max-5x) | $100.00（约 ¥666） | 加拿大官网 CA$140.00（约 ¥655） | 237 |
@@ -86,19 +118,52 @@
 | [Grok Premium (SuperGrok)](https://aiprice.club/official-price/grok-premium) | $30.00（约 ¥200） | 土耳其 App Store ₺1.299,99（约 ¥171） | 157 |
 | [Grok Super](https://aiprice.club/official-price/grok-super) | $100.00（约 ¥666） | 巴基斯坦 App Store Rs 24,900.00（约 ¥600） | 160 |
 | [Grok Ultra](https://aiprice.club/official-price/grok-ultra) | $200.00（约 ¥1333） | 美国官网 $200.00（约 ¥1333） | 1 |
-| [SuperGrok Heavy](https://aiprice.club/official-price/supergrok-heavy) | $300.00（约 ¥1999） | 菲律宾 App Store ₱ 14,990.00（约 ¥1566） | 133 |
+| [SuperGrok Heavy](https://aiprice.club/official-price/supergrok-heavy) | $300.00（约 ¥2000） | 菲律宾 App Store ₱ 14,990.00（约 ¥1567） | 133 |
 | [SuperGrok Lite](https://aiprice.club/official-price/supergrok-lite) | $10.00（约 ¥67） | 埃及 App Store EGP 499.99（约 ¥61） | 159 |
 
 更多：[价格变动](https://aiprice.club/price-changes) · [大模型 API 官方价格对比](https://aiprice.club/llm-gateway/official-api-price) · [API 中转站价格榜](https://aiprice.club/llm-gateway) · [AI 订阅术语表](https://aiprice.club/glossary)
 
-## 数据文件
+## 给 AI 读的价格数据
+
+网站每个比价页都有给 AI 读的 Markdown 版（例如 [GPT Plus](https://aiprice.club/md/market/category/gpt-plus.md)、[官方订阅价](https://aiprice.club/md/official-price.md)），全站目录见 [llms.txt](https://aiprice.club/llms.txt)。能联网的 AI 工具可以直接读取这些地址。
+
+## 开放数据
+
+`data/` 下的文件每天北京时间 9 点左右由 [GitHub Actions](.github/workflows/update.yml) 自动更新，可以直接用 raw 地址读取：
 
 | 文件 | 内容 |
 | --- | --- |
-| [data/kawang-lowest.csv](data/kawang-lowest.csv) | 当天各商品卡网有货最低价、店铺数、有货报价数 |
-| [data/official-price.csv](data/official-price.csv) | 当天各官方订阅的美区价、最便宜地区和折合人民币 |
-| [data/history/kawang-lowest.csv](data/history/kawang-lowest.csv) | 每天一份的卡网最低价历史 |
+| [data/kawang-lowest.csv](data/kawang-lowest.csv) · [.json](data/kawang-lowest.json) | 当天各商品卡网有货最低价、店铺数、有货报价数 |
+| [data/official-price.csv](data/official-price.csv) · [.json](data/official-price.json) | 当天各官方订阅的美区价、最便宜地区和折合人民币 |
+| [data/history/kawang-lowest.csv](data/history/kawang-lowest.csv) | 每天一份的卡网最低价历史（从 2026-10-28 起） |
 | [data/history/official-price.csv](data/history/official-price.csv) | 每天一份的官方订阅最低地区价历史 |
+
+字段说明：
+
+| 字段 | 含义 |
+| --- | --- |
+| `date` | 数据日期（北京时间） |
+| `product` / `plan` | 标准商品名 / 官方订阅套餐名 |
+| `url` | AI价网对应页面 |
+| `lowest_cny` | 卡网有货最低价，人民币 |
+| `shops` | 有该商品报价的店铺数 |
+| `in_stock_offers` | 有货报价条数 |
+| `us_price` | 美区价格（括号里是人民币折算） |
+| `cheapest_region` | 最便宜的地区、渠道（官网或 App Store）和当地价格 |
+| `cheapest_cny` | 最便宜地区折合人民币，取整 |
+| `regions` | 该套餐有价格的国家和地区数 |
+
+JSON 文件和同名 CSV 内容相同，外面多一层 `source`、`license`、`updated_at`、`count`、`fields`，数字字段是数字类型：
+
+```bash
+curl -s https://raw.githubusercontent.com/AIprice-club/aiprice/main/data/kawang-lowest.json
+```
+
+数据以 [CC BY 4.0](LICENSE) 发布：可以自由转载、做图、商用，但须注明来源“AI价网（aiprice.club）”并附 https://aiprice.club/ 链接。`scripts/` 下的脚本以 [MIT](scripts/LICENSE) 发布。网站源码不在本仓库。
+
+## 姊妹站 TokenPrice
+
+[TokenPrice（tokenprice.cc）](https://tokenprice.cc/)是 API 中转站比价站：收录 4,060 家在线中转站，按实际倍率（充值倍率 × 分组倍率）给 Claude、GPT（Codex）、Gemini 等模型排名，另有 [Claude Code 中转站榜](https://tokenprice.cc/relay/claude-code)。它的开放数据仓库是 [tokenprice-cc/ai-coding-prices](https://github.com/tokenprice-cc/ai-coding-prices)。
 
 ## 常见问题
 
@@ -108,6 +173,14 @@
 
 **AI价网卖东西吗？** 不卖。AI价网只做比价和导航，不参与交易，最终价格以商家页面为准。
 
-## 许可
+**价格不对、想收录店铺怎么办？** 在网站右上角点“收录”提交，或加 [QQ 群 1039798234](https://qm.qq.com/q/lxPfzzp0XK)，也可以在本仓库开 Issue。
 
-数据以 [CC BY 4.0](LICENSE) 发布，可以自由转载和商用，但须注明来源“AI价网（aiprice.club）”并附 https://aiprice.club/ 链接。`scripts/` 下的脚本以 [MIT](scripts/LICENSE) 发布。
+## Star 趋势
+
+如果这些数据对你有用，请点个 Star，方便以后找到，也让更多人看到。
+
+<a href="https://star-history.com/#AIprice-club/aiprice&Date"><img src="https://api.star-history.com/svg?repos=aiprice-club/aiprice&type=Date" alt="Star 趋势" width="600"></a>
+
+## English summary
+
+[AIPrice (aiprice.club)](https://aiprice.club/en) compares AI subscription prices for Chinese users. It tracks 1,948 Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups (62,583 offers, crawled hourly), and official subscription prices for 18 plans in 247 countries and regions (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: the lowest in-stock card-shop price per product, and the cheapest country for each official plan. Data is licensed under CC BY 4.0 (credit "AIPrice, aiprice.club"); scripts are MIT. For AI agents, every page has a Markdown version listed in [llms.txt](https://aiprice.club/llms.txt). AIPrice only compares prices and sells nothing; the seller's page is authoritative.

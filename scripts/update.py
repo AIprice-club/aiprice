@@ -1,27 +1,57 @@
 #!/usr/bin/env python3
-"""从 aiprice.club/llms.txt 读当天的卡网最低价和官方订阅价，生成 README 和 data/ 下的 CSV。
+"""从 aiprice.club 读当天的卡网最低价和官方订阅价，生成 README 和 data/ 下的 CSV、JSON。
 
-只用标准库，GitHub Actions 每天跑一次（见 .github/workflows/update.yml），本地也可以直接运行。
+只用标准库，GitHub Actions 每天跑一次（见 .github/workflows/update.yml），本地也可以直接运行：
+
+    python3 scripts/update.py
+
+必需的数据源只有 https://aiprice.club/llms.txt；其余几个地址（官方价地区数、QQ 群、姊妹站规模）
+读不到时只是少显示一项，不会让脚本失败。
 """
+from __future__ import annotations
+
 import csv
+import json
 import re
 import sys
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-SOURCE = 'https://aiprice.club/llms.txt'
+SITE = 'https://aiprice.club'
+SOURCE = f'{SITE}/llms.txt'
+OFFICIAL_MD = f'{SITE}/md/official-price.md'
+QQ_JSON = f'{SITE}/api/community/qq.json'
+TOKENPRICE_LLMS = 'https://tokenprice.cc/llms.txt'
+
+REPO = 'AIprice-club/aiprice'
+MCP_REPO = 'AIprice-club/aiprice-mcp'
+TOKENPRICE_REPO = 'tokenprice-cc/ai-coding-prices'
+SCREENSHOT_DATE = '2026-12-01'  # assets/ 下截图的拍摄日期，重新截图时一起改
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 BEIJING = timezone(timedelta(hours=8))
+UA = 'aiprice-github-sync/1.1 (+https://github.com/AIprice-club/aiprice)'
 
 LINK_ROW = re.compile(r'^\|\s*\[(?P<name>[^\]]+)\]\((?P<url>https://aiprice\.club/[^)]+)\)\s*\|(?P<rest>.*)\|\s*$')
 
 
+# ---------- 取数 ----------
+
 def fetch(url: str) -> str:
-    req = urllib.request.Request(url, headers={'User-Agent': 'aiprice-github-sync/1.0 (+https://github.com)'})
+    req = urllib.request.Request(url, headers={'User-Agent': UA})
     with urllib.request.urlopen(req, timeout=60) as resp:
         return resp.read().decode('utf-8')
+
+
+def fetch_optional(url: str) -> str | None:
+    try:
+        return fetch(url)
+    except Exception as exc:  # 可选数据源，失败只记日志
+        print(f'跳过 {url}：{exc}', file=sys.stderr)
+        return None
 
 
 def section(text: str, heading: str) -> list[str]:
@@ -62,8 +92,13 @@ def parse(text: str) -> dict:
     at = datetime.fromisoformat(stamp.group(1).replace('Z', '+00:00')).astimezone(BEIJING)
 
     kawang = []
+    seen = set()
     for row in table_rows(section(text, '当前卡网最低价')):
         lowest, shops, offers = row['cells'][:3]
+        if row['url'] in seen:  # 同一页面出现两行时只留第一行，避免自相矛盾
+            print(f"丢弃重复行：{row['name']} {lowest} -> {row['url']}", file=sys.stderr)
+            continue
+        seen.add(row['url'])
         kawang.append({'name': row['name'], 'url': row['url'], 'lowest': lowest,
                        'shops': shops, 'offers': offers})
 
@@ -78,6 +113,55 @@ def parse(text: str) -> dict:
     return {'shops': scale.group(1), 'offers': scale.group(2), 'at': at,
             'kawang': kawang, 'official': official}
 
+
+def parse_official_scale(text: str | None) -> dict:
+    """官方价总览页里的“N 个国家和地区”“共 N 条”。"""
+    if not text:
+        return {}
+    out = {}
+    m = re.search(r'在 ([\d,]+) 个国家和地区', text)
+    if m:
+        out['regions'] = m.group(1)
+    m = re.search(r'共 ([\d,]+) 条', text)
+    if m:
+        out['entries'] = m.group(1)
+    return out
+
+
+def parse_qq(text: str | None) -> dict | None:
+    if not text:
+        return None
+    try:
+        info = json.loads(text)
+    except ValueError:
+        return None
+    number = str(info.get('groupNumber') or '').strip()
+    url = str(info.get('joinUrl') or '').strip()
+    if not info.get('enabled') or not number.isdigit() or not url.startswith('https://'):
+        return None
+    return {'number': number, 'url': url}
+
+
+def mcp_published() -> bool:
+    """aiprice-mcp 仓库公开、package.json 带 bin 时才在 README 里介绍它，
+    否则访客会点到 404，npx -y github:... 也装不上。"""
+    text = fetch_optional(f'https://raw.githubusercontent.com/{MCP_REPO}/HEAD/package.json')
+    if not text:
+        return False
+    try:
+        return bool(json.loads(text).get('bin'))
+    except ValueError:
+        return False
+
+
+def parse_tokenprice(text: str | None) -> str | None:
+    if not text:
+        return None
+    m = re.search(r'收录 ([\d,]+) 家在线 API 中转站', text)
+    return m.group(1) if m else None
+
+
+# ---------- 写数据文件 ----------
 
 def write_csv(path: Path, header: list[str], rows: list[list[str]]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -98,90 +182,291 @@ def append_history(path: Path, header: list[str], day: str, rows: list[list[str]
     write_csv(path, header, kept + rows)
 
 
+def as_number(value: str):
+    """CSV 里的数字字符串转成 JSON 数字；转不了就原样返回，空串返回 None。"""
+    value = value.strip()
+    if not value:
+        return None
+    try:
+        return int(value)
+    except ValueError:
+        pass
+    try:
+        return float(value)
+    except ValueError:
+        return value
+
+
+def write_json(path: Path, at: datetime, header: list[str], rows: list[list[str]], numeric: set[str]) -> None:
+    items = [{k: (as_number(v) if k in numeric else v) for k, v in zip(header, row)} for row in rows]
+    doc = {
+        'source': f'{SITE}/',
+        'license': 'CC BY 4.0，转载请注明来源 AI价网（aiprice.club）并附 https://aiprice.club/ 链接',
+        'updated_at': at.isoformat(timespec='seconds'),
+        'count': len(items),
+        'fields': header,
+        'items': items,
+    }
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
 def cny_from_cheapest(text: str) -> str:
     m = re.search(r'约 ¥([\d,.]+)', text)
     return m.group(1).replace(',', '') if m else ''
 
 
-def readme(d: dict) -> str:
+# ---------- README ----------
+
+def badge(label: str, message: str, color: str, logo: str = '') -> str:
+    q = lambda s: urllib.parse.quote(s.replace('-', '--').replace('_', '__'), safe='')
+    url = f'https://img.shields.io/badge/{q(label)}-{q(message)}-{color}'
+    if logo:
+        url += f'?logo={logo}'
+    return url
+
+
+MCP_SECTION = """## 用 AI 查价（MCP）
+
+[aiprice-mcp](https://github.com/{mcp_repo}) 是 AI价网的 MCP 服务，让 Claude Code、Cursor、Claude Desktop 等支持 MCP 的 AI 工具直接查 AI价网的实时价格。
+
+Claude Code 一行添加：
+
+```bash
+claude mcp add aiprice -- npx -y github:{mcp_repo}
+```
+
+其他客户端在 MCP 配置里加：
+
+```json
+{{
+  "mcpServers": {{
+    "aiprice": {{ "command": "npx", "args": ["-y", "github:{mcp_repo}"] }}
+  }}
+}}
+```
+
+可以这样问：
+
+- “现在卡网上 ChatGPT Plus 最便宜多少钱？”
+- “Claude Pro 官方订阅哪个国家最便宜？比美区便宜多少？”
+- “Gemini Pro 卡网最低价和官方最便宜地区差多少？”
+
+不装 MCP 也可以：网站每个比价页都有给 AI 读的 Markdown 版（例如 [GPT Plus]({site}/md/market/category/gpt-plus.md)、[官方订阅价]({site}/md/official-price.md)），全站目录见 [llms.txt]({site}/llms.txt)。
+
+"""
+
+AI_MD_SECTION = """## 给 AI 读的价格数据
+
+网站每个比价页都有给 AI 读的 Markdown 版（例如 [GPT Plus]({site}/md/market/category/gpt-plus.md)、[官方订阅价]({site}/md/official-price.md)），全站目录见 [llms.txt]({site}/llms.txt)。能联网的 AI 工具可以直接读取这些地址。
+
+"""
+
+
+def readme(d: dict, extra: dict) -> str:
     day = d['at'].strftime('%Y-%m-%d')
+    stamp = d['at'].strftime('%Y-%m-%d %H:%M')
+    shops, offers = d['shops'], d['offers']
+    plans = len(d['official'])
+    regions = extra['official'].get('regions')
+    entries = extra['official'].get('entries')
+    regions_text = f'{regions} 个国家和地区' if regions else '两百多个国家和地区'
+    regions_en = f'{regions} countries and regions' if regions else 'more than 200 countries and regions'
+    relays = extra['relays']
+    relays_text = f'{relays} 家' if relays else '4000 多家'
+    regions_in = f'在 {regions} 个国家和地区' if regions else '在两百多个国家和地区'
+    relays_in = f'收录 {relays} 家' if relays else '收录 4000 多家'
+    qq = extra['qq']
+
+    gh = f'https://github.com/{REPO}'
+    badges = [
+        (f'{SITE}/', badge('网站', 'aiprice.club', '15803d'), 'AI价网'),
+        (f'{gh}/actions/workflows/update.yml',
+         f'https://img.shields.io/github/actions/workflow/status/{REPO}/update.yml?label={urllib.parse.quote("每日自动更新")}',
+         '每日自动更新'),
+        ('#开放数据', badge('数据许可', 'CC BY 4.0', '2563eb'), '数据许可 CC BY 4.0'),
+        ('scripts/LICENSE', badge('脚本', 'MIT', '64748b'), '脚本许可 MIT'),
+    ]
+    if qq:
+        badges.append((qq['url'], badge('QQ 群', qq['number'], '12b7f5', 'qq'), f'QQ 群 {qq["number"]}'))
+    badges.append((f'{gh}/stargazers', f'https://img.shields.io/github/stars/{REPO}?style=social', 'GitHub Stars'))
+    badge_html = '\n'.join(f'  <a href="{href}"><img src="{src}" alt="{alt}"></a>' for href, src, alt in badges)
+
+    mcp = extra.get('mcp', False)
+    ai_anchor = ('用 AI 查价', '#用-ai-查价mcp') if mcp else ('给 AI 读', '#给-ai-读的价格数据')
+    nav = ' · '.join(f'<a href="{href}">{text}</a>' for text, href in [
+        ('为什么用 AI价网', '#为什么用-ai价网'),
+        ('卡网最低价', '#卡网最低价'),
+        ('官方订阅价', '#官方订阅哪个地区最便宜'),
+        ai_anchor,
+        ('开放数据', '#开放数据'),
+        ('TokenPrice', '#姊妹站-tokenprice'),
+        ('English', '#english-summary'),
+    ])
+
     kawang_table = '\n'.join(
         f"| [{r['name']}]({r['url']}) | {r['lowest']} | {r['shops']} | {r['offers']} |" for r in d['kawang'])
     official_table = '\n'.join(
         f"| [{r['name']}]({r['url']}) | {r['us']} | {r['cheapest']} | {r['regions']} |" for r in d['official'])
-    return f"""# AI价网：卡网比价与 AI 价格比较数据
 
-[AI价网（aiprice.club）](https://aiprice.club/)收录 {d['shops']} 家卡网店铺、{d['offers']} 条报价，每小时采集 ChatGPT Plus、Claude Pro/Max、Gemini、Grok 等 AI 账号与订阅的卡网价格和库存，并对比官方订阅在两百多个国家和地区的价格。本仓库每天同步一次汇总数据。
+    official_row = f'{plans} 个套餐，覆盖 {regions_text}'
+    if entries:
+        official_row += f'，官网和 App Store 共 {entries} 条'
+    ai_section = (MCP_SECTION.format(site=SITE, mcp_repo=MCP_REPO) if mcp
+                  else AI_MD_SECTION.format(site=SITE))
+    ai_en = (f'For AI agents there is an MCP server, [aiprice-mcp](https://github.com/{MCP_REPO}), and every page has a Markdown version listed in [llms.txt]({SITE}/llms.txt).'
+             if mcp else f'For AI agents, every page has a Markdown version listed in [llms.txt]({SITE}/llms.txt).')
+    qq_line = f'，或加 [QQ 群 {qq["number"]}]({qq["url"]})' if qq else ''
 
-数据时间：{d['at'].strftime('%Y-%m-%d %H:%M')}（北京时间）。实时价格见 [aiprice.club](https://aiprice.club/)。
+    return f"""<div align="center">
+  <a href="{SITE}/"><img src="assets/logo.svg" width="88" height="88" alt="AI价网"></a>
+  <h1>AI价网 · 卡网比价与 AI 订阅价格数据</h1>
+  <p>把 {shops} 家卡网店铺的 ChatGPT、Claude、Gemini、Grok 报价，和官方订阅{regions_in}的价格放在一起比。</p>
+  <p>
+{badge_html}
+  </p>
+  <p>{nav}</p>
+</div>
+
+<a href="{SITE}/"><img src="assets/screenshot-home.webp" alt="AI价网首页：各标准商品的卡网有货最低价、库存和最低价店铺" width="100%"></a>
+
+<sub>截图拍摄于 {SCREENSHOT_DATE}，页面上的数字以 [aiprice.club]({SITE}/) 实时显示为准。</sub>
+
+[AI价网（aiprice.club）]({SITE}/)是 AI 会员订阅比价网站：每小时采集卡网上 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok、Cursor 等账号与订阅的价格和库存，按标准商品归类后给出有货最低价；同时对比官方订阅在各国家和地区的官网价和 App Store 价。网站只比价、不卖货。
+
+本仓库由 GitHub Actions 每天自动同步一次汇总数据。数据时间：{stamp}（北京时间）。
 
 ## 为什么用 AI价网
 
-- **收录最多**：{d['shops']} 家卡网店铺、{d['offers']} 条报价，同类卡网比价站收录的店铺都在一千家以内。
-- **每小时更新**：价格和库存每小时采集一次，最低价只算有货的报价。
-- **同款归到一起**：报价按 GPT Plus、Claude Max 5x 等标准商品归类，一眼看到全网最低价；同一款商品多家在卖时折叠显示价格区间。
-- **看清买的是什么**：每条报价标出成品号、代充、卡密、车位，以及质保天数。
-- **三种渠道一起比**：卡网价、AI 官方订阅在两百多个国家和地区的价格、4000 多家 API 中转站的模型价格。
-- **只比价不卖货**：不参与交易，最终价格以商家页面为准。
+下面的数字由脚本在 {day} 从网站读取，每天自动刷新，都可以在网站上核实。
 
-## 卡网最低价（{day}）
+| 项目 | 数字 | 在哪核实 |
+| --- | --- | --- |
+| 卡网店铺 | {shops} 家（只算核验在线、有在售商品的店铺） | [首页]({SITE}/)标题下方 |
+| 卡网报价 | {offers} 条 | [首页]({SITE}/)、[全部报价]({SITE}/market) |
+| 官方订阅价 | {official_row} | [官方订阅价格对比]({SITE}/official-price) |
+| 更新频率 | 卡网价格和库存每小时采集一轮；官方订阅价每 12 小时一次 | [数据说明]({SITE}/methodology) |
+| API 中转站 | {relays_text}（姊妹站 TokenPrice） | [tokenprice.cc](https://tokenprice.cc/) |
 
-有货商品的最低价。点商品名看全部店铺的报价、库存和交付方式。
+- **同款归到一起**：报价按 GPT Plus、Claude Max 5x 等标准商品归类，直接看到全网有货最低价和最低价店铺。
+- **看清买的是什么**：每条报价标出成品号、代充、卡密、车位，以及质保天数；日抛、短质保、功能受限等非标商品单独标出，不和标准商品一起比。
+- **最低价只算真实有货**：缺货、打烊、下线的店铺自动剔除，引流价和异常低价不进最低价，规则写在[数据说明]({SITE}/methodology)。
+- **只比价不卖货**：不参与交易，广告单独标注“赞助”或“官方合作”，最终价格以商家页面为准。
+- 和其他 AI 比价站怎么选：网站上的[同类网站对比]({SITE}/guide/kawang-bijia-tools)按各站首页公开数字逐家列了收录规模和更新频率。
+
+<details>
+<summary>比价页截图：GPT Plus 各店铺报价</summary>
+
+<a href="{SITE}/market/category/gpt-plus"><img src="assets/screenshot-gpt-plus.webp" alt="AI价网 GPT Plus 比价页：价格速览和渠道报价表" width="100%"></a>
+
+</details>
+
+## 卡网最低价
+
+{day} 的有货最低价，共 {len(d['kawang'])} 个商品。点商品名看全部店铺的报价、库存和交付方式。
 
 | 商品 | 最低价 | 店铺数 | 有货报价 |
 | --- | --- | --- | --- |
 {kawang_table}
 
-## AI 官方订阅哪个地区最便宜（{day}）
+## 官方订阅哪个地区最便宜
 
-官网直购价和 App Store 内购价，按当日汇率折算人民币。
+{day} 的数据。官网直购价和 App Store 内购价，按当日汇率折算人民币。点套餐名看全部地区排名。
 
 | 订阅 | 美区 | 最便宜地区 | 地区数 |
 | --- | --- | --- | --- |
 {official_table}
 
-更多：[价格变动](https://aiprice.club/price-changes) · [大模型 API 官方价格对比](https://aiprice.club/llm-gateway/official-api-price) · [API 中转站价格榜](https://aiprice.club/llm-gateway) · [AI 订阅术语表](https://aiprice.club/glossary)
+更多：[价格变动]({SITE}/price-changes) · [大模型 API 官方价格对比]({SITE}/llm-gateway/official-api-price) · [API 中转站价格榜]({SITE}/llm-gateway) · [AI 订阅术语表]({SITE}/glossary)
 
-## 数据文件
+{ai_section}## 开放数据
+
+`data/` 下的文件每天北京时间 9 点左右由 [GitHub Actions](.github/workflows/update.yml) 自动更新，可以直接用 raw 地址读取：
 
 | 文件 | 内容 |
 | --- | --- |
-| [data/kawang-lowest.csv](data/kawang-lowest.csv) | 当天各商品卡网有货最低价、店铺数、有货报价数 |
-| [data/official-price.csv](data/official-price.csv) | 当天各官方订阅的美区价、最便宜地区和折合人民币 |
-| [data/history/kawang-lowest.csv](data/history/kawang-lowest.csv) | 每天一份的卡网最低价历史 |
+| [data/kawang-lowest.csv](data/kawang-lowest.csv) · [.json](data/kawang-lowest.json) | 当天各商品卡网有货最低价、店铺数、有货报价数 |
+| [data/official-price.csv](data/official-price.csv) · [.json](data/official-price.json) | 当天各官方订阅的美区价、最便宜地区和折合人民币 |
+| [data/history/kawang-lowest.csv](data/history/kawang-lowest.csv) | 每天一份的卡网最低价历史（从 2026-10-28 起） |
 | [data/history/official-price.csv](data/history/official-price.csv) | 每天一份的官方订阅最低地区价历史 |
+
+字段说明：
+
+| 字段 | 含义 |
+| --- | --- |
+| `date` | 数据日期（北京时间） |
+| `product` / `plan` | 标准商品名 / 官方订阅套餐名 |
+| `url` | AI价网对应页面 |
+| `lowest_cny` | 卡网有货最低价，人民币 |
+| `shops` | 有该商品报价的店铺数 |
+| `in_stock_offers` | 有货报价条数 |
+| `us_price` | 美区价格（括号里是人民币折算） |
+| `cheapest_region` | 最便宜的地区、渠道（官网或 App Store）和当地价格 |
+| `cheapest_cny` | 最便宜地区折合人民币，取整 |
+| `regions` | 该套餐有价格的国家和地区数 |
+
+JSON 文件和同名 CSV 内容相同，外面多一层 `source`、`license`、`updated_at`、`count`、`fields`，数字字段是数字类型：
+
+```bash
+curl -s https://raw.githubusercontent.com/{REPO}/main/data/kawang-lowest.json
+```
+
+数据以 [CC BY 4.0](LICENSE) 发布：可以自由转载、做图、商用，但须注明来源“AI价网（aiprice.club）”并附 {SITE}/ 链接。`scripts/` 下的脚本以 [MIT](scripts/LICENSE) 发布。网站源码不在本仓库。
+
+## 姊妹站 TokenPrice
+
+[TokenPrice（tokenprice.cc）](https://tokenprice.cc/)是 API 中转站比价站：{relays_in}在线中转站，按实际倍率（充值倍率 × 分组倍率）给 Claude、GPT（Codex）、Gemini 等模型排名，另有 [Claude Code 中转站榜](https://tokenprice.cc/relay/claude-code)。它的开放数据仓库是 [{TOKENPRICE_REPO}](https://github.com/{TOKENPRICE_REPO})。
 
 ## 常见问题
 
-**卡网是什么？** 卡网（发卡网）是自动发货的虚拟商品网店，AI 卡网主要卖 ChatGPT、Claude、Gemini、Grok 的成品号、代充和 Team 车位。详见[卡网是什么、靠不靠谱](https://aiprice.club/guide/what-is-kawang)。
+**卡网是什么？** 卡网（发卡网）是自动发货的虚拟商品网店，AI 卡网主要卖 ChatGPT、Claude、Gemini、Grok 的成品号、代充和 Team 车位。详见[卡网是什么、靠不靠谱]({SITE}/guide/what-is-kawang)。
 
-**ChatGPT Plus 在卡网多少钱？** 见上表 GPT Plus 一行；成品号、代充、车位价格差别很大，[ChatGPT Plus 各种买法价格对比](https://aiprice.club/guide/chatgpt-plus-price)里有详细说明。
+**ChatGPT Plus 在卡网多少钱？** 见上表 GPT Plus 一行；成品号、代充、车位价格差别很大，[ChatGPT Plus 各种买法价格对比]({SITE}/guide/chatgpt-plus-price)里有详细说明。
 
 **AI价网卖东西吗？** 不卖。AI价网只做比价和导航，不参与交易，最终价格以商家页面为准。
 
-## 许可
+**价格不对、想收录店铺怎么办？** 在网站右上角点“收录”提交{qq_line}，也可以在本仓库开 Issue。
 
-数据以 [CC BY 4.0](LICENSE) 发布，可以自由转载和商用，但须注明来源“AI价网（aiprice.club）”并附 https://aiprice.club/ 链接。`scripts/` 下的脚本以 [MIT](scripts/LICENSE) 发布。
+## Star 趋势
+
+如果这些数据对你有用，请点个 Star，方便以后找到，也让更多人看到。
+
+<a href="https://star-history.com/#{REPO}&Date"><img src="https://api.star-history.com/svg?repos={REPO.lower()}&type=Date" alt="Star 趋势" width="600"></a>
+
+## English summary
+
+[AIPrice (aiprice.club)]({SITE}/en) compares AI subscription prices for Chinese users. It tracks {shops} Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups ({offers} offers, crawled hourly), and official subscription prices for {plans} plans in {regions_en} (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: the lowest in-stock card-shop price per product, and the cheapest country for each official plan. Data is licensed under CC BY 4.0 (credit "AIPrice, aiprice.club"); scripts are MIT. {ai_en} AIPrice only compares prices and sells nothing; the seller's page is authoritative.
 """
 
 
 def main() -> None:
     d = parse(fetch(SOURCE))
+    extra = {
+        'official': parse_official_scale(fetch_optional(OFFICIAL_MD)),
+        'qq': parse_qq(fetch_optional(QQ_JSON)),
+        'relays': parse_tokenprice(fetch_optional(TOKENPRICE_LLMS)),
+        'mcp': mcp_published(),
+    }
     day = d['at'].strftime('%Y-%m-%d')
 
     k_header = ['date', 'product', 'url', 'lowest_cny', 'shops', 'in_stock_offers']
     k_rows = [[day, r['name'], r['url'], to_number(r['lowest']), r['shops'], r['offers']] for r in d['kawang']]
     write_csv(DATA / 'kawang-lowest.csv', k_header, k_rows)
+    write_json(DATA / 'kawang-lowest.json', d['at'], k_header, k_rows, {'lowest_cny', 'shops', 'in_stock_offers'})
     append_history(DATA / 'history' / 'kawang-lowest.csv', k_header, day, k_rows)
 
     o_header = ['date', 'plan', 'url', 'us_price', 'cheapest_region', 'cheapest_cny', 'regions']
     o_rows = [[day, r['name'], r['url'], r['us'], r['cheapest'], cny_from_cheapest(r['cheapest']), r['regions']]
               for r in d['official']]
     write_csv(DATA / 'official-price.csv', o_header, o_rows)
+    write_json(DATA / 'official-price.json', d['at'], o_header, o_rows, {'cheapest_cny', 'regions'})
     append_history(DATA / 'history' / 'official-price.csv', o_header, day, o_rows)
 
-    (ROOT / 'README.md').write_text(readme(d), encoding='utf-8')
-    print(f"{day}: 卡网 {len(k_rows)} 行，官方 {len(o_rows)} 行", file=sys.stderr)
+    (ROOT / 'README.md').write_text(readme(d, extra), encoding='utf-8')
+    print(f"{day}: 卡网 {len(k_rows)} 行，官方 {len(o_rows)} 行；"
+          f"官方价地区 {extra['official'].get('regions', '—')}、条数 {extra['official'].get('entries', '—')}；"
+          f"QQ 群 {extra['qq']['number'] if extra['qq'] else '—'}；TokenPrice 中转站 {extra['relays'] or '—'}；"
+          f"MCP 一节 {'显示' if extra['mcp'] else '未显示（aiprice-mcp 未公开或无 bin）'}",
+          file=sys.stderr)
 
 
 if __name__ == '__main__':
