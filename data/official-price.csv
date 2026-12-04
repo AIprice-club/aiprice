@@ -1,19 +1,19 @@
 date,plan,url,us_price,cheapest_region,cheapest_cny,regions
-2026-12-03,GPT Go,https://aiprice.club/official-price/gpt-go,$8.00（约 ¥53）,埃及官网 EGP 220.00（约 ¥27）,27,233
-2026-12-03,GPT Plus,https://aiprice.club/official-price/gpt-plus,$20.00（约 ¥134）,菲律宾 App Store ₱ 999.00（约 ¥104）,104,233
-2026-12-03,GPT Pro 100 (GPT Pro 5x),https://aiprice.club/official-price/gpt-pro-100,$100.00（约 ¥668）,"墨西哥官网 MX$1,700.00（约 ¥578）",578,233
-2026-12-03,GPT Pro 200 (GPT Pro 20x),https://aiprice.club/official-price/gpt-pro-200,$200.00（约 ¥1335）,"菲律宾 App Store ₱ 9,990.00（约 ¥1044）",1044,233
-2026-12-03,GPT Pro 500,https://aiprice.club/official-price/gpt-pro-500,$500.00（约 ¥3339）,"墨西哥官网 MX$8,500.00（约 ¥2889）",2889,233
-2026-12-03,Claude Pro,https://aiprice.club/official-price/claude-pro,$20.00（约 ¥134）,"巴基斯坦 App Store Rs 4,900.00（约 ¥118）",118,237
-2026-12-03,Claude Max 5x (Max $100),https://aiprice.club/official-price/claude-max-5x,$100.00（约 ¥668）,加拿大官网 CA$140.00（约 ¥655）,655,237
-2026-12-03,Claude Max 20x (Ultra),https://aiprice.club/official-price/claude-max-20x,$200.00（约 ¥1335）,加拿大官网 CA$280.00（约 ¥1311）,1311,237
-2026-12-03,Gemini Plus,https://aiprice.club/official-price/gemini-plus,$4.99（约 ¥33）,"土耳其 App Store ₺199,99（约 ¥26）",26,167
-2026-12-03,Gemini Pro,https://aiprice.club/official-price/gemini-pro,$19.99（约 ¥133）,"土耳其 App Store ₺539,99（约 ¥71）",71,170
-2026-12-03,Gemini Ultra 5x,https://aiprice.club/official-price/gemini-ultra-5x,—,也门 App Store $99.99（约 ¥667）,667,3
-2026-12-03,Gemini Ultra 20x,https://aiprice.club/official-price/gemini-ultra-20x,$199.99（约 ¥1335）,也门 App Store $149.99（约 ¥1000）,1000,104
-2026-12-03,Grok Plus,https://aiprice.club/official-price/grok-plus,$8.00（约 ¥53）,美国官网 $8.00（约 ¥53）,53,1
-2026-12-03,Grok Premium (SuperGrok),https://aiprice.club/official-price/grok-premium,$30.00（约 ¥200）,"土耳其 App Store ₺1.299,99（约 ¥171）",171,158
-2026-12-03,Grok Super,https://aiprice.club/official-price/grok-super,$100.00（约 ¥668）,"巴基斯坦 App Store Rs 24,900.00（约 ¥601）",601,161
-2026-12-03,Grok Ultra,https://aiprice.club/official-price/grok-ultra,$200.00（约 ¥1335）,美国官网 $200.00（约 ¥1335）,1335,1
-2026-12-03,SuperGrok Heavy,https://aiprice.club/official-price/supergrok-heavy,$300.00（约 ¥2003）,"菲律宾 App Store ₱ 14,990.00（约 ¥1567）",1567,133
-2026-12-03,SuperGrok Lite,https://aiprice.club/official-price/supergrok-lite,$10.00（约 ¥67）,印度尼西亚 App Store Rp 169ribu（约 ¥61）,61,160
+2026-12-04,GPT Go,https://aiprice.club/official-price/gpt-go,$8.00（约 ¥53）,印度尼西亚 App Store Rp 75ribu（约 ¥27）,27,233
+2026-12-04,GPT Plus,https://aiprice.club/official-price/gpt-plus,$20.00（约 ¥133）,菲律宾 App Store ₱ 999.00（约 ¥104）,104,233
+2026-12-04,GPT Pro 100 (GPT Pro 5x),https://aiprice.club/official-price/gpt-pro-100,$100.00（约 ¥667）,"墨西哥官网 MX$1,700.00（约 ¥580）",580,233
+2026-12-04,GPT Pro 200 (GPT Pro 20x),https://aiprice.club/official-price/gpt-pro-200,$200.00（约 ¥1335）,"菲律宾 App Store ₱ 9,990.00（约 ¥1040）",1040,233
+2026-12-04,GPT Pro 500,https://aiprice.club/official-price/gpt-pro-500,$500.00（约 ¥3337）,"墨西哥官网 MX$8,500.00（约 ¥2899）",2899,233
+2026-12-04,Claude Pro,https://aiprice.club/official-price/claude-pro,$20.00（约 ¥133）,"巴基斯坦 App Store Rs 4,900.00（约 ¥118）",118,237
+2026-12-04,Claude Max 5x (Max $100),https://aiprice.club/official-price/claude-max-5x,$100.00（约 ¥667）,加拿大官网 CA$140.00（约 ¥656）,656,237
+2026-12-04,Claude Max 20x (Ultra),https://aiprice.club/official-price/claude-max-20x,$200.00（约 ¥1335）,加拿大官网 CA$280.00（约 ¥1313）,1313,237
+2026-12-04,Gemini Plus,https://aiprice.club/official-price/gemini-plus,$4.99（约 ¥33）,"巴西 App Store R$ 24,99（约 ¥30）",30,167
+2026-12-04,Gemini Pro,https://aiprice.club/official-price/gemini-pro,$19.99（约 ¥133）,"巴西 App Store R$ 96,90（约 ¥115）",115,170
+2026-12-04,Gemini Ultra 5x,https://aiprice.club/official-price/gemini-ultra-5x,—,"土耳其 App Store ₺4.999,99（约 ¥655）",655,5
+2026-12-04,Gemini Ultra 20x,https://aiprice.club/official-price/gemini-ultra-20x,$199.99（约 ¥1335）,"土耳其 App Store ₺2.949,99（约 ¥387）",387,105
+2026-12-04,Grok Plus,https://aiprice.club/official-price/grok-plus,$8.00（约 ¥53）,美国官网 $8.00（约 ¥53）,53,1
+2026-12-04,Grok Premium (SuperGrok),https://aiprice.club/official-price/grok-premium,$30.00（约 ¥200）,"土耳其 App Store ₺1.299,99（约 ¥170）",170,158
+2026-12-04,Grok Super,https://aiprice.club/official-price/grok-super,$100.00（约 ¥667）,"巴基斯坦 App Store Rs 24,900.00（约 ¥601）",601,161
+2026-12-04,Grok Ultra,https://aiprice.club/official-price/grok-ultra,$200.00（约 ¥1335）,美国官网 $200.00（约 ¥1335）,1335,1
+2026-12-04,SuperGrok Heavy,https://aiprice.club/official-price/supergrok-heavy,$300.00（约 ¥2002）,"菲律宾 App Store ₱ 14,990.00（约 ¥1560）",1560,134
+2026-12-04,SuperGrok Lite,https://aiprice.club/official-price/supergrok-lite,$10.00（约 ¥67）,印度尼西亚 App Store Rp 169ribu（约 ¥61）,61,160
