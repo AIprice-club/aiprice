@@ -6,8 +6,8 @@
 
 ## ChatGPT Free 价格速览（2026年12月7日）
 
-- 截至 2026年12月7日 08:21（北京时间），AI价网收录了 370 家卡网的 1659 条 ChatGPT Free 报价，339 家店铺有货。有货最低 ¥0.02（ALF-AI小铺），335 家有标准商品现货的店铺最低价的中位数约 ¥1.08。
-- 按交付方式：成品号最低 ¥0.02（286 家有货），代充最低 ¥68（4 家有货），卡密最低 ¥0.30（33 家有货），车位最低 ¥1.88（60 家有货），写明质保 28 天以上的最低 ¥68（25 家）。
+- 截至 2026年12月7日 17:51（北京时间），AI价网收录了 371 家卡网的 1667 条 ChatGPT Free 报价，339 家店铺有货。有货最低 ¥0.02（ALF-AI小铺），335 家有标准商品现货的店铺最低价的中位数约 ¥1.08。
+- 按交付方式：成品号最低 ¥0.02（285 家有货），代充最低 ¥68（4 家有货），卡密最低 ¥0.30（33 家有货），车位最低 ¥1.88（60 家有货），写明质保 28 天以上的最低 ¥68（26 家）。
 - 口径：最低价只算有货的标准商品，优先取 14 天内核对过的报价；日抛、临期、短质保、功能受限等非标商品不算，0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤。
 - 价格远低于中位数 ¥1.08 的要警惕，再看质保天数和店铺运营时长。
 
@@ -19,7 +19,7 @@
 
 ### 哪家卡网的 GPT Free 最便宜？
 
-当前有货价格最低的几家是：ALF-AI小铺（¥0.02）、👑XAI店铺（全品类✨超市）🔥（¥0.02）、AI源头代充（¥0.03）。完整排序见 AI价网 GPT Free 价格对比页，按有货优先、价格从低到高排列，并显示店铺运营时长和销量。
+当前有货价格最低的几家是：ALF-AI小铺（¥0.02）、👑XAI店铺（全品类✨超市）🔥（¥0.02）、QX店铺 - 源头ai - 对接：QINXI（¥0.03）。完整排序见 AI价网 GPT Free 价格对比页，按有货优先、价格从低到高排列，并显示店铺运营时长和销量。
 
 ### 买 GPT Free 怎么挑靠谱的卡网店铺？
 
@@ -31,62 +31,62 @@
 
 ### GPT Free 价格多久更新一次？
 
-AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月7日 08:21（北京时间）。
+AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月7日 17:51（北京时间）。
 
 ## 有货最便宜的 50 家店铺（每家取最便宜的一条）
 
 | 店铺 | 商品 | 价格 | 交付方式 | 质保 | 库存 | 店铺详情 |
 | --- | --- | --- | --- | --- | --- | --- |
-| ALF-AI小铺 | G Free-账密 2fa ——IC+域名混合邮箱适合各类业务(可网页，除Codex) | ¥0.02 | 成品号 | — | 4497 | https://aiprice.club/market/shop/16688-lingfeng |
-| 👑XAI店铺（全品类✨超市）🔥 | G Free-账密 2fa ——IC+域名混合邮箱适合各类业务(可网页，除Codex) | ¥0.02 | 成品号 | — | 4497 | https://aiprice.club/market/shop/16688-aidp |
-| AI源头代充 | G Free-账密 2fa ——IC+域名混合邮箱适合各类业务(可网页，除Codex) | ¥0.03 | 成品号 | — | 4497 | https://aiprice.club/market/shop/16688-s89999 |
-| 有求必应的打工人 | G Free-账密 2fa ——IC+域名混合邮箱适合各类业务(可网页，除Codex) | ¥0.03 | 成品号 | — | 4497 | https://aiprice.club/market/shop/16688-s237447 |
-| Muse海贼团 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.03 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-mengze |
+| ALF-AI小铺 | G Free-账密 2fa ——IC+域名混合邮箱适合各类业务(可网页，除Codex) | ¥0.02 | 成品号 | — | 3522 | https://aiprice.club/market/shop/16688-lingfeng |
+| 👑XAI店铺（全品类✨超市）🔥 | G Free-账密 2fa ——IC+域名混合邮箱适合各类业务(可网页，除Codex) | ¥0.02 | 成品号 | — | 3632 | https://aiprice.club/market/shop/16688-aidp |
+| QX店铺 - 源头ai - 对接：QINXI | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.03 | 成品号 | — | 4187 | https://aiprice.club/market/shop/16688-qinxi |
+| Muse海贼团 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.03 | 成品号 | — | 4187 | https://aiprice.club/market/shop/16688-mengze |
+| AI源头代充 | G Free-账密 2fa ——IC+域名混合邮箱适合各类业务(可网页，除Codex) | ¥0.03 | 成品号 | — | 3522 | https://aiprice.club/market/shop/16688-s89999 |
+| ZH | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.03 | 成品号 | — | 4187 | https://aiprice.club/market/shop/16688-s946133 |
+| 浅梦杂货铺 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.03 | 成品号 | — | 4187 | https://aiprice.club/market/shop/16688-s301156 |
+| 沐沐的店 | codex--- free号---可反代生图---带账密2fa | ¥0.03 | 成品号 | — | 3820 | https://aiprice.club/market/shop/ldxp-8q9rhh0w |
 | 我不是号神 | codex free号--账密2fa（未接马） | ¥0.03 | 成品号 | — | 10515 | https://aiprice.club/market/shop/ldxp-znqrpi1z |
-| QX店铺 - 源头ai - 对接：QINXI | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.03 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-qinxi |
-| ZH | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.03 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-s946133 |
-| 沐沐的店 | codex--- free号---可反代生图---带账密2fa | ¥0.03 | 成品号 | — | 3830 | https://aiprice.club/market/shop/ldxp-8q9rhh0w |
-| 浅梦杂货铺 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.03 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-s301156 |
-| museAI | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-museai |
-| AI海外站｜渠道供货｜自助下单 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-aideposit |
-| 办办ai | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 3920 | https://aiprice.club/market/shop/16688-banban |
-| 源头ai | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-s242359 |
-| 速速上车ai源头专卖 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-susuai |
-| 麦当蟹AI | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4992 | https://aiprice.club/market/shop/16688-maidangxie |
-| 派大星（7000人群） | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 3920 | https://aiprice.club/market/shop/16688-harvey |
-| 云趣AI | codex free号--账密2fa（未接马） | ¥0.04 | 成品号 | — | 10515 | https://aiprice.club/market/shop/ldxp-ki1nrvgo |
-| ai跑起来(开发票咨询客服) | G free普号 / 2FA/ AT / 生图 / 一号一住宅ip / 未接🐴 / 可定制 | ¥0.04 | 成品号 | — | 2748 | https://aiprice.club/market/shop/16688-s704668 |
-| wakeup | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-s810375 |
-| AI-Tibo-LLDCard（源头代理对接：TIBO666）可开票 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 3920 | https://aiprice.club/market/shop/16688-tibo |
+| 有求必应的打工人 | G Free-账密 2fa ——IC+域名混合邮箱适合各类业务(可网页，除Codex) | ¥0.03 | 成品号 | — | 3632 | https://aiprice.club/market/shop/16688-s237447 |
+| 北橘号铺-对接:DC260818VOY2Y7AD | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4187 | https://aiprice.club/market/shop/16688-s605033 |
+| 速速上车ai源头专卖 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4187 | https://aiprice.club/market/shop/16688-susuai |
+| museAI | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 3410 | https://aiprice.club/market/shop/16688-museai |
 | 1225069983 | G free普号成品号 / 微软/ 长效邮箱 / 可反代生图 / 一号一纯净住宅ip | ¥0.04 | 成品号 | — | 203 | https://aiprice.club/market/shop/16688-s677335 |
-| 北橘号铺-对接:DC260818VOY2Y7AD | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-s605033 |
+| 办办ai | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4717 | https://aiprice.club/market/shop/16688-banban |
+| 派大星（7000人群） | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 5047 | https://aiprice.club/market/shop/16688-harvey |
+| AI海外站｜渠道供货｜自助下单 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 3300 | https://aiprice.club/market/shop/16688-aideposit |
+| wakeup | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 3300 | https://aiprice.club/market/shop/16688-s810375 |
+| ai跑起来(开发票咨询客服) | G free普号 / 2FA/ AT / 生图 / 一号一住宅ip / 未接🐴 / 可定制 | ¥0.04 | 成品号 | — | 2438 | https://aiprice.club/market/shop/16688-s704668 |
+| 云趣AI | codex free号--账密2fa（未接马） | ¥0.04 | 成品号 | — | 10515 | https://aiprice.club/market/shop/ldxp-ki1nrvgo |
+| 源头ai | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 3310 | https://aiprice.club/market/shop/16688-s242359 |
+| 麦当蟹AI | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 4920 | https://aiprice.club/market/shop/16688-maidangxie |
+| AI-Tibo-LLDCard（源头代理对接：TIBO666）可开票 | G free普号 /icloud/ 部分有试用 / AT / 2FA / 一号一住宅ip / 未接🐴/ 可定制 | ¥0.04 | 成品号 | — | 5047 | https://aiprice.club/market/shop/16688-tibo |
+| AI海外账号 | G free普号成品号 / 微软/ 长效邮箱 / 可反代生图 / 一号一纯净住宅ip | ¥0.05 | 成品号 | — | 283 | https://aiprice.club/market/shop/16688-a000 |
 | 悦悦ai | G free普号成品号 / 微软/ 长效邮箱 / 可反代生图 / 一号一纯净住宅ip | ¥0.05 | 成品号 | — | 203 | https://aiprice.club/market/shop/16688-s783827 |
 | 小猪白又白 | G free普号成品号 / 微软/ 长效邮箱 / 可反代生图 / 一号一纯净住宅ip | ¥0.05 | 成品号 | — | 203 | https://aiprice.club/market/shop/16688-s127323 |
-| AI海外账号 | G free普号成品号 / 微软/ 长效邮箱 / 可反代生图 / 一号一纯净住宅ip | ¥0.05 | 成品号 | — | 203 | https://aiprice.club/market/shop/16688-a000 |
 | 阿秋AI | G free普号成品号 / 微软/ 长效邮箱 / 可反代生图 / 一号一纯净住宅ip | ¥0.05 | 成品号 | — | 203 | https://aiprice.club/market/shop/16688-s899766 |
-| 希思罗AI | G Free-账密 2fa AT（不保AT失效 ） ——适合各类业务(可网页，除Codex) | ¥0.06 | 成品号 | — | 987 | https://aiprice.club/market/shop/16688-s872517 |
 | Ai小铺-源头供货-招代理-分销码：k6u37bm4 | codex free号--账密2fa（未接马） | ¥0.06 | 成品号 | — | 10515 | https://aiprice.club/market/shop/ldxp-iy16oxb7 |
+| 希思罗AI | G Free-账密 2fa AT（不保AT失效 ） ——适合各类业务(可网页，除Codex) | ¥0.06 | 成品号 | — | 987 | https://aiprice.club/market/shop/16688-s872517 |
 | AI-Tibo-Aster （源头代理对接：GPT666）可开票 | OpenAI Free/ 未接马/纯iCloud注册高品质/发货格式(账户-密码-2FA-AT） | ¥0.06 | 成品号 | — | 3 | https://aiprice.club/market/shop/catfk-lmqicu |
-| 小小杂货铺 | G Free-账密 2fa AT（不保AT失效 ） ——适合各类业务(可网页，除Codex) | ¥0.07 | 成品号 | — | 987 | https://aiprice.club/market/shop/16688-s571979 |
 | 爱上ai | OpenAI Free/ 未接马/纯iCloud注册高品质/发货格式(账户-密码-2FA-AT） | ¥0.07 | 成品号 | — | 3 | https://aiprice.club/market/shop/catfk-plus |
 | 超级棒棒糖小铺 | G Free-账密 2fa AT（不保AT失效 ） ——适合各类业务(可网页，除Codex) | ¥0.07 | 成品号 | — | 987 | https://aiprice.club/market/shop/16688-s744773 |
+| 小小杂货铺 | G Free-账密 2fa AT（不保AT失效 ） ——适合各类业务(可网页，除Codex) | ¥0.07 | 成品号 | — | 987 | https://aiprice.club/market/shop/16688-s571979 |
 | 爱搜 AISO | G Free-账密 2fa AT（不保AT失效 ） ——适合各类业务(可网页，除Codex) | ¥0.07 | 成品号 | — | 987 | https://aiprice.club/market/shop/16688-aiso |
 | 路飞AI-低价商品汇总 | OpenAI Free/ 未接马/纯iCloud注册高品质/发货格式(账户-密码-2FA-AT） | ¥0.08 | 成品号 | — | 3 | https://aiprice.club/market/shop/catfk-lufei |
-| 牟利ai | G Free-账密 AT-长效outlook-适合各类业务(可网页，除Codex) | ¥0.10 | 成品号 | — | 360 | https://aiprice.club/market/shop/ldxp-2vwx76a4 |
-| FT7 | G Free/1~3个月Go半价资格号/一号一住宅IP | ¥0.10 | — | — | 2279 | https://aiprice.club/market/shop/ldxp-ft7 |
-| aicloudhub | G Free-账密 RT-长效邮箱-适合各类业务(可网页反代，除Codex) | ¥0.10 | 成品号 | — | 1646 | https://aiprice.club/market/shop/ldxp-aicloudhub |
 | 拉朋友购买可以找客服领优惠卷 | OpenAI Free/ 未接马/纯iCloud注册高品质/发货格式(账户-密码-2FA-AT） | ¥0.10 | 成品号 | — | 3 | https://aiprice.club/market/shop/catfk-2l361b33 |
-| 优质AI科技 | G Free-账密 AT-长效outlook-适合各类业务(可网页，除Codex) | ¥0.11 | 成品号 | — | 160 | https://aiprice.club/market/shop/ldxp-youzhi |
-| 毛毛AI货源 | G free-未接吗AT—家宽注册-duck鸭👉-账密2fa-可生图 | ¥0.12 | 成品号 | — | 5252 | https://aiprice.club/market/shop/ldxp-9s9n5v82 |
-| 壹号铺 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-yihaopu |
-| ai批发 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-s661796 |
-| 爪爪AI专卖 | G free-未接吗AT—家宽注册-duck鸭👉-账密2fa-可生图 | ¥0.13 | 成品号 | — | 5252 | https://aiprice.club/market/shop/ldxp-kiv8orxv |
-| 一梦AI货源 招代理 对接吗yimeng | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-s104052 |
-| 鸭鸭小店 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 126 | https://aiprice.club/market/shop/16688-wsxyt |
-| 梦泽AI | G Free-账密 AT-长效outlook-适合各类业务(可网页，除Codex) | ¥0.13 | 成品号 | — | 360 | https://aiprice.club/market/shop/ldxp-mengze |
-| AI订阅小店 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-s676320 |
+| aicloudhub | G Free-账密 RT-长效邮箱-适合各类业务(可网页反代，除Codex) | ¥0.10 | 成品号 | — | 1626 | https://aiprice.club/market/shop/ldxp-aicloudhub |
+| FT7 | G Free/1~3个月Go半价资格号/一号一住宅IP | ¥0.10 | — | — | 2279 | https://aiprice.club/market/shop/ldxp-ft7 |
+| 优质AI科技 | G Free-账密 AT-长效outlook-适合各类业务(可网页，除Codex) | ¥0.11 | 成品号 | — | 359 | https://aiprice.club/market/shop/ldxp-youzhi |
+| 毛毛AI货源 | G free-未接吗AT—家宽注册-duck鸭👉-账密2fa-可生图 | ¥0.12 | 成品号 | — | 5152 | https://aiprice.club/market/shop/ldxp-9s9n5v82 |
+| 爪爪AI专卖 | G free-未接吗AT—家宽注册-duck鸭👉-账密2fa-可生图 | ¥0.13 | 成品号 | — | 5202 | https://aiprice.club/market/shop/ldxp-kiv8orxv |
+| 鸭鸭小店 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-wsxyt |
 | 源点数字 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-s396555 |
-| 雪樱小铺 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.14 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-s343457 |
+| 壹号铺 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-yihaopu |
+| 一梦AI货源 招代理 对接吗yimeng | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-s104052 |
+| ai批发 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.13 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-s661796 |
+| 梦泽AI | G Free-账密 AT-长效outlook-适合各类业务(可网页，除Codex) | ¥0.13 | 成品号 | — | 349 | https://aiprice.club/market/shop/ldxp-mengze |
+| token | G free-未接吗AT—家宽注册-duck鸭👉-账密2fa-可生图 | ¥0.14 | 成品号 | — | 5202 | https://aiprice.club/market/shop/ldxp-9prhqpvp |
+| 梦景AI小铺 | codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-量大可优惠 | ¥0.14 | 成品号 | — | 125 | https://aiprice.club/market/shop/16688-s211613 |
+| 诚心优选 | G free-未接吗AT—家宽注册-duck鸭👉-账密2fa-可生图 | ¥0.14 | 成品号 | — | 5202 | https://aiprice.club/market/shop/ldxp-83vq1aas |
 
 ---
 

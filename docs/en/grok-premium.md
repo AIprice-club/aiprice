@@ -52,6 +52,7 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Hong Kong SAR China | App Store | HK$ 228.00 | $29.10 | included |
 | Thailand | App Store | ฿999.00 | $29.39 | included |
 | Taiwan | App Store | $990.00 | $29.99 | included |
+| United States | website | $30.00 | $30.00 | plus tax |
 | Botswana | App Store | USD 30.00 | $30.00 | included |
 | Algeria | App Store | $30.00 | $30.00 | included |
 | Grenada | App Store | USD 30.00 | $30.00 | included |
@@ -78,7 +79,6 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Dominica | App Store | USD 30.00 | $30.00 | included |
 | Paraguay | App Store | USD 30.00 | $30.00 | included |
 | Ecuador | App Store | USD 30.00 | $30.00 | included |
-| United States | website | $30.00 | $30.00 | plus tax |
 | Kuwait | App Store | $30.00 | $30.00 | included |
 | St. Lucia | App Store | USD 30.00 | $30.00 | included |
 | Bhutan | App Store | USD 30.00 | $30.00 | included |
@@ -157,15 +157,15 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Colombia | App Store | $ 129.900,00 | $37.47 | included |
 | Bulgaria | App Store | 34,99 € | $37.87 | included |
 | Croatia | App Store | 35,00 € | $37.88 | included |
-| Portugal | App Store | 35,00 € | $37.88 | included |
-| Slovakia | App Store | 35,00 € | $37.88 | included |
 | Bosnia & Herzegovina | App Store | 35,00 € | $37.88 | included |
+| Portugal | App Store | 35,00 € | $37.88 | included |
 | Lithuania | App Store | 35,00 € | $37.88 | included |
 | Greece | App Store | 35,00 € | $37.88 | included |
 | Luxembourg | App Store | 35,00 € | $37.88 | included |
+| Slovakia | App Store | 35,00 € | $37.88 | included |
+| Cyprus | App Store | 35,00 € | $37.88 | included |
 | France | App Store | 35,00 € | $37.88 | included |
 | Finland | App Store | 35,00 € | $37.88 | included |
-| Cyprus | App Store | 35,00 € | $37.88 | included |
 | Germany | App Store | 35,00 € | $37.88 | included |
 | Belgium | App Store | 35,00 € | $37.88 | included |
 | Estonia | App Store | 35,00 € | $37.88 | included |
@@ -190,8 +190,8 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Côte d’Ivoire | App Store | 40,00 $US | $40.00 | included |
 | Armenia | App Store | USD 40.00 | $40.00 | included |
 | Georgia | App Store | USD 40.00 | $40.00 | included |
-| Senegal | App Store | USD 40.00 | $40.00 | included |
 | Ghana | App Store | USD 40.00 | $40.00 | included |
+| Senegal | App Store | USD 40.00 | $40.00 | included |
 | Cameroon | App Store | 40,00 $US | $40.00 | included |
 | Kenya | App Store | USD 40.00 | $40.00 | included |
 | Uganda | App Store | USD 40.00 | $40.00 | included |

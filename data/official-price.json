@@ -1,7 +1,7 @@
 {
   "source": "https://aiprice.club/",
   "license": "CC BY 4.0，转载请注明来源 AI价网（aiprice.club）并附 https://aiprice.club/ 链接",
-  "updated_at": "2026-12-07T08:22:57+08:00",
+  "updated_at": "2026-12-07T17:52:40+08:00",
   "count": 18,
   "fields": [
     "date",
@@ -18,7 +18,7 @@
       "plan": "GPT Go",
       "url": "https://aiprice.club/official-price/gpt-go",
       "us_price": "$8.00（约 ¥53）",
-      "cheapest_region": "印度尼西亚 App Store Rp 75ribu（约 ¥27）",
+      "cheapest_region": "印度尼西亚官网 IDR 75,000（约 ¥27）",
       "cheapest_cny": 27,
       "regions": 233
     },
@@ -26,7 +26,7 @@
       "date": "2026-12-07",
       "plan": "GPT Plus",
       "url": "https://aiprice.club/official-price/gpt-plus",
-      "us_price": "$20.00（约 ¥134）",
+      "us_price": "$20.00（约 ¥133）",
       "cheapest_region": "菲律宾 App Store ₱ 999.00（约 ¥104）",
       "cheapest_cny": 104,
       "regions": 233
@@ -35,34 +35,34 @@
       "date": "2026-12-07",
       "plan": "GPT Pro 100 (GPT Pro 5x)",
       "url": "https://aiprice.club/official-price/gpt-pro-100",
-      "us_price": "$100.00（约 ¥669）",
-      "cheapest_region": "墨西哥官网 MX$1,700.00（约 ¥575）",
-      "cheapest_cny": 575,
+      "us_price": "$100.00（约 ¥667）",
+      "cheapest_region": "墨西哥官网 MX$1,700.00（约 ¥574）",
+      "cheapest_cny": 574,
       "regions": 233
     },
     {
       "date": "2026-12-07",
       "plan": "GPT Pro 200 (GPT Pro 20x)",
       "url": "https://aiprice.club/official-price/gpt-pro-200",
-      "us_price": "$200.00（约 ¥1337）",
-      "cheapest_region": "菲律宾 App Store ₱ 9,990.00（约 ¥1042）",
-      "cheapest_cny": 1042,
+      "us_price": "$200.00（约 ¥1335）",
+      "cheapest_region": "菲律宾官网 ₱9,990.00（约 ¥1040）",
+      "cheapest_cny": 1040,
       "regions": 233
     },
     {
       "date": "2026-12-07",
       "plan": "GPT Pro 500",
       "url": "https://aiprice.club/official-price/gpt-pro-500",
-      "us_price": "$500.00（约 ¥3343）",
-      "cheapest_region": "墨西哥官网 MX$8,500.00（约 ¥2875）",
-      "cheapest_cny": 2875,
+      "us_price": "$500.00（约 ¥3337）",
+      "cheapest_region": "墨西哥官网 MX$8,500.00（约 ¥2870）",
+      "cheapest_cny": 2870,
       "regions": 233
     },
     {
       "date": "2026-12-07",
       "plan": "Claude Pro",
       "url": "https://aiprice.club/official-price/claude-pro",
-      "us_price": "$20.00（约 ¥134）",
+      "us_price": "$20.00（约 ¥133）",
       "cheapest_region": "巴基斯坦 App Store Rs 4,900.00（约 ¥119）",
       "cheapest_cny": 119,
       "regions": 237
@@ -71,18 +71,18 @@
       "date": "2026-12-07",
       "plan": "Claude Max 5x (Max $100)",
       "url": "https://aiprice.club/official-price/claude-max-5x",
-      "us_price": "$100.00（约 ¥669）",
-      "cheapest_region": "巴西官网 R$550.00（约 ¥648）",
-      "cheapest_cny": 648,
+      "us_price": "$100.00（约 ¥667）",
+      "cheapest_region": "巴西官网 R$550.00（约 ¥644）",
+      "cheapest_cny": 644,
       "regions": 237
     },
     {
       "date": "2026-12-07",
       "plan": "Claude Max 20x (Ultra)",
       "url": "https://aiprice.club/official-price/claude-max-20x",
-      "us_price": "$200.00（约 ¥1337）",
-      "cheapest_region": "巴西官网 R$1,100.00（约 ¥1295）",
-      "cheapest_cny": 1295,
+      "us_price": "$200.00（约 ¥1335）",
+      "cheapest_region": "巴西官网 R$1,100.00（约 ¥1288）",
+      "cheapest_cny": 1288,
       "regions": 237
     },
     {
@@ -134,7 +134,7 @@
       "date": "2026-12-07",
       "plan": "Grok Premium (SuperGrok)",
       "url": "https://aiprice.club/official-price/grok-premium",
-      "us_price": "$30.00（约 ¥201）",
+      "us_price": "$30.00（约 ¥200）",
       "cheapest_region": "土耳其 App Store ₺1.299,99（约 ¥171）",
       "cheapest_cny": 171,
       "regions": 158
@@ -143,7 +143,7 @@
       "date": "2026-12-07",
       "plan": "Grok Super",
       "url": "https://aiprice.club/official-price/grok-super",
-      "us_price": "$100.00（约 ¥669）",
+      "us_price": "$100.00（约 ¥667）",
       "cheapest_region": "巴基斯坦 App Store Rs 24,900.00（约 ¥603）",
       "cheapest_cny": 603,
       "regions": 161
@@ -152,9 +152,9 @@
       "date": "2026-12-07",
       "plan": "Grok Ultra",
       "url": "https://aiprice.club/official-price/grok-ultra",
-      "us_price": "$200.00（约 ¥1337）",
-      "cheapest_region": "美国官网 $200.00（约 ¥1337）",
-      "cheapest_cny": 1337,
+      "us_price": "$200.00（约 ¥1335）",
+      "cheapest_region": "美国官网 $200.00（约 ¥1335）",
+      "cheapest_cny": 1335,
       "regions": 1
     },
     {

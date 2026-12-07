@@ -50,7 +50,7 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Chile | App Store | $99.990 | $97.25 | included |
 | Türkiye | App Store | ₺4.999,99 | $98.10 | included |
 | Australia | App Store | $150.00 | $98.73 | included |
-| Mozambique | App Store | USD 100.00 | $100.00 | included |
+| United States | website | $100.00 | $100.00 | plus tax |
 | Morocco | App Store | $100.00 | $100.00 | included |
 | Burkina Faso | App Store | USD 100.00 | $100.00 | included |
 | Micronesia | App Store | USD 100.00 | $100.00 | included |
@@ -82,6 +82,10 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Suriname | App Store | USD 100.00 | $100.00 | included |
 | Belize | App Store | USD 100.00 | $100.00 | included |
 | Antigua & Barbuda | App Store | USD 100.00 | $100.00 | included |
+| Costa Rica | App Store | USD 100.00 | $100.00 | included |
+| Cape Verde | App Store | USD 100.00 | $100.00 | included |
+| Seychelles | App Store | USD 100.00 | $100.00 | included |
+| Guinea-Bissau | App Store | USD 100.00 | $100.00 | included |
 | Palau | App Store | USD 100.00 | $100.00 | included |
 | Eswatini | App Store | USD 100.00 | $100.00 | included |
 | Malawi | App Store | USD 100.00 | $100.00 | included |
@@ -92,6 +96,7 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Brunei | App Store | USD 100.00 | $100.00 | included |
 | Laos | App Store | USD 100.00 | $100.00 | included |
 | St. Lucia | App Store | USD 100.00 | $100.00 | included |
+| Mozambique | App Store | USD 100.00 | $100.00 | included |
 | Mali | App Store | USD 100.00 | $100.00 | included |
 | Tunisia | App Store | $100.00 | $100.00 | included |
 | Mongolia | App Store | USD 100.00 | $100.00 | included |
@@ -101,10 +106,6 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Gabon | App Store | USD 100.00 | $100.00 | included |
 | Liberia | App Store | USD 100.00 | $100.00 | included |
 | São Tomé & Príncipe | App Store | USD 100.00 | $100.00 | included |
-| Costa Rica | App Store | USD 100.00 | $100.00 | included |
-| Cape Verde | App Store | USD 100.00 | $100.00 | included |
-| Seychelles | App Store | USD 100.00 | $100.00 | included |
-| Guinea-Bissau | App Store | USD 100.00 | $100.00 | included |
 | Dominica | App Store | USD 100.00 | $100.00 | included |
 | Algeria | App Store | $100.00 | $100.00 | included |
 | Bhutan | App Store | USD 100.00 | $100.00 | included |
@@ -113,7 +114,6 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Cambodia | App Store | USD 100.00 | $100.00 | included |
 | Vanuatu | App Store | USD 100.00 | $100.00 | included |
 | Fiji | App Store | USD 100.00 | $100.00 | included |
-| United States | website | $100.00 | $100.00 | plus tax |
 | Kuwait | App Store | $100.00 | $100.00 | included |
 | Rwanda | App Store | USD 100.00 | $100.00 | included |
 | Dominican Republic | App Store | USD 100.00 | $100.00 | included |
