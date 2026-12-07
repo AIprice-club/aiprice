@@ -11,9 +11,11 @@
 from __future__ import annotations
 
 import csv
+import gzip
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -41,9 +43,12 @@ LINK_ROW = re.compile(r'^\|\s*\[(?P<name>[^\]]+)\]\((?P<url>https://aiprice\.clu
 # ---------- 取数 ----------
 
 def fetch(url: str) -> str:
-    req = urllib.request.Request(url, headers={'User-Agent': UA})
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Encoding': 'gzip'})
     with urllib.request.urlopen(req, timeout=60) as resp:
-        return resp.read().decode('utf-8')
+        body = resp.read()
+        if resp.headers.get('Content-Encoding') == 'gzip':
+            body = gzip.decompress(body)
+        return body.decode('utf-8')
 
 
 def fetch_optional(url: str) -> str | None:
@@ -215,6 +220,91 @@ def cny_from_cheapest(text: str) -> str:
     return m.group(1).replace(',', '') if m else ''
 
 
+# ---------- docs/ 下的分页 ----------
+
+DOCS = ROOT / 'docs'
+# 只给 AI 会员做分页；邮箱、接码、虚拟卡这些不做
+AI_SLUG = re.compile(r'^(gpt|claude|gemini|grok|supergrok|cursor|copilot|muse)')
+
+
+def slug_of(url: str) -> str:
+    return url.rstrip('/').rsplit('/', 1)[-1]
+
+
+def page_text(md: str | None, live: str, more: str, back: str) -> str | None:
+    """网站的 Markdown 版加上实时页链接和返回链接；内容不对（不是 Markdown、太短）返回 None。"""
+    if not md or not md.startswith('# ') or len(md) < 400:
+        return None
+    title, _, body = md.partition('\n')
+    body = re.sub(r'https://aiprice\.club/md/([\w/-]+)\.md', r'https://aiprice.club/\1', body)
+    if '/market/category/' in live:  # 店名里偶尔带着店铺网址；仓库只放数据，不放店铺链接
+        body = re.sub(r'https?://(?!aiprice\.club)[^\s（）()，。、]+', '', body)
+    return f'{title}\n\n**[{more}]({live})** · {back}\n{body.rstrip()}\n\n---\n\n**[{more}]({live})** · {back}\n'
+
+
+def write_page(path: Path, text: str | None) -> bool:
+    """写一页；这次没取到就保留上一份。返回这一页现在有没有。"""
+    if text:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding='utf-8')
+    return path.exists()
+
+
+def write_pages(d: dict) -> dict:
+    """每个 AI 会员一页卡网价、每个官方套餐一页各国价（中文和英文）。返回写好的页面：{'kawang': {slug}, 'official': {slug}, 'en': {slug}}"""
+    done: dict[str, set] = {'kawang': set(), 'official': set(), 'en': set()}
+    jobs = [('kawang', r['url'], f'{SITE}/md/market/category/{slug_of(r["url"])}.md') for r in d['kawang'] if AI_SLUG.match(slug_of(r['url']))]
+    jobs += [('official', r['url'], f'{SITE}/md/official-price/{slug_of(r["url"])}.md') for r in d['official']]
+    jobs += [('en', f'{SITE}/en/official-price/{slug_of(r["url"])}', f'{SITE}/md/en/official-price/{slug_of(r["url"])}.md') for r in d['official']]
+    labels = {
+        'kawang': ('看实时价格和全部店铺', '[返回总表](../../README.md)'),
+        'official': ('看全部国家和地区的实时价格', '[返回总表](../../README.md)'),
+        'en': ('See live prices for every country', '[Back to overview](../../README.en.md)'),
+    }
+    for kind, live, source in jobs:
+        slug = slug_of(live)
+        more, back = labels[kind]
+        if write_page(DOCS / kind / f'{slug}.md', page_text(fetch_optional(source), live, more, back)):
+            done[kind].add(slug)
+        time.sleep(0.5)
+    return done
+
+
+def readme_en(d: dict, pages: dict) -> str | None:
+    """英文首页：各套餐最便宜的国家。表格取自网站的英文总览页。"""
+    md = fetch_optional(f'{SITE}/md/en/official-price.md')
+    if not md or not md.startswith('# '):
+        return None
+    rows = []
+    for line in md.splitlines():
+        cells = [c.strip() for c in line.strip().strip('|').split('|')]
+        m = re.search(r'/md/en/official-price/([\w-]+)\.md', line)
+        if len(cells) < 7 or not m:
+            continue
+        slug = m.group(1)
+        detail = f'[details](docs/en/{slug}.md)' if slug in pages['en'] else ''
+        rows.append(f'| [{cells[0]}]({SITE}/en/official-price/{slug}) | {cells[1]} | {cells[2]} | {cells[3]} | {cells[4]} | {cells[5]} | {detail} |')
+    if len(rows) < 5:
+        return None
+    title = md.splitlines()[0][2:].strip()
+    lead = next((p for p in md.split('\n\n') if p.startswith('As of ')), '')
+    table = '\n'.join(rows)
+    return f"""# {title}
+
+[中文说明](README.md) · [Live site]({SITE}/en/official-price)
+
+{lead}
+
+| Plan | Cheapest country | Local price | USD / month | US price | Regions | Page |
+| --- | --- | --- | --- | --- | --- | --- |
+{table}
+
+Data is refreshed daily by [GitHub Actions](.github/workflows/update.yml) and released under [CC BY 4.0](LICENSE). Please credit AIPrice with a link to {SITE}/ when you use it. CSV and JSON files are in [data/](data/).
+
+AIPrice only compares public prices and sells nothing. Subscribing from another country may require a local payment method, and each provider's terms apply.
+"""
+
+
 # ---------- README ----------
 
 def badge(label: str, message: str, color: str, logo: str = '') -> str:
@@ -300,13 +390,15 @@ def readme(d: dict, extra: dict) -> str:
         ai_anchor,
         ('开放数据', '#开放数据'),
         ('TokenPrice', '#姊妹站-tokenprice'),
-        ('English', '#english-summary'),
+        ('English', 'README.en.md'),
     ])
 
+    pages = extra['pages']
+    doc = lambda kind, url, text: f'[{text}](docs/{kind}/{slug_of(url)}.md)' if slug_of(url) in pages[kind] else ''
     kawang_table = '\n'.join(
-        f"| [{r['name']}]({r['url']}) | {r['lowest']} | {r['shops']} | {r['offers']} |" for r in d['kawang'])
+        f"| [{r['name']}]({r['url']}) | {r['lowest']} | {r['shops']} | {r['offers']} | {doc('kawang', r['url'], '价格说明')} |" for r in d['kawang'])
     official_table = '\n'.join(
-        f"| [{r['name']}]({r['url']}) | {r['us']} | {r['cheapest']} | {r['regions']} |" for r in d['official'])
+        f"| [{r['name']}]({r['url']}) | {r['us']} | {r['cheapest']} | {r['regions']} | {doc('official', r['url'], '各国价格')} |" for r in d['official'])
 
     official_row = f'{plans} 个套餐，覆盖 {regions_text}'
     if entries:
@@ -331,7 +423,7 @@ def readme(d: dict, extra: dict) -> str:
 
 <sub>截图拍摄于 {SCREENSHOT_DATE}，页面上的数字以 [aiprice.club]({SITE}/) 实时显示为准。</sub>
 
-[AI价网（aiprice.club）]({SITE}/)是 AI 会员订阅比价网站：每小时采集卡网上 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok、Cursor 等账号与订阅的价格和库存，按标准商品归类后给出有货最低价；同时对比官方订阅在各国家和地区的官网价和 App Store 价。网站只比价、不卖货。
+[AI价网（aiprice.club）]({SITE}/)，英文名 AIPrice，也有人叫 AI价格网、AI比价网，是 AI 会员订阅比价网站：每小时采集卡网上 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok、Cursor 等账号与订阅的价格和库存，按标准商品归类后给出有货最低价；同时对比官方订阅在各国家和地区的官网价和 App Store 价。网站只比价、不卖货。
 
 本仓库由 GitHub Actions 每天自动同步一次汇总数据。数据时间：{stamp}（北京时间）。
 
@@ -364,16 +456,16 @@ def readme(d: dict, extra: dict) -> str:
 
 {day} 的有货最低价，共 {len(d['kawang'])} 个商品。点商品名看全部店铺的报价、库存和交付方式。
 
-| 商品 | 最低价 | 店铺数 | 有货报价 |
-| --- | --- | --- | --- |
+| 商品 | 最低价 | 店铺数 | 有货报价 | 说明 |
+| --- | --- | --- | --- | --- |
 {kawang_table}
 
 ## 官方订阅哪个地区最便宜
 
 {day} 的数据。官网直购价和 App Store 内购价，按当日汇率折算人民币。点套餐名看全部地区排名。
 
-| 订阅 | 美区 | 最便宜地区 | 地区数 |
-| --- | --- | --- | --- |
+| 订阅 | 美区 | 最便宜地区 | 地区数 | 说明 |
+| --- | --- | --- | --- | --- |
 {official_table}
 
 更多：[价格变动]({SITE}/price-changes) · [大模型 API 官方价格对比]({SITE}/llm-gateway/official-api-price) · [API 中转站价格榜]({SITE}/llm-gateway) · [AI 订阅术语表]({SITE}/glossary)
@@ -461,11 +553,16 @@ def main() -> None:
     write_json(DATA / 'official-price.json', d['at'], o_header, o_rows, {'cheapest_cny', 'regions'})
     append_history(DATA / 'history' / 'official-price.csv', o_header, day, o_rows)
 
+    extra['pages'] = write_pages(d)
+    english = readme_en(d, extra['pages'])
+    if english:
+        (ROOT / 'README.en.md').write_text(english, encoding='utf-8')
     (ROOT / 'README.md').write_text(readme(d, extra), encoding='utf-8')
     print(f"{day}: 卡网 {len(k_rows)} 行，官方 {len(o_rows)} 行；"
           f"官方价地区 {extra['official'].get('regions', '—')}、条数 {extra['official'].get('entries', '—')}；"
           f"QQ 群 {extra['qq']['number'] if extra['qq'] else '—'}；TokenPrice 中转站 {extra['relays'] or '—'}；"
-          f"MCP 一节 {'显示' if extra['mcp'] else '未显示（aiprice-mcp 未公开或无 bin）'}",
+          f"MCP 一节 {'显示' if extra['mcp'] else '未显示（aiprice-mcp 未公开或无 bin）'}；"
+          f"分页 卡网 {len(extra['pages']['kawang'])}、官方 {len(extra['pages']['official'])}、英文 {len(extra['pages']['en'])}",
           file=sys.stderr)
 
 
