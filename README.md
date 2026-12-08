@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://aiprice.club/"><img src="assets/logo.svg" width="88" height="88" alt="AI价网"></a>
   <h1>AI价网 · 卡网比价与 AI 订阅价格数据</h1>
-  <p>把 1,987 家卡网店铺的 ChatGPT、Claude、Gemini、Grok 报价，和官方订阅在 244 个国家和地区的价格放在一起比。</p>
+  <p>把 1,989 家卡网店铺的 ChatGPT、Claude、Gemini、Grok 报价，和官方订阅在 244 个国家和地区的价格放在一起比。</p>
   <p>
   <a href="https://aiprice.club/"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-aiprice.club-15803d" alt="AI价网"></a>
   <a href="https://github.com/AIprice-club/aiprice/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/AIprice-club/aiprice/update.yml?label=%E6%AF%8F%E6%97%A5%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0" alt="每日自动更新"></a>
@@ -19,16 +19,16 @@
 
 [AI价网（aiprice.club）](https://aiprice.club/)，英文名 AIPrice，也有人叫 AI价格网、AI比价网，是 AI 会员订阅比价网站：每小时采集卡网上 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok、Cursor 等账号与订阅的价格和库存，按标准商品归类后给出有货最低价；同时对比官方订阅在各国家和地区的官网价和 App Store 价。网站只比价、不卖货。
 
-本仓库由 GitHub Actions 每天自动同步一次汇总数据。数据时间：2026-12-07 17:52（北京时间）。
+本仓库由 GitHub Actions 每天自动同步一次汇总数据。数据时间：2026-12-08 19:53（北京时间）。
 
 ## 为什么用 AI价网
 
-下面的数字由脚本在 2026-12-07 从网站读取，每天自动刷新，都可以在网站上核实。
+下面的数字由脚本在 2026-12-08 从网站读取，每天自动刷新，都可以在网站上核实。
 
 | 项目 | 数字 | 在哪核实 |
 | --- | --- | --- |
-| 卡网店铺 | 1,987 家（只算核验在线、有在售商品的店铺） | [首页](https://aiprice.club/)标题下方 |
-| 卡网报价 | 70,573 条 | [首页](https://aiprice.club/)、[全部报价](https://aiprice.club/market) |
+| 卡网店铺 | 1,989 家（只算核验在线、有在售商品的店铺） | [首页](https://aiprice.club/)标题下方 |
+| 卡网报价 | 72,149 条 | [首页](https://aiprice.club/)、[全部报价](https://aiprice.club/market) |
 | 官方订阅价 | 18 个套餐，覆盖 244 个国家和地区，官网和 App Store 共 4,227 条 | [官方订阅价格对比](https://aiprice.club/official-price) |
 | 更新频率 | 卡网价格和库存每小时采集一轮；官方订阅价每 12 小时一次 | [数据说明](https://aiprice.club/methodology) |
 | API 中转站 | 4,038 家（姊妹站 TokenPrice） | [tokenprice.cc](https://tokenprice.cc/) |
@@ -48,77 +48,77 @@
 
 ## 卡网最低价
 
-2026-12-07 的有货最低价，共 43 个商品。点商品名看全部店铺的报价、库存和交付方式。
+2026-12-08 的有货最低价，共 43 个商品。点商品名看全部店铺的报价、库存和交付方式。
 
 | 商品 | 最低价 | 店铺数 | 有货报价 | 说明 |
 | --- | --- | --- | --- | --- |
-| [GPT Plus](https://aiprice.club/market/category/gpt-plus) | ¥11.88 | 1340 | 10486 | [价格说明](docs/kawang/gpt-plus.md) |
-| [接码](https://aiprice.club/market/category/phone-verification) | ¥0.02 | 891 | 7112 |  |
-| [中转站](https://aiprice.club/market/category/api-gateway) | ¥8.00 | 957 | 5550 |  |
-| [GPT Pro 100](https://aiprice.club/market/category/gpt-pro-100) | ¥400.00 | 982 | 4021 | [价格说明](docs/kawang/gpt-pro-100.md) |
-| [GPT Pro 200](https://aiprice.club/market/category/gpt-pro-200) | ¥584.99 | 950 | 3771 | [价格说明](docs/kawang/gpt-pro-200.md) |
-| [Gmail](https://aiprice.club/market/category/gmail) | ¥0.03 | 614 | 1869 |  |
-| [Gemini Pro](https://aiprice.club/market/category/gemini-pro) | ¥16.50 | 636 | 1906 | [价格说明](docs/kawang/gemini-pro.md) |
-| [GPT Team](https://aiprice.club/market/category/gpt-team) | ¥15.00 | 489 | 1435 | [价格说明](docs/kawang/gpt-team.md) |
-| [Outlook](https://aiprice.club/market/category/outlook) | ¥0.03 | 406 | 1552 |  |
-| [Muse](https://aiprice.club/market/category/muse) | ¥0.02 | 397 | 1461 | [价格说明](docs/kawang/muse.md) |
-| [GPT Free](https://aiprice.club/market/category/gpt-free) | ¥0.02 | 371 | 1411 | [价格说明](docs/kawang/gpt-free.md) |
-| [GPT Pro 500](https://aiprice.club/market/category/gpt-pro-500) | ¥1350.00 | 424 | 1483 | [价格说明](docs/kawang/gpt-pro-500.md) |
-| [KYC](https://aiprice.club/market/category/kyc) | ¥55.00 | 254 | 1366 |  |
-| [GPT](https://aiprice.club/market/category/gpt) | ¥8.60 | 393 | 1376 | [价格说明](docs/kawang/gpt.md) |
-| [GPT Team 5x](https://aiprice.club/market/category/gpt-team-5x) | ¥25.10 | 240 | 241 | [价格说明](docs/kawang/gpt-team-5x.md) |
-| [GPT Go](https://aiprice.club/market/category/gpt-go) | ¥18.75 | 432 | 979 | [价格说明](docs/kawang/gpt-go.md) |
-| [Claude Pro](https://aiprice.club/market/category/claude-pro) | ¥139.00 | 374 | 657 | [价格说明](docs/kawang/claude-pro.md) |
-| [Gemini Ultra 20x](https://aiprice.club/market/category/gemini-ultra-20x) | ¥169.80 | 333 | 846 | [价格说明](docs/kawang/gemini-ultra-20x.md) |
-| [iCloud 邮箱](https://aiprice.club/market/category/icloud) | ¥0.02 | 291 | 647 |  |
-| [Gemini Ultra 5x](https://aiprice.club/market/category/gemini-ultra-5x) | ¥88.00 | 334 | 710 | [价格说明](docs/kawang/gemini-ultra-5x.md) |
-| [Gemini](https://aiprice.club/market/category/gemini) | ¥3.90 | 340 | 481 | [价格说明](docs/kawang/gemini.md) |
-| [Claude Max 5x](https://aiprice.club/market/category/claude-max-5x) | ¥490.00 | 319 | 696 | [价格说明](docs/kawang/claude-max-5x.md) |
-| [Grok Plus](https://aiprice.club/market/category/grok-plus) | ¥41.50 | 324 | 660 | [价格说明](docs/kawang/grok-plus.md) |
-| [Grok Premium](https://aiprice.club/market/category/grok-premium) | ¥93.09 | 314 | 503 | [价格说明](docs/kawang/grok-premium.md) |
-| [Claude Max 20x](https://aiprice.club/market/category/claude-max-20x) | ¥1050.00 | 258 | 596 | [价格说明](docs/kawang/claude-max-20x.md) |
-| [Grok Ultra](https://aiprice.club/market/category/grok-ultra) | ¥520.00 | 257 | 481 | [价格说明](docs/kawang/grok-ultra.md) |
-| [Claude Free](https://aiprice.club/market/category/claude-free) | ¥1.75 | 187 | 361 | [价格说明](docs/kawang/claude-free.md) |
-| [Grok Super](https://aiprice.club/market/category/grok-super) | ¥335.00 | 246 | 409 | [价格说明](docs/kawang/grok-super.md) |
-| [Cursor](https://aiprice.club/market/category/cursor) | ¥30.00 | 156 | 343 | [价格说明](docs/kawang/cursor.md) |
-| [虚拟卡](https://aiprice.club/market/category/vcc) | ¥6.50 | 104 | 310 |  |
-| [Gemini Plus](https://aiprice.club/market/category/gemini-plus) | ¥7.00 | 186 | 127 | [价格说明](docs/kawang/gemini-plus.md) |
-| [Claude](https://aiprice.club/market/category/claude) | ¥19.90 | 120 | 209 | [价格说明](docs/kawang/claude.md) |
+| [GPT Plus](https://aiprice.club/market/category/gpt-plus) | ¥11.88 | 1333 | 10499 | [价格说明](docs/kawang/gpt-plus.md) |
+| [接码](https://aiprice.club/market/category/phone-verification) | ¥0.02 | 895 | 6948 |  |
+| [中转站](https://aiprice.club/market/category/api-gateway) | ¥8.00 | 963 | 5610 |  |
+| [GPT Pro 100](https://aiprice.club/market/category/gpt-pro-100) | ¥400.00 | 985 | 3974 | [价格说明](docs/kawang/gpt-pro-100.md) |
+| [GPT Pro 200](https://aiprice.club/market/category/gpt-pro-200) | ¥585.00 | 956 | 3815 | [价格说明](docs/kawang/gpt-pro-200.md) |
+| [Gmail](https://aiprice.club/market/category/gmail) | ¥0.03 | 619 | 1959 |  |
+| [GPT Team](https://aiprice.club/market/category/gpt-team) | ¥8.00 | 507 | 2011 | [价格说明](docs/kawang/gpt-team.md) |
+| [Gemini Pro](https://aiprice.club/market/category/gemini-pro) | ¥15.00 | 678 | 2073 | [价格说明](docs/kawang/gemini-pro.md) |
+| [Outlook](https://aiprice.club/market/category/outlook) | ¥0.03 | 411 | 1556 |  |
+| [Muse](https://aiprice.club/market/category/muse) | ¥0.02 | 406 | 1502 | [价格说明](docs/kawang/muse.md) |
+| [GPT Free](https://aiprice.club/market/category/gpt-free) | ¥0.02 | 385 | 1421 | [价格说明](docs/kawang/gpt-free.md) |
+| [GPT Pro 500](https://aiprice.club/market/category/gpt-pro-500) | ¥1242.00 | 431 | 1509 | [价格说明](docs/kawang/gpt-pro-500.md) |
+| [GPT](https://aiprice.club/market/category/gpt) | ¥9.20 | 404 | 1430 | [价格说明](docs/kawang/gpt.md) |
+| [KYC](https://aiprice.club/market/category/kyc) | ¥48.00 | 253 | 1362 |  |
+| [Claude Pro](https://aiprice.club/market/category/claude-pro) | ¥139.00 | 383 | 704 | [价格说明](docs/kawang/claude-pro.md) |
+| [GPT Go](https://aiprice.club/market/category/gpt-go) | ¥18.00 | 438 | 1020 | [价格说明](docs/kawang/gpt-go.md) |
+| [Gemini Ultra 20x](https://aiprice.club/market/category/gemini-ultra-20x) | ¥174.80 | 346 | 878 | [价格说明](docs/kawang/gemini-ultra-20x.md) |
+| [GPT Team 5x](https://aiprice.club/market/category/gpt-team-5x) | ¥36.00 | 236 | 108 | [价格说明](docs/kawang/gpt-team-5x.md) |
+| [Gemini Ultra 5x](https://aiprice.club/market/category/gemini-ultra-5x) | ¥135.00 | 364 | 830 | [价格说明](docs/kawang/gemini-ultra-5x.md) |
+| [iCloud 邮箱](https://aiprice.club/market/category/icloud) | ¥0.02 | 298 | 665 |  |
+| [Gemini](https://aiprice.club/market/category/gemini) | ¥3.90 | 345 | 487 | [价格说明](docs/kawang/gemini.md) |
+| [Claude Max 5x](https://aiprice.club/market/category/claude-max-5x) | ¥490.00 | 322 | 717 | [价格说明](docs/kawang/claude-max-5x.md) |
+| [Grok Plus](https://aiprice.club/market/category/grok-plus) | ¥41.50 | 331 | 677 | [价格说明](docs/kawang/grok-plus.md) |
+| [Grok Premium](https://aiprice.club/market/category/grok-premium) | ¥95.00 | 323 | 514 | [价格说明](docs/kawang/grok-premium.md) |
+| [Claude Max 20x](https://aiprice.club/market/category/claude-max-20x) | ¥1050.00 | 262 | 610 | [价格说明](docs/kawang/claude-max-20x.md) |
+| [Grok Ultra](https://aiprice.club/market/category/grok-ultra) | ¥520.00 | 263 | 502 | [价格说明](docs/kawang/grok-ultra.md) |
+| [Claude Free](https://aiprice.club/market/category/claude-free) | ¥0.90 | 191 | 360 | [价格说明](docs/kawang/claude-free.md) |
+| [Grok Super](https://aiprice.club/market/category/grok-super) | ¥400.00 | 252 | 424 | [价格说明](docs/kawang/grok-super.md) |
+| [Cursor](https://aiprice.club/market/category/cursor) | ¥49.90 | 157 | 357 | [价格说明](docs/kawang/cursor.md) |
+| [虚拟卡](https://aiprice.club/market/category/vcc) | ¥6.50 | 106 | 315 |  |
+| [Gemini Plus](https://aiprice.club/market/category/gemini-plus) | ¥5.90 | 188 | 89 | [价格说明](docs/kawang/gemini-plus.md) |
+| [Claude](https://aiprice.club/market/category/claude) | ¥18.75 | 126 | 226 | [价格说明](docs/kawang/claude.md) |
 | [Grok Free](https://aiprice.club/market/category/grok-free) | ¥0.02 | 150 | 147 | [价格说明](docs/kawang/grok-free.md) |
-| [TikTok](https://aiprice.club/market/category/tiktok) | ¥1.38 | 78 | 190 |  |
-| [Apple ID](https://aiprice.club/market/category/apple-id) | ¥1.50 | 32 | 163 |  |
-| [X](https://aiprice.club/market/category/x) | ¥0.40 | 75 | 152 |  |
-| [Telegram](https://aiprice.club/market/category/telegram) | ¥0.18 | 45 | 98 |  |
+| [TikTok](https://aiprice.club/market/category/tiktok) | ¥1.38 | 76 | 173 |  |
+| [Apple ID](https://aiprice.club/market/category/apple-id) | ¥1.50 | 32 | 173 |  |
+| [X](https://aiprice.club/market/category/x) | ¥2.26 | 72 | 110 |  |
+| [Telegram](https://aiprice.club/market/category/telegram) | ¥0.18 | 47 | 111 |  |
 | [SuperGrok Heavy](https://aiprice.club/market/category/supergrok-heavy) | ¥396.00 | 31 | 7 | [价格说明](docs/kawang/supergrok-heavy.md) |
-| [Grok](https://aiprice.club/market/category/grok) | ¥0.05 | 44 | 54 | [价格说明](docs/kawang/grok.md) |
-| [Claude Team](https://aiprice.club/market/category/claude-team) | ¥1230.00 | 15 | 20 | [价格说明](docs/kawang/claude-team.md) |
+| [Grok](https://aiprice.club/market/category/grok) | ¥0.05 | 45 | 53 | [价格说明](docs/kawang/grok.md) |
+| [Claude Team](https://aiprice.club/market/category/claude-team) | ¥1200.00 | 10 | 21 | [价格说明](docs/kawang/claude-team.md) |
 | [PayPal](https://aiprice.club/market/category/paypal) | ¥8.00 | 13 | 5 |  |
-| [Copilot](https://aiprice.club/market/category/copilot) | ¥1.00 | 9 | 11 | [价格说明](docs/kawang/copilot.md) |
+| [Copilot](https://aiprice.club/market/category/copilot) | ¥1.00 | 9 | 12 | [价格说明](docs/kawang/copilot.md) |
 | [X Premium](https://aiprice.club/market/category/x-premium) | ¥85.00 | 4 | 3 |  |
 
 ## 官方订阅哪个地区最便宜
 
-2026-12-07 的数据。官网直购价和 App Store 内购价，按当日汇率折算人民币。点套餐名看全部地区排名。
+2026-12-08 的数据。官网直购价和 App Store 内购价，按当日汇率折算人民币。点套餐名看全部地区排名。
 
 | 订阅 | 美区 | 最便宜地区 | 地区数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [GPT Go](https://aiprice.club/official-price/gpt-go) | $8.00（约 ¥53） | 印度尼西亚官网 IDR 75,000（约 ¥27） | 233 | [各国价格](docs/official/gpt-go.md) |
-| [GPT Plus](https://aiprice.club/official-price/gpt-plus) | $20.00（约 ¥133） | 菲律宾 App Store ₱ 999.00（约 ¥104） | 233 | [各国价格](docs/official/gpt-plus.md) |
-| [GPT Pro 100 (GPT Pro 5x)](https://aiprice.club/official-price/gpt-pro-100) | $100.00（约 ¥667） | 墨西哥官网 MX$1,700.00（约 ¥574） | 233 | [各国价格](docs/official/gpt-pro-100.md) |
-| [GPT Pro 200 (GPT Pro 20x)](https://aiprice.club/official-price/gpt-pro-200) | $200.00（约 ¥1335） | 菲律宾官网 ₱9,990.00（约 ¥1040） | 233 | [各国价格](docs/official/gpt-pro-200.md) |
-| [GPT Pro 500](https://aiprice.club/official-price/gpt-pro-500) | $500.00（约 ¥3337） | 墨西哥官网 MX$8,500.00（约 ¥2870） | 233 | [各国价格](docs/official/gpt-pro-500.md) |
-| [Claude Pro](https://aiprice.club/official-price/claude-pro) | $20.00（约 ¥133） | 巴基斯坦 App Store Rs 4,900.00（约 ¥119） | 237 | [各国价格](docs/official/claude-pro.md) |
-| [Claude Max 5x (Max $100)](https://aiprice.club/official-price/claude-max-5x) | $100.00（约 ¥667） | 巴西官网 R$550.00（约 ¥644） | 237 | [各国价格](docs/official/claude-max-5x.md) |
-| [Claude Max 20x (Ultra)](https://aiprice.club/official-price/claude-max-20x) | $200.00（约 ¥1335） | 巴西官网 R$1,100.00（约 ¥1288） | 237 | [各国价格](docs/official/claude-max-20x.md) |
+| [GPT Plus](https://aiprice.club/official-price/gpt-plus) | $20.00（约 ¥134） | 菲律宾 App Store ₱ 999.00（约 ¥104） | 233 | [各国价格](docs/official/gpt-plus.md) |
+| [GPT Pro 100 (GPT Pro 5x)](https://aiprice.club/official-price/gpt-pro-100) | $100.00（约 ¥668） | 墨西哥官网 MX$1,700.00（约 ¥573） | 233 | [各国价格](docs/official/gpt-pro-100.md) |
+| [GPT Pro 200 (GPT Pro 20x)](https://aiprice.club/official-price/gpt-pro-200) | $200.00（约 ¥1336） | 菲律宾 App Store ₱ 9,990.00（约 ¥1040） | 233 | [各国价格](docs/official/gpt-pro-200.md) |
+| [GPT Pro 500](https://aiprice.club/official-price/gpt-pro-500) | $500.00（约 ¥3340） | 墨西哥官网 MX$8,500.00（约 ¥2865） | 233 | [各国价格](docs/official/gpt-pro-500.md) |
+| [Claude Pro](https://aiprice.club/official-price/claude-pro) | $20.00（约 ¥134） | 巴基斯坦 App Store Rs 4,900.00（约 ¥119） | 237 | [各国价格](docs/official/claude-pro.md) |
+| [Claude Max 5x (Max $100)](https://aiprice.club/official-price/claude-max-5x) | $100.00（约 ¥668） | 巴西官网 R$550.00（约 ¥645） | 237 | [各国价格](docs/official/claude-max-5x.md) |
+| [Claude Max 20x (Ultra)](https://aiprice.club/official-price/claude-max-20x) | $200.00（约 ¥1336） | 巴西官网 R$1,100.00（约 ¥1291） | 237 | [各国价格](docs/official/claude-max-20x.md) |
 | [Gemini Plus](https://aiprice.club/official-price/gemini-plus) | $4.99（约 ¥33） | 巴西 App Store R$ 24,99（约 ¥29） | 167 | [各国价格](docs/official/gemini-plus.md) |
 | [Gemini Pro](https://aiprice.club/official-price/gemini-pro) | $19.99（约 ¥134） | 巴西 App Store R$ 96,90（约 ¥114） | 170 | [各国价格](docs/official/gemini-pro.md) |
-| [Gemini Ultra 5x](https://aiprice.club/official-price/gemini-ultra-5x) | — | 土耳其 App Store ₺4.999,99（约 ¥656） | 2 | [各国价格](docs/official/gemini-ultra-5x.md) |
-| [Gemini Ultra 20x](https://aiprice.club/official-price/gemini-ultra-20x) | $199.99（约 ¥1337） | 波兰 App Store 699,99 zł（约 ¥1139） | 103 | [各国价格](docs/official/gemini-ultra-20x.md) |
+| [Gemini Ultra 5x](https://aiprice.club/official-price/gemini-ultra-5x) | — | 土耳其 App Store ₺4.999,99（约 ¥656） | 3 | [各国价格](docs/official/gemini-ultra-5x.md) |
+| [Gemini Ultra 20x](https://aiprice.club/official-price/gemini-ultra-20x) | $199.99（约 ¥1336） | 立陶宛 App Store 149,99 €（约 ¥1089） | 104 | [各国价格](docs/official/gemini-ultra-20x.md) |
 | [Grok Plus](https://aiprice.club/official-price/grok-plus) | $8.00（约 ¥53） | 美国官网 $8.00（约 ¥53） | 1 | [各国价格](docs/official/grok-plus.md) |
-| [Grok Premium (SuperGrok)](https://aiprice.club/official-price/grok-premium) | $30.00（约 ¥200） | 土耳其 App Store ₺1.299,99（约 ¥171） | 158 | [各国价格](docs/official/grok-premium.md) |
-| [Grok Super](https://aiprice.club/official-price/grok-super) | $100.00（约 ¥667） | 巴基斯坦 App Store Rs 24,900.00（约 ¥603） | 161 | [各国价格](docs/official/grok-super.md) |
-| [Grok Ultra](https://aiprice.club/official-price/grok-ultra) | $200.00（约 ¥1335） | 美国官网 $200.00（约 ¥1335） | 1 | [各国价格](docs/official/grok-ultra.md) |
-| [SuperGrok Heavy](https://aiprice.club/official-price/supergrok-heavy) | $300.00（约 ¥2006） | 菲律宾 App Store ₱ 14,990.00（约 ¥1564） | 134 | [各国价格](docs/official/supergrok-heavy.md) |
+| [Grok Premium (SuperGrok)](https://aiprice.club/official-price/grok-premium) | $30.00（约 ¥200） | 土耳其 App Store ₺1.299,99（约 ¥170） | 158 | [各国价格](docs/official/grok-premium.md) |
+| [Grok Super](https://aiprice.club/official-price/grok-super) | $100.00（约 ¥668） | 巴基斯坦 App Store Rs 24,900.00（约 ¥602） | 161 | [各国价格](docs/official/grok-super.md) |
+| [Grok Ultra](https://aiprice.club/official-price/grok-ultra) | $200.00（约 ¥1336） | 美国官网 $200.00（约 ¥1336） | 1 | [各国价格](docs/official/grok-ultra.md) |
+| [SuperGrok Heavy](https://aiprice.club/official-price/supergrok-heavy) | $300.00（约 ¥2004） | 菲律宾 App Store ₱ 14,990.00（约 ¥1560） | 134 | [各国价格](docs/official/supergrok-heavy.md) |
 | [SuperGrok Lite](https://aiprice.club/official-price/supergrok-lite) | $10.00（约 ¥67） | 印度尼西亚 App Store Rp 169ribu（约 ¥61） | 160 | [各国价格](docs/official/supergrok-lite.md) |
 
 更多：[价格变动](https://aiprice.club/price-changes) · [大模型 API 官方价格对比](https://aiprice.club/llm-gateway/official-api-price) · [API 中转站价格榜](https://aiprice.club/llm-gateway) · [AI 订阅术语表](https://aiprice.club/glossary)
@@ -207,4 +207,4 @@ curl -s https://raw.githubusercontent.com/AIprice-club/aiprice/main/data/kawang-
 
 ## English summary
 
-[AIPrice (aiprice.club)](https://aiprice.club/en) compares AI subscription prices for Chinese users. It tracks 1,987 Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups (70,573 offers, crawled hourly), and official subscription prices for 18 plans in 244 countries and regions (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: the lowest in-stock card-shop price per product, and the cheapest country for each official plan. Data is licensed under CC BY 4.0 (credit "AIPrice, aiprice.club"); scripts are MIT. For AI agents there is an MCP server, [aiprice-mcp](https://github.com/AIprice-club/aiprice-mcp), and every page has a Markdown version listed in [llms.txt](https://aiprice.club/llms.txt). AIPrice only compares prices and sells nothing; the seller's page is authoritative.
+[AIPrice (aiprice.club)](https://aiprice.club/en) compares AI subscription prices for Chinese users. It tracks 1,989 Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups (72,149 offers, crawled hourly), and official subscription prices for 18 plans in 244 countries and regions (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: the lowest in-stock card-shop price per product, and the cheapest country for each official plan. Data is licensed under CC BY 4.0 (credit "AIPrice, aiprice.club"); scripts are MIT. For AI agents there is an MCP server, [aiprice-mcp](https://github.com/AIprice-club/aiprice-mcp), and every page has a Markdown version listed in [llms.txt](https://aiprice.club/llms.txt). AIPrice only compares prices and sells nothing; the seller's page is authoritative.
