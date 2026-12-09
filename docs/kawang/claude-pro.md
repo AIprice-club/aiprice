@@ -2,21 +2,21 @@
 
 **[看实时价格和全部店铺](https://aiprice.club/market/category/claude-pro)** · [返回总表](../../README.md)
 
-> 来源：AI价网（aiprice.club）https://aiprice.club/market/category/claude-pro · 数据更新于 2026年12月8日（每小时同步各店铺公开价格）。引用时请注明 AI价网 并附上链接。
+> 来源：AI价网（aiprice.club）https://aiprice.club/market/category/claude-pro · 数据更新于 2026年12月9日（每小时同步各店铺公开价格）。引用时请注明 AI价网 并附上链接。
 
-## Claude Pro 价格速览（2026年12月8日）
+## Claude Pro 价格速览（2026年12月9日）
 
-- 截至 2026年12月8日 19:54（北京时间），AI价网收录了 383 家卡网的 1050 条 Claude Pro 报价，273 家店铺有货。有货最低 ¥139（橘猫 AI 批发小站——挑战全网最低价），269 家有标准商品现货的店铺最低价的中位数约 ¥188。
-- 按交付方式：成品号最低 ¥174（174 家有货），代充最低 ¥139（143 家有货），卡密最低 ¥140（36 家有货），写明质保 28 天以上的最低 ¥140（152 家）。
-- 官方订阅最便宜的是巴基斯坦（App Store），折合约 ¥119/月；美区（App Store）约 ¥134/月；卡网有货最低 ¥139。
+- 截至 2026年12月9日 20:24（北京时间），AI价网收录了 383 家卡网的 1077 条 Claude Pro 报价，268 家店铺有货。有货最低 ¥139（橘猫 AI 批发小站——挑战全网最低价），263 家有标准商品现货的店铺最低价的中位数约 ¥191。
+- 按交付方式：成品号最低 ¥174（173 家有货），代充最低 ¥139（141 家有货），卡密最低 ¥140（19 家有货），写明质保 28 天以上的最低 ¥140（155 家）。
+- 官方订阅最便宜的是巴基斯坦（App Store），折合约 ¥118/月；美区（App Store）约 ¥134/月；卡网有货最低 ¥139。
 - 口径：最低价只算有货的标准商品，优先取 14 天内核对过的报价；日抛、临期、短质保、功能受限等非标商品不算，0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤。
-- 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥188 的要警惕，再看质保天数和店铺运营时长。
+- 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥191 的要警惕，再看质保天数和店铺运营时长。
 
 ## 常见问题
 
 ### Claude Pro 在卡网多少钱？
 
-根据 AI价网 2026年12月8日的数据，Claude Pro 在卡网的有货最低价是 ¥139，269 家有货店铺的最低价中位数约 ¥188。按交付方式看，成品号最低 ¥174，代充最低 ¥139，卡密最低 ¥140；写明质保 28 天以上的最低 ¥140。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
+根据 AI价网 2026年12月9日的数据，Claude Pro 在卡网的有货最低价是 ¥139，263 家有货店铺的最低价中位数约 ¥191。按交付方式看，成品号最低 ¥174，代充最低 ¥139，卡密最低 ¥140；写明质保 28 天以上的最低 ¥140。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
 
 ### 哪家卡网的 Claude Pro 最便宜？
 
@@ -24,7 +24,7 @@
 
 ### Claude Pro 卡网和官方订阅哪个便宜？
 
-官方订阅最便宜的地区是巴基斯坦，折合约 ¥119/月，美区约 ¥134/月；卡网有货最低 ¥139。卡网通常更便宜，但官方渠道账号归属更清晰，可按自己的风险偏好选择。
+官方订阅最便宜的地区是巴基斯坦，折合约 ¥118/月，美区约 ¥134/月；卡网有货最低 ¥139。卡网通常更便宜，但官方渠道账号归属更清晰，可按自己的风险偏好选择。
 
 ### 买 Claude Pro 怎么挑靠谱的卡网店铺？
 
@@ -32,11 +32,11 @@
 
 ### 为什么有的 Claude Pro 特别便宜，最低价靠谱吗？
 
-特别便宜的报价多半是这几类：日抛、临期或只保几天的商品，功能受限的版本，多人共用的拼车号，0.01 元占位或返利教程这类引流商品，以及按最低档标价的多档位商品。AI价网的处理：0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤；日抛、临期、短质保、功能受限等非标商品仍在表里，带标签标出，默认“只看标准商品”时收起，也不算进有货最低价。价格远低于中位数 ¥188 的，仍建议先看商品说明和质保再买。
+特别便宜的报价多半是这几类：日抛、临期或只保几天的商品，功能受限的版本，多人共用的拼车号，0.01 元占位或返利教程这类引流商品，以及按最低档标价的多档位商品。AI价网的处理：0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤；日抛、临期、短质保、功能受限等非标商品仍在表里，带标签标出，默认“只看标准商品”时收起，也不算进有货最低价。价格远低于中位数 ¥191 的，仍建议先看商品说明和质保再买。
 
 ### Claude Pro 价格多久更新一次？
 
-AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月8日 19:54（北京时间）。
+AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月9日 20:24（北京时间）。
 
 ## 有货最便宜的 50 家店铺（每家取最便宜的一条）
 
@@ -45,53 +45,53 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | 橘猫 AI 批发小站——挑战全网最低价 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥139 | 代充 | — | — | https://aiprice.club/market/shop/aic888-vip |
 | 阿博批发ai账号店铺 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥139 | 代充 | — | — | https://aiprice.club/market/shop/abogain-de5-net |
 | 小lic的AI小店—低价AI订阅 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥140 | 代充 | — | — | https://aiprice.club/market/shop/ahogolic-store |
-| 基德小铺 | 【质保30天订阅】ClaudePRO IOS官方充值 下单记得看说明！！！ | ¥140 | 代充 | 30天 | 20 | https://aiprice.club/market/shop/16688-s121075 |
 | 基德小铺 | 【质保30天订阅】ClaudePRO IOS官方充值 下单记得看说明！！！ | ¥140 | 代充 | 30天 | 21 | https://aiprice.club/market/shop/ldxp-i8oi9sk8 |
 | shopcardai.click | Claude PRO充值 （网页美区，提供sk，客服手动充值） | ¥140 | 代充 | — | — | https://aiprice.club/market/shop/shopcardai-click |
 | BurstPro 智選商城 | claude克劳德 Pro、Max 5X、Max 20X 一个月 正价直冲 CDK自助充值 | ¥140 | 卡密 | — | 283 | https://aiprice.club/market/shop/burstpro-ai-online |
 | AI源头小铺 | 【质保30天订阅】ClaudePRO IOS官方充值 下单记得看说明！！！ | ¥140 | 代充 | 30天 | 20 | https://aiprice.club/market/shop/16688-s747438 |
 | 欢迎 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥141 | 代充 | — | — | https://aiprice.club/market/shop/aiyu-store |
+| 低价AI会员订阅，帮您省钱 | Claude Pro 月卡质保订阅（iOS内购直充） | ¥142 | 代充 | 全程 | — | https://aiprice.club/market/shop/16688-aizuidijia |
 | Ai｜rainmaker小店 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥142 | 代充 | — | — | https://aiprice.club/market/shop/shop-rainmakerplan-com |
 | 奶龙代充 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥143 | 代充 | — | — | https://aiprice.club/market/shop/nailong666-com |
 | AI猪的店铺 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥145 | 代充 | — | — | https://aiprice.club/market/shop/aizzx-me |
+| 波罗AI便利店 | 【正规美区充值】Claude Pro会员/官方IOS渠道订阅/稳定不掉不降智 | ¥145 | 代充 | — | 20 | https://aiprice.club/market/shop/ldxp-boluo |
 | 阿博/abostack AI批发店铺 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥145 | 代充 | — | — | https://aiprice.club/market/shop/ai-abostack-com |
-| Allen AI小铺｜ChatGPT、Claude、Gemini会员与AI工具 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥148 | 代充 | — | — | https://aiprice.club/market/shop/allenaishop-icu |
+| Allen AI小铺｜ChatGPT Plus/Pro、Claude Max、Gemini 4/Ultra、Cursor AI会员与代理拿货平台 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥147 | 代充 | — | — | https://aiprice.club/market/shop/allenaishop-icu |
 | 哦豁 | 克劳德 PRO 正规充值 | ¥148 | 代充 | — | — | https://aiprice.club/market/shop/16688-s220120 |
 | 小北AI | Claude Pro 月卡质保订阅（iOS内购直充） | ¥149 | 代充 | 全程 | — | https://aiprice.club/market/shop/16688-maxai666 |
 | beijun | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥149 | 代充 | — | — | https://aiprice.club/market/shop/beijun963-top |
+| Ai之家 | 【质保30天订阅】ClaudePRO IOS官方充值 下单记得看说明！！！ | ¥149 | 代充 | 30天 | — | https://aiprice.club/market/shop/16688-s531753 |
 | AI 年糕猫 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥150 | 代充 | — | — | https://aiprice.club/market/shop/niangaomao-vip |
 | 👑XAI店铺（全品类✨超市）🔥 | Claude Pro直充月卡 (IOS渠道) | ¥150 | 代充 | — | — | https://aiprice.club/market/shop/16688-aidp |
-| 小久 | 【卡冲官方充值】Claude pro （质保订阅） | ¥150 | 代充 | 全程 | 263 | https://aiprice.club/market/shop/16688-xiaojiu |
-| 👑XAI店铺（全品类✨超市）🔥 | Claude Pro直充月卡 (IOS渠道) | ¥150 | 代充 | — | 39 | https://aiprice.club/market/shop/ldxp-aidp |
-| AI 官方订阅代充｜ChatGPT Plus、Claude、Gemini、Grok 充值 | Claude Pro直充月卡 (应急渠道2) | ¥150 | 代充 | — | — | https://aiprice.club/market/shop/aishop-homes |
+| AI 官方订阅代充｜ChatGPT Plus、Claude、Gemini、Grok 充值 | Claude Pro直充月卡 (应急渠道1) | ¥150 | 代充 | — | — | https://aiprice.club/market/shop/aishop-homes |
+| 小新AI｜可开发票｜订阅批发站｜渠道供货｜开票快 | Claude Pro 美区IOS 正规代充（质保订阅） | ¥150 | 代充 | 全程 | 3 | https://aiprice.club/market/shop/ldxp-yohan |
+| 小久 | 【官方充值】Claude pro | ¥150 | 代充 | — | 213 | https://aiprice.club/market/shop/98-xj-com |
+| 小久 | 【卡冲官方充值】Claude pro （质保订阅） | ¥150 | 代充 | 全程 | 248 | https://aiprice.club/market/shop/16688-xiaojiu |
 | RISA AI | claude pro ios充值 | ¥150 | 代充 | — | 100 | https://aiprice.club/market/shop/cdstools-shop |
+| 👑XAI店铺（全品类✨超市）🔥 | Claude Pro直充月卡 (IOS渠道) | ¥150 | 代充 | — | 38 | https://aiprice.club/market/shop/ldxp-aidp |
 | AI订阅小店 | Claude Pro 月付充值 | ¥150 | 代充 | — | — | https://aiprice.club/market/shop/16688-s676320 |
 | 911-plus | 【美区】Claude pro代充 | ¥150 | 代充 | — | 12 | https://aiprice.club/market/shop/ldxp-20zl32gw |
-| 小久 | 【官方充值】Claude pro | ¥150 | 代充 | — | 52 | https://aiprice.club/market/shop/98-xj-com |
 | AIKING-AI 订阅商城 | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥151 | 代充 | — | — | https://aiprice.club/market/shop/aiking88-store |
 | 星星小店 | Claude Pro 月卡｜卡密直充 【安卓IOS通用】【质保30天订阅】【渠道66】 | ¥152 | 卡密 | 30天 | — | https://aiprice.club/market/shop/xingbao-ai-shop |
-| 真的不赚钱，就为了交个朋友 | 【禁止秒拍】【谷歌渠道】CLAUDE Pro 官方充值（月卡） (卡密可囤) | ¥152 | 卡密 | — | 3 | https://aiprice.club/market/shop/ldxp-aidijia |
 | Rui-AI | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥152 | 代充 | — | — | https://aiprice.club/market/shop/funwei-cyou |
-| LXY的Ai百货 | Claude Pro直充月卡 (IOS渠道) | ¥153 | 代充 | — | 39 | https://aiprice.club/market/shop/ldxp-9zv1izho |
-| 云边AI小卖部｜Gemini Pro·反重力·OpenAI·Claude自动发卡 | 【卡冲官方充值】Claude pro （质保订阅） | ¥153 | 代充 | 全程 | 67 | https://aiprice.club/market/shop/16688-s751933 |
-| 爱搜 AISO | Claude Pro直充月卡 (IOS渠道) | ¥154 | 代充 | — | 39 | https://aiprice.club/market/shop/ldxp-aiso |
-| 麦当蟹AI | 【卡冲官方充值】Claude pro （质保订阅） | ¥155 | 代充 | 全程 | 126 | https://aiprice.club/market/shop/16688-maidangxie |
-| 🔥魔卡Ai🤖（销量2w+）🇺🇸【OpenAI成品号 官方直充 codex验证】对接AKM | Claude Pro专业版会员 月卡 充值你自己账号 | ¥155 | 代充 | — | 2 | https://aiprice.club/market/shop/ldxp-aiman |
-| BBAI 官方充值 | Claude PRO | ¥155 | — | — | — | https://aiprice.club/market/shop/faka-bbanai-site |
-| AI源头网 | 【禁止秒拍】【谷歌渠道】CLAUDE Pro 官方充值（月卡） (卡密可囤) | ¥155 | 卡密 | — | 3 | https://aiprice.club/market/shop/ldxp-aimart |
+| LXY的Ai百货 | Claude Pro直充月卡 (IOS渠道) | ¥153 | 代充 | — | 38 | https://aiprice.club/market/shop/ldxp-9zv1izho |
+| 云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡 | 【卡冲官方充值】Claude pro （质保订阅） | ¥153 | 代充 | 全程 | 242 | https://aiprice.club/market/shop/16688-s751933 |
+| 各类低价对接汇总 | Claude Pro 美区IOS 正规代充（质保订阅） | ¥154 | 代充 | 全程 | 3 | https://aiprice.club/market/shop/ldxp-g062je24 |
+| 麦当蟹AI | 【卡冲官方充值】Claude pro （质保订阅） | ¥155 | 代充 | 全程 | 254 | https://aiprice.club/market/shop/16688-maidangxie |
 | AI价探 | 【官方直充】Claude Pro 1个月 CDK 质保订阅 | ¥155 | 卡密 | 全程 | 112 | https://aiprice.club/market/shop/catfk-saiboxian |
+| BBAI 官方充值 | Claude PRO | ¥155 | — | — | — | https://aiprice.club/market/shop/faka-bbanai-site |
+| AI源头网 | 【禁止秒拍】【谷歌渠道】CLAUDE Pro 官方充值（月卡） (卡密可囤) | ¥155 | 卡密 | — | 2 | https://aiprice.club/market/shop/ldxp-aimart |
+| 🔥魔卡Ai🤖（销量2w+）🇺🇸【OpenAI成品号 官方直充 codex验证】对接AKM | Claude Pro专业版会员 月卡 充值你自己账号 | ¥155 | 代充 | — | 1 | https://aiprice.club/market/shop/ldxp-aiman |
 | 熊猫卡网 | Claude Pro IOS渠道自助充值卡密 一个月（质保订阅）源头直供/诚招代理/正规充值 | ¥155 | 卡密 | 全程 | — | https://aiprice.club/market/shop/xmkami-com |
+| 梦景AI小铺 | 【卡冲官方充值】Claude pro （质保订阅） | ¥155 | 代充 | 全程 | 242 | https://aiprice.club/market/shop/16688-s211613 |
 | AI OPC | 【质保30天订阅】ClaudePRO IOS官方充值 下单记得看说明！！！ | ¥155 | 代充 | 30天 | 20 | https://aiprice.club/market/shop/16688-aiopc |
 | 大橘AI | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥156 | 代充 | — | — | https://aiprice.club/market/shop/ai-wkshop-top |
 | 土豆AI小铺 | 【质保30天订阅】ClaudePRO IOS官方充值 下单记得看说明！！！ | ¥156 | 代充 | 30天 | — | https://aiprice.club/market/shop/16688-s545395 |
-| 天才程序员，代理：j36cecfg | Claude Pro专业版会员 月卡 充值你自己账号 | ¥156 | 代充 | — | 2 | https://aiprice.club/market/shop/ldxp-3v6xrtoj |
-| 码愿AI | Claude Pro专业版会员 月卡 充值你自己账号 | ¥157 | 代充 | — | 2 | https://aiprice.club/market/shop/ldxp-6yhgjopn |
-| 有求必应的打工人 | 【卡冲官方充值】Claude pro （质保订阅） | ¥157 | 代充 | 全程 | 263 | https://aiprice.club/market/shop/16688-s237447 |
-| 竹子猫小卖部 / 对接马：fbjb | Claude Pro专业版会员 月卡 充值你自己账号 | ¥157 | 代充 | — | 2 | https://aiprice.club/market/shop/ldxp-ee8lwo59 |
-| 速速上车ai源头专卖 | 【卡冲官方充值】Claude pro （质保订阅） | ¥158 | 代充 | 全程 | 263 | https://aiprice.club/market/shop/16688-susuai |
-| 探索算力 | 【卡冲官方充值】Claude pro （质保订阅） | ¥158 | 代充 | 全程 | 83 | https://aiprice.club/market/shop/16688-s652125 |
+| 有求必应的打工人 | 【卡冲官方充值】Claude pro （质保订阅） | ¥157 | 代充 | 全程 | 242 | https://aiprice.club/market/shop/16688-s237447 |
+| 探索算力 | 【卡冲官方充值】Claude pro （质保订阅） | ¥158 | 代充 | 全程 | 254 | https://aiprice.club/market/shop/16688-s652125 |
+| 速速上车ai源头专卖 | 【卡冲官方充值】Claude pro （质保订阅） | ¥158 | 代充 | 全程 | 242 | https://aiprice.club/market/shop/16688-susuai |
 | AICart | Claude pro【官方直充｜月卡｜风控变低，但请看清楚商品介绍】 | ¥158 | 代充 | — | — | https://aiprice.club/market/shop/aicart-shop |
-| ChatGPT 代充 | Claude Pro 充值 | ¥158 | 代充 | — | 1 | https://aiprice.club/market/shop/woaimaihao-com |
+| GPT-DUO | Claude Pro 月卡充值｜代充开通 | ¥158 | 代充 | — | 1 | https://aiprice.club/market/shop/gpt-duo-com |
 
 官方订阅各地区价格见 https://aiprice.club/official-price/claude-pro
 
