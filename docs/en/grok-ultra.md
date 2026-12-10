@@ -2,15 +2,15 @@
 
 **[See live prices for every country](https://aiprice.club/en/official-price/grok-ultra)** · [Back to overview](../../README.en.md)
 
-> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/grok-ultra · data updated December 9, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
+> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/grok-ultra · data updated December 10, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
 
-As of December 9, 2026, AIPrice tracks the official monthly price of Grok Ultra in 1 countries and regions (1 on the website, 0 in the App Store). The cheapest are United States (website $200.00, about $200.00), compared with about $200.00 in the United States; the most expensive is United States at about $200.00. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
+As of December 10, 2026, AIPrice tracks the official monthly price of Grok Ultra in 1 countries and regions (1 on the website, 0 in the App Store). The cheapest are United States (website $200.00, about $200.00), compared with about $200.00 in the United States; the most expensive is United States at about $200.00. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
 
 ## FAQ
 
 ### How much does Grok Ultra cost per month?
 
-In the United States Grok Ultra costs $200.00/month on the website before sales tax. The price depends on where you subscribe: across the 1 countries and regions AIPrice tracked on December 9, 2026, it ranges from about $200.00/month (United States, website) to about $200.00/month (United States). All figures are monthly plans, not annual plans divided by twelve.
+In the United States Grok Ultra costs $200.00/month on the website before sales tax. The price depends on where you subscribe: across the 1 countries and regions AIPrice tracked on December 10, 2026, it ranges from about $200.00/month (United States, website) to about $200.00/month (United States). All figures are monthly plans, not annual plans divided by twelve.
 
 ### Which country has the cheapest Grok Ultra?
 
