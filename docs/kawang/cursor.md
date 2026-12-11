@@ -2,24 +2,24 @@
 
 **[看实时价格和全部店铺](https://aiprice.club/market/category/cursor)** · [返回总表](../../README.md)
 
-> 来源：AI价网（aiprice.club）https://aiprice.club/market/category/cursor · 数据更新于 2026年12月10日（每小时同步各店铺公开价格）。引用时请注明 AI价网 并附上链接。
+> 来源：AI价网（aiprice.club）https://aiprice.club/market/category/cursor · 数据更新于 2026年12月12日（每小时同步各店铺公开价格）。引用时请注明 AI价网 并附上链接。
 
-## Cursor 价格速览（2026年12月10日）
+## Cursor 价格速览（2026年12月12日）
 
-- 截至 2026年12月10日 23:23（北京时间），AI价网收录了 154 家卡网的 397 条 Cursor 报价，109 家店铺有货。有货最低 ¥49.90（infinity），107 家有标准商品现货的店铺最低价的中位数约 ¥165。
-- 按交付方式：成品号最低 ¥158（74 家有货），代充最低 ¥68（14 家有货），卡密最低 ¥228（2 家有货），写明质保 28 天以上的最低 ¥68（67 家）。
+- 截至 2026年12月12日 00:24（北京时间），AI价网收录了 156 家卡网的 406 条 Cursor 报价，111 家店铺有货。有货最低 ¥49.90（infinity），109 家有标准商品现货的店铺最低价的中位数约 ¥158。
+- 按交付方式：成品号最低 ¥75.77（76 家有货），代充最低 ¥68（14 家有货），卡密最低 ¥228（2 家有货），写明质保 28 天以上的最低 ¥68（68 家）。
 - 口径：最低价只算有货的标准商品，优先取 14 天内核对过的报价；日抛、临期、短质保、功能受限等非标商品不算，0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤。
-- 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥165 的要警惕，再看质保天数和店铺运营时长。
+- 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥158 的要警惕，再看质保天数和店铺运营时长。
 
 ## 常见问题
 
 ### Cursor 在卡网多少钱？
 
-根据 AI价网 2026年12月10日的数据，Cursor 在卡网的有货最低价是 ¥49.90，107 家有货店铺的最低价中位数约 ¥165。按交付方式看，成品号最低 ¥158，代充最低 ¥68，卡密最低 ¥228；写明质保 28 天以上的最低 ¥68。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
+根据 AI价网 2026年12月12日的数据，Cursor 在卡网的有货最低价是 ¥49.90，109 家有货店铺的最低价中位数约 ¥158。按交付方式看，成品号最低 ¥75.77，代充最低 ¥68，卡密最低 ¥228；写明质保 28 天以上的最低 ¥68。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
 
 ### 哪家卡网的 Cursor 最便宜？
 
-当前有货价格最低的几家是：infinity（¥49.90）、Cursor续杯-ZYC（¥54.90）、第8号铺（¥57.03）。完整排序见 AI价网 Cursor 价格对比页，按有货优先、价格从低到高排列，并显示店铺运营时长和销量。
+当前有货价格最低的几家是：infinity（¥49.90）、Cursor续杯-ZYC（¥54.90）、叶叶AI（¥55）。完整排序见 AI价网 Cursor 价格对比页，按有货优先、价格从低到高排列，并显示店铺运营时长和销量。
 
 ### 买 Cursor 怎么挑靠谱的卡网店铺？
 
@@ -27,27 +27,29 @@
 
 ### 为什么有的 Cursor 特别便宜，最低价靠谱吗？
 
-特别便宜的报价多半是这几类：日抛、临期或只保几天的商品，功能受限的版本，多人共用的拼车号，0.01 元占位或返利教程这类引流商品，以及按最低档标价的多档位商品。AI价网的处理：0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤；日抛、临期、短质保、功能受限等非标商品仍在表里，带标签标出，默认“只看标准商品”时收起，也不算进有货最低价。价格远低于中位数 ¥165 的，仍建议先看商品说明和质保再买。
+特别便宜的报价多半是这几类：日抛、临期或只保几天的商品，功能受限的版本，多人共用的拼车号，0.01 元占位或返利教程这类引流商品，以及按最低档标价的多档位商品。AI价网的处理：0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤；日抛、临期、短质保、功能受限等非标商品仍在表里，带标签标出，默认“只看标准商品”时收起，也不算进有货最低价。价格远低于中位数 ¥158 的，仍建议先看商品说明和质保再买。
 
 ### Cursor 价格多久更新一次？
 
-AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月10日 23:23（北京时间）。
+AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月12日 00:24（北京时间）。
 
 ## 有货最便宜的 50 家店铺（每家取最便宜的一条）
 
 | 店铺 | 商品 | 价格 | 交付方式 | 质保 | 库存 | 店铺详情 |
 | --- | --- | --- | --- | --- | --- | --- |
-| infinity | Cursor月卡-(支持Auto/Composer2.5Fast模型)支持N台设备+使用8.1.5插件+共200个号 | ¥49.90 | — | — | 19 | https://aiprice.club/market/shop/ldxp-cursor |
+| infinity | Cursor-way-月卡【70刀】/ 支持Claude-opus 4.7/Sonnet 5/不支持Auto | ¥49.90 | — | — | 5 | https://aiprice.club/market/shop/ldxp-cursor |
 | Cursor续杯-ZYC | 【Cursor+Aug+Codex+CC-美刀】100刀+Fable5.2/Opus5.5+Gp6.2+免魔法+不限设备 | ¥54.90 | — | — | 34 | https://aiprice.club/market/shop/ldxp-zyc |
+| 叶叶AI | CursorPro插件（月）全模型 | ¥55 | — | — | 19 | https://aiprice.club/market/shop/ldxp-p0ncldy0 |
 | 第8号铺 | CursorPro插件（月）全模型 | ¥57.03 | — | — | 19 | https://aiprice.club/market/shop/ldxp-ui33ffxm |
+| 9号小铺 | CursorPro插件（月）全模型 | ¥59.99 | — | — | 19 | https://aiprice.club/market/shop/ldxp-9shop |
 | 诚心优选 | CursorPro插件（月）全模型 | ¥64.96 | — | — | 19 | https://aiprice.club/market/shop/ldxp-83vq1aas |
 | LToken AI 小铺 | cursor月卡-插件计费 每天对话200-400次 | ¥65.39 | — | — | 8 | https://aiprice.club/market/shop/ldxp-12p8xo9z |
 | 低价AI会员订阅，帮您省钱 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥67.50 | — | — | 45 | https://aiprice.club/market/shop/16688-aizuidijia |
-| 小头 | Gro* Plus 稳定正规渠道月卡直充服务（不支持Gro* bot，支持Cursor、X，质保订阅） | ¥68 | 代充 | 全程 | 10 | https://aiprice.club/market/shop/ldxp-xt123 |
 | LXY的Ai百货 | Gro* Plus 稳定正规渠道月卡直充服务（不支持Gro* bot，支持Cursor、X，质保订阅） | ¥68 | 代充 | 全程 | 10 | https://aiprice.club/market/shop/ldxp-9zv1izho |
-| 各类低价对接汇总 | Gro* Plus 稳定正规渠道月卡直充服务（不支持Gro* bot，支持Cursor、X，质保订阅） | ¥68 | 代充 | 全程 | 10 | https://aiprice.club/market/shop/ldxp-g062je24 |
+| 小头 | Gro* Plus 稳定正规渠道月卡直充服务（不支持Gro* bot，支持Cursor、X，质保订阅） | ¥68 | 代充 | 全程 | 10 | https://aiprice.club/market/shop/ldxp-xt123 |
 | 奥仔小铺 | Gro* Plus 稳定正规渠道月卡直充服务（不支持Gro* bot，支持Cursor、X，质保订阅） | ¥68 | 代充 | 全程 | 10 | https://aiprice.club/market/shop/ldxp-aozai |
 | 玄奇仙市 | Gro* Plus 稳定正规渠道月卡直充服务（不支持Gro* bot，支持Cursor、X，质保订阅） | ¥68 | 代充 | 全程 | 10 | https://aiprice.club/market/shop/ldxp-1777 |
+| 各类低价对接汇总 | Gro* Plus 稳定正规渠道月卡直充服务（不支持Gro* bot，支持Cursor、X，质保订阅） | ¥68 | 代充 | 全程 | 10 | https://aiprice.club/market/shop/ldxp-g062je24 |
 | 梦泽AI | cursor月卡-插件计费 每天对话200-400次 | ¥69.66 | — | — | 8 | https://aiprice.club/market/shop/ldxp-mengze |
 | 微创科技 | cursor月卡-插件计费 每天对话200-400次 | ¥69.90 | — | — | 8 | https://aiprice.club/market/shop/ldxp-wckj |
 | G成品plus | cursor月卡-插件计费 每天对话200-400次 | ¥69.90 | — | — | 8 | https://aiprice.club/market/shop/ldxp-feo0clz6 |
@@ -55,24 +57,24 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | Lil Ant · 数字服务商城 | Cursor/Grok bot Plus（美区） | ¥70 | — | — | — | https://aiprice.club/market/shop/purchase-nova-shop-work |
 | 梦景AI小铺 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥71.44 | — | — | 45 | https://aiprice.club/market/shop/16688-s211613 |
 | 爱搜 AISO | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥71.50 | — | — | 45 | https://aiprice.club/market/shop/16688-aiso |
-| 速速上车ai源头专卖 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥71.50 | — | — | 45 | https://aiprice.club/market/shop/16688-susuai |
 | Ai之家 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥71.50 | — | — | 45 | https://aiprice.club/market/shop/16688-s531753 |
 | Muse海贼团 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥71.50 | — | — | 45 | https://aiprice.club/market/shop/16688-mengze |
 | AI订阅小店 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥71.50 | — | — | 45 | https://aiprice.club/market/shop/16688-s676320 |
+| 速速上车ai源头专卖 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥71.50 | — | — | 45 | https://aiprice.club/market/shop/16688-susuai |
 | 天天AI优惠 | Cursor 月卡插件计费不换号 / 每天200-400次对话 / 质保30天 | ¥71.80 | — | 30天 | 8 | https://aiprice.club/market/shop/ldxp-ttai |
 | Cursor 专卖 | Gro* Plus 稳定正规渠道月卡直充服务（不支持Gro* bot，支持Cursor、X，质保订阅） | ¥72.50 | 代充 | 全程 | 10 | https://aiprice.club/market/shop/ldxp-cursor-pro |
-| 如鱼得水(玩转ai) | cursor月卡-插件计费 每天对话200-400次 | ¥74.64 | — | — | 8 | https://aiprice.club/market/shop/ldxp-yes |
-| 叶叶AI | cursor月卡-插件计费 每天对话200-400次 | ¥74.64 | — | — | 8 | https://aiprice.club/market/shop/ldxp-p0ncldy0 |
 | 光年AI | cursor月卡-插件计费 每天对话200-400次 | ¥74.64 | — | — | 8 | https://aiprice.club/market/shop/ldxp-m24hf217 |
+| 如鱼得水(玩转ai) | cursor月卡-插件计费 每天对话200-400次 | ¥74.64 | — | — | 8 | https://aiprice.club/market/shop/ldxp-yes |
 | Tora-雪诺AI代购娘小铺 | cursor月卡-插件计费 每天对话200-400次 | ¥75.45 | — | — | 8 | https://aiprice.club/market/shop/ldxp-tora |
+| 👑XAI店铺（全品类✨超市）🔥 | gro Premium 4X稳定特殊渠道14天独享成品号1（支持gro Bot、Cursor，质保24小时） | ¥75.77 | 成品号 | 1天 | 6 | https://aiprice.club/market/shop/ldxp-aidp |
 | 路飞AI-低价商品汇总 | cursor月卡-插件计费 每天对话200-400次 | ¥75.89 | — | — | 8 | https://aiprice.club/market/shop/ldxp-lufei |
 | 竹子猫小卖部 / 对接马：fbjb | cursor月卡-插件计费 每天对话200-400次 | ¥76.29 | — | — | 8 | https://aiprice.club/market/shop/ldxp-ee8lwo59 |
 | 路飞AI-低价商品汇总 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥79.30 | — | — | 45 | https://aiprice.club/market/shop/16688-lufei |
 | 派大星（7000人群） | cursor月卡-插件计费 每天对话200-400次 | ¥80.86 | — | — | 8 | https://aiprice.club/market/shop/ldxp-harvey |
-| AI源头代充 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥81.25 | — | — | 45 | https://aiprice.club/market/shop/16688-s89999 |
 | 小小杂货铺 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥81.25 | — | — | 45 | https://aiprice.club/market/shop/16688-s571979 |
-| 云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥81.25 | — | — | 45 | https://aiprice.club/market/shop/16688-s751933 |
+| AI源头代充 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥81.25 | — | — | 45 | https://aiprice.club/market/shop/16688-s89999 |
 | 源头ai | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥81.25 | — | — | 45 | https://aiprice.club/market/shop/16688-s242359 |
+| 云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡 | Gro·X·Cursor 三合一订阅 Plus 月卡 | ¥81.25 | — | — | 45 | https://aiprice.club/market/shop/16688-s751933 |
 | Dimiad AI | Cursor Pro 2600 积分 1 个月全保 | ¥82 | — | — | 2 | https://aiprice.club/market/shop/ldxp-dimaid |
 | 真的不赚钱，就为了交个朋友 | Cursor Pro 2600 积分 1 个月全保 | ¥84.50 | — | — | 2 | https://aiprice.club/market/shop/ldxp-aidijia |
 | 小柴AI | CursorPro插件（月）全模型 | ¥85 | — | — | 19 | https://aiprice.club/market/shop/ldxp-xiaochaiai |
@@ -85,8 +87,6 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | 🐓PT-Plus | Cursor Pro 2600 积分 1 个月全保 | ¥101 | — | — | 2 | https://aiprice.club/market/shop/ldxp-aigptplus |
 | 懂你的AI小铺 | Cursor Pro 2600 积分 1 个月全保 | ¥102 | — | — | 2 | https://aiprice.club/market/shop/ldxp-5gzpia1g |
 | 52XUEAI | Cursor Pro 2600 积分 1 个月全保 | ¥102 | — | — | 2 | https://aiprice.club/market/shop/ldxp-bop1wkbd |
-| 彩虹马🐴ai源头旗舰店 | Cursor Pro 2600 积分 1 个月全保 | ¥112 | — | — | 2 | https://aiprice.club/market/shop/ldxp-xiaobo666 |
-| 动次打次 | Cursor Pro 每天 400 积分，1 个月全保 | ¥119 | — | — | 2 | https://aiprice.club/market/shop/ldxp-6n0jzzam |
 
 ---
 
