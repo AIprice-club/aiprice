@@ -6,8 +6,8 @@
 
 ## Grok Ultra 价格速览（2026年12月12日）
 
-- 截至 2026年12月12日 00:24（北京时间），AI价网收录了 232 家卡网的 482 条 Grok Ultra 报价，220 家店铺有货。有货最低 ¥558（加菲猫的千层饼ai源头），189 家有标准商品现货的店铺最低价的中位数约 ¥1450。
-- 按交付方式：成品号最低 ¥558（60 家有货），代充最低 ¥752（95 家有货），卡密最低 ¥1270（44 家有货），写明质保 28 天以上的最低 ¥610（91 家）。
+- 截至 2026年12月12日 21:50（北京时间），AI价网收录了 240 家卡网的 504 条 Grok Ultra 报价，231 家店铺有货。有货最低 ¥558（花生商店），201 家有标准商品现货的店铺最低价的中位数约 ¥1450。
+- 按交付方式：成品号最低 ¥558（60 家有货），代充最低 ¥752（108 家有货），卡密最低 ¥1270（47 家有货），写明质保 28 天以上的最低 ¥610（105 家）。
 - 官方订阅最便宜的是美国（官网），折合约 ¥1338/月；卡网有货最低 ¥558。
 - 口径：最低价只算有货的标准商品，优先取 14 天内核对过的报价；日抛、临期、短质保、功能受限等非标商品不算，0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤。
 - 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥1450 的要警惕，再看质保天数和店铺运营时长。
@@ -16,11 +16,11 @@
 
 ### Grok Ultra 在卡网多少钱？
 
-根据 AI价网 2026年12月12日的数据，Grok Ultra 在卡网的有货最低价是 ¥558，189 家有货店铺的最低价中位数约 ¥1450。按交付方式看，成品号最低 ¥558，代充最低 ¥752，卡密最低 ¥1270；写明质保 28 天以上的最低 ¥610。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
+根据 AI价网 2026年12月12日的数据，Grok Ultra 在卡网的有货最低价是 ¥558，201 家有货店铺的最低价中位数约 ¥1450。按交付方式看，成品号最低 ¥558，代充最低 ¥752，卡密最低 ¥1270；写明质保 28 天以上的最低 ¥610。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
 
 ### 哪家卡网的 Grok Ultra 最便宜？
 
-当前有货价格最低的几家是：加菲猫的千层饼ai源头（¥558）、花生商店（¥558）、以太 AI服务订阅充值（¥560）。完整排序见 AI价网 Grok Ultra 价格对比页，按有货优先、价格从低到高排列，并显示店铺运营时长和销量。
+当前有货价格最低的几家是：花生商店（¥558）、加菲猫的千层饼ai源头（¥558）、以太 AI服务订阅充值（¥560）。完整排序见 AI价网 Grok Ultra 价格对比页，按有货优先、价格从低到高排列，并显示店铺运营时长和销量。
 
 ### Grok Ultra 卡网和官方订阅哪个便宜？
 
@@ -36,55 +36,54 @@
 
 ### Grok Ultra 价格多久更新一次？
 
-AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月12日 00:24（北京时间）。
+AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月12日 21:50（北京时间）。
 
 ## 有货最便宜的 50 家店铺（每家取最便宜的一条）
 
 | 店铺 | 商品 | 价格 | 交付方式 | 质保 | 库存 | 店铺详情 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 加菲猫的千层饼ai源头 | Super gr0k ultra月卡成品（质保首登 | ¥558 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-q443ov9c |
-| 花生商店 | Super gr0k ultra月卡成品（质保首登 | ¥558 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-qigicujs |
+| 花生商店 | Super gr0k ultra月卡成品（质保首登 | ¥558 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-qigicujs |
+| 加菲猫的千层饼ai源头 | Super gr0k ultra月卡成品（质保首登 | ¥558 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-q443ov9c |
 | 以太 AI服务订阅充值 | Grok Ultra月卡成品 | ¥560 | 成品号 | — | — | https://aiprice.club/market/shop/google7676-top |
-| 真的不赚钱，就为了交个朋友 | Super gr0k ultra月卡成品（质保首登 | ¥573 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-aidijia |
-| G 稳定 plus | Super gr0k ultra月卡成品（质保首登 | ¥586 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-mo9z7ity |
-| 梦泽AI | Super gr0k ultra月卡成品（质保首登 | ¥586 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-mengze |
-| ai旗舰店 | Super gr0k ultra月卡成品（质保首登 | ¥588 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-zxx |
-| Ai小店（小白勿拍、小白勿拍、小白勿拍） | Super gr0k ultra月卡成品（质保首登 | ¥588 | 成品号 | 首登 | 6 | https://aiprice.club/market/shop/ldxp-haoai |
-| Alexander | Super gr0k ultra月卡成品（质保首登 | ¥588 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-a527dvfs |
+| 真的不赚钱，就为了交个朋友 | Super gr0k ultra月卡成品（质保首登 | ¥573 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-aidijia |
+| G 稳定 plus | Super gr0k ultra月卡成品（质保首登 | ¥586 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-mo9z7ity |
+| 梦泽AI | Super gr0k ultra月卡成品（质保首登 | ¥586 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-mengze |
+| Ai小店（小白勿拍、小白勿拍、小白勿拍） | Super gr0k ultra月卡成品（质保首登 | ¥588 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-haoai |
 | 竹子猫小卖部 / 对接马：fbjb | Super gr0k ultra月卡成品（质保首登 | ¥588 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-ee8lwo59 |
-| 码愿AI | Super gr0k ultra月卡成品（质保首登 | ¥591 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-6yhgjopn |
-| 胖虎之家 | Super gr0k ultra月卡成品（质保首登 | ¥596 | 成品号 | 首登 | 6 | https://aiprice.club/market/shop/ldxp-u9zm4dmo |
-| 怪兽源头小铺【对接:guai】 | Super gr0k ultra月卡成品（质保首登 | ¥598 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-guai |
-| 海海星星AI | Super gr0k ultra月卡成品（质保首登） | ¥600 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-j8canm9q |
-| 游离子的AI小店 | Super gr0k ultra月卡成品（质保首登 | ¥608 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-yolizi |
+| ai旗舰店 | Super gr0k ultra月卡成品（质保首登 | ¥588 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-zxx |
+| Alexander | Super gr0k ultra月卡成品（质保首登 | ¥588 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-a527dvfs |
+| 码愿AI | Super gr0k ultra月卡成品（质保首登 | ¥591 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-6yhgjopn |
+| 胖虎之家 | Super gr0k ultra月卡成品（质保首登 | ¥596 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-u9zm4dmo |
+| 游离子的AI小店 | Super gr0k ultra月卡成品（质保首登 | ¥608 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-yolizi |
 | FT7 | Gr0k Ultra成品1个月 质保首登 | ¥610 | 成品号 | 30天 | 5 | https://aiprice.club/market/shop/ldxp-ft7 |
+| 怪兽源头小铺【对接:guai】 | Super gr0k ultra月卡成品（质保首登 | ¥613 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-guai |
+| 👑XAI店铺（全品类✨超市）🔥 | Super gro ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-aidp |
 | 大头1号【源头货源】 | Super gr0k ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-plus126 |
-| GG_Bong | Super gr0k ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-gg-bong |
-| 👑XAI店铺（全品类✨超市）🔥 | Super gro ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-aidp |
-| 吹水仔 | Super gr0k ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-csz |
-| 源AI小店 | Super gr0k ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 6 | https://aiprice.club/market/shop/ldxp-aigen |
 | AI大白杂货铺 | Super gr0k ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-8dip9wdr |
-| 诚心优选 | Super gr0k ultra月卡成品（质保首登 | ¥625 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-83vq1aas |
-| 第8号铺 | Super gr0k ultra月卡成品（质保首登 | ¥625 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-ui33ffxm |
-| Cursor 专卖 | Super gr0k ultra月卡成品（质保首登 | ¥627 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-cursor-pro |
+| GG_Bong | Super gr0k ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-gg-bong |
+| 源AI小店 | Super gr0k ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-aigen |
+| 吹水仔 | Super gr0k ultra月卡成品（质保首登 | ¥614 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-csz |
+| 诚心优选 | Super gr0k ultra月卡成品（质保首登 | ¥625 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-83vq1aas |
+| 第8号铺 | Super gr0k ultra月卡成品（质保首登 | ¥625 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-ui33ffxm |
+| Cursor 专卖 | Super gr0k ultra月卡成品（质保首登 | ¥627 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-cursor-pro |
 | 个性个性AI源头批发 | Super gr0k ultra月卡成品（质保首登 | ¥629 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-wurk0xwx |
-| 光年AI | Super gr0k ultra月卡成品（质保首登 | ¥636 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-m24hf217 |
-| ai能量小铺 | Super gr0k ultra月卡成品（质保首登 | ¥638 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-s5ul3uhi |
-| 兔子AI百宝箱 | Super gr0k ultra月卡成品（质保首登 | ¥638 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-493lpm9d |
+| 光年AI | Super gr0k ultra月卡成品（质保首登 | ¥636 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-m24hf217 |
+| 兔子AI百宝箱 | Super gr0k ultra月卡成品（质保首登 | ¥638 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-493lpm9d |
+| ai能量小铺 | Super gr0k ultra月卡成品（质保首登 | ¥638 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-s5ul3uhi |
 | Grok/GP.T Gemini源头 | gro.k ultra 50X （质保首登） | ¥650 | 成品号 | 首登 | 20 | https://aiprice.club/market/shop/catfk-grok16888 |
+| AI福利 | Super gr0k ultra月卡成品（质保首登 | ¥658 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-6kn968e0 |
+| 哈哈的ai杂货铺 | Super gr0k ultra月卡成品（质保首登 | ¥658 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-22dhynnv |
+| G，gro k，gemini专卖 | Super gr0k ultra月卡成品（质保首登 | ¥658 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-bestgpt-com |
 | 兔子AI百宝箱-对接TZTZ945 | Super gr0k ultra(原heavy)一个月成品(质保2h首登） | ¥658 | 成品号 | 首登 | — | https://aiprice.club/market/shop/16688-s603736 |
-| 哈哈的ai杂货铺 | Super gr0k ultra月卡成品（质保首登 | ¥658 | 成品号 | 首登 | 6 | https://aiprice.club/market/shop/ldxp-22dhynnv |
-| AI福利 | Super gr0k ultra月卡成品（质保首登 | ¥658 | 成品号 | 首登 | 6 | https://aiprice.club/market/shop/ldxp-6kn968e0 |
-| G，gro k，gemini专卖 | Super gr0k ultra月卡成品（质保首登 | ¥658 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-bestgpt-com |
-| 神明ai卡商号商（招实力代理） | Super gr0k ultra月卡成品（质保首登 | ¥658 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-aigame |
 | 卷子ai | Super GorK ultra(原heavy)一个月成品(质保2h内首登） | ¥658 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-x23to6qe |
-| 路飞AI-低价商品汇总 | Super gr0k ultra月卡成品(质保首登 | ¥658 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-lufei |
-| ai教父 | Super gr0k ultra月卡成品（质保首登 | ¥670 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-aeuq8pp3 |
+| 神明ai卡商号商（招实力代理） | Super gr0k ultra月卡成品（质保首登 | ¥658 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-aigame |
+| 路飞AI-低价商品汇总 | Super gr0k ultra月卡成品(质保首登 | ¥658 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-lufei |
+| ai教父 | Super gr0k ultra月卡成品（质保首登 | ¥670 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-aeuq8pp3 |
 | chiyu | Super gr0k ultra月卡成品（质保首登 | ¥670 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-ouj1hpbv |
-| 如鱼得水(玩转ai) | Super gr0k ultra月卡成品（质保首登 | ¥670 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-yes |
-| 9号小铺 | Super gr0k ultra月卡成品（质保首登 | ¥670 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-9shop |
+| 如鱼得水(玩转ai) | Super gr0k ultra月卡成品（质保首登 | ¥670 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-yes |
+| 9号小铺 | Super gr0k ultra月卡成品（质保首登 | ¥670 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-9shop |
 | 低价AI会员订阅，帮您省钱 | Super gr0k ultra(原heavy)一个月成品(质保2h首登） | ¥673 | 成品号 | 首登 | — | https://aiprice.club/market/shop/16688-aizuidijia |
-| 🐓PT-Plus | Super gr0k ultra月卡成品（质保首登 | ¥686 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-aigptplus |
+| 🐓PT-Plus | Super gr0k ultra月卡成品（质保首登 | ¥686 | 成品号 | 首登 | 4 | https://aiprice.club/market/shop/ldxp-aigptplus |
 | 土豆AI小铺 | Super gr0k ultra(原heavy)一个月成品(质保2h首登） | ¥691 | 成品号 | 首登 | — | https://aiprice.club/market/shop/16688-s545395 |
 | Ai之家 | Super gr0k ultra(原heavy)一个月成品(质保2h首登） | ¥724 | 成品号 | 首登 | — | https://aiprice.club/market/shop/16688-s531753 |
 | AI大卖家(招代理) | Super gr0k ultra月卡成品（质保首登 | ¥725 | 成品号 | 首登 | 5 | https://aiprice.club/market/shop/ldxp-351t7fx4 |
@@ -92,6 +91,7 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | 驼铃小卖铺 | xAi grk Ultra $200 官方正规代充（独享原号 / 极速开通）grk全家桶三合一 | ¥760 | 代充 | — | 50 | https://aiprice.club/market/shop/ldxp-tuoling |
 | 快到碗里来 | gro.k ultra 50X （质保首登） | ¥780 | 成品号 | 首登 | 20 | https://aiprice.club/market/shop/catfk-jxtw1swe |
 | 爱搜 AISO | G.rok Ultra月卡｜新版多合一 官网正规充值【质保30天】 | ¥787 | 代充 | 30天 | — | https://aiprice.club/market/shop/16688-aiso |
+| AI订阅源头-Cocos | Super gr0k ultra(原heavy)一个月成品(质保2h首登） | ¥790 | 成品号 | 首登 | — | https://aiprice.club/market/shop/16688-cocos |
 
 官方订阅各地区价格见 https://aiprice.club/official-price/grok-ultra
 
