@@ -1,7 +1,7 @@
 {
   "source": "https://aiprice.club/",
   "license": "CC BY 4.0，转载请注明来源 AI价网（aiprice.club）并附 https://aiprice.club/ 链接",
-  "updated_at": "2026-12-14T23:00:19+08:00",
+  "updated_at": "2026-12-16T04:13:04+08:00",
   "count": 43,
   "fields": [
     "date",
@@ -13,348 +13,348 @@
   ],
   "items": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "GPT Plus",
       "url": "https://aiprice.club/market/category/gpt-plus",
-      "lowest_cny": 11.7,
-      "shops": 1351,
-      "in_stock_offers": 10694
+      "lowest_cny": 11.5,
+      "shops": 1360,
+      "in_stock_offers": 12097
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "接码",
       "url": "https://aiprice.club/market/category/phone-verification",
       "lowest_cny": 0.02,
-      "shops": 879,
-      "in_stock_offers": 5418
+      "shops": 863,
+      "in_stock_offers": 5652
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "中转站",
       "url": "https://aiprice.club/market/category/api-gateway",
       "lowest_cny": 7.99,
-      "shops": 996,
-      "in_stock_offers": 6114
+      "shops": 995,
+      "in_stock_offers": 6514
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "GPT Pro 100",
       "url": "https://aiprice.club/market/category/gpt-pro-100",
       "lowest_cny": 401.5,
-      "shops": 983,
-      "in_stock_offers": 3878
+      "shops": 1000,
+      "in_stock_offers": 4603
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "product": "GPT Pro 200",
+      "url": "https://aiprice.club/market/category/gpt-pro-200",
+      "lowest_cny": 500.0,
+      "shops": 966,
+      "in_stock_offers": 4415
+    },
+    {
+      "date": "2026-12-16",
       "product": "Gmail",
       "url": "https://aiprice.club/market/category/gmail",
       "lowest_cny": 0.03,
-      "shops": 628,
-      "in_stock_offers": 2779
+      "shops": 642,
+      "in_stock_offers": 2995
     },
     {
-      "date": "2026-12-14",
-      "product": "GPT Pro 200",
-      "url": "https://aiprice.club/market/category/gpt-pro-200",
-      "lowest_cny": 576.0,
-      "shops": 972,
-      "in_stock_offers": 3874
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Gemini Pro",
       "url": "https://aiprice.club/market/category/gemini-pro",
-      "lowest_cny": 19.0,
-      "shops": 694,
-      "in_stock_offers": 1848
+      "lowest_cny": 17.0,
+      "shops": 706,
+      "in_stock_offers": 2376
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "GPT Team",
       "url": "https://aiprice.club/market/category/gpt-team",
-      "lowest_cny": 7.5,
-      "shops": 525,
-      "in_stock_offers": 1634
+      "lowest_cny": 6.6,
+      "shops": 535,
+      "in_stock_offers": 2136
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Muse",
       "url": "https://aiprice.club/market/category/muse",
       "lowest_cny": 0.02,
-      "shops": 437,
-      "in_stock_offers": 2079
+      "shops": 441,
+      "in_stock_offers": 2241
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Outlook",
       "url": "https://aiprice.club/market/category/outlook",
       "lowest_cny": 0.02,
-      "shops": 414,
-      "in_stock_offers": 1629
+      "shops": 420,
+      "in_stock_offers": 1636
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "GPT",
       "url": "https://aiprice.club/market/category/gpt",
-      "lowest_cny": 8.8,
-      "shops": 414,
-      "in_stock_offers": 1605
+      "lowest_cny": 9.0,
+      "shops": 417,
+      "in_stock_offers": 1869
     },
     {
-      "date": "2026-12-14",
-      "product": "GPT Free",
-      "url": "https://aiprice.club/market/category/gpt-free",
-      "lowest_cny": 0.03,
-      "shops": 389,
-      "in_stock_offers": 1223
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "GPT Pro 500",
       "url": "https://aiprice.club/market/category/gpt-pro-500",
-      "lowest_cny": 1650.0,
-      "shops": 441,
-      "in_stock_offers": 1533
+      "lowest_cny": 1340.0,
+      "shops": 456,
+      "in_stock_offers": 1848
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "product": "GPT Free",
+      "url": "https://aiprice.club/market/category/gpt-free",
+      "lowest_cny": 0.02,
+      "shops": 392,
+      "in_stock_offers": 1314
+    },
+    {
+      "date": "2026-12-16",
       "product": "KYC",
       "url": "https://aiprice.club/market/category/kyc",
-      "lowest_cny": 53.0,
-      "shops": 259,
-      "in_stock_offers": 1390
+      "lowest_cny": 49.5,
+      "shops": 268,
+      "in_stock_offers": 1663
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Claude Pro",
       "url": "https://aiprice.club/market/category/claude-pro",
       "lowest_cny": 139.0,
-      "shops": 396,
-      "in_stock_offers": 938
+      "shops": 405,
+      "in_stock_offers": 1076
     },
     {
-      "date": "2026-12-14",
-      "product": "Gemini Ultra 5x",
-      "url": "https://aiprice.club/market/category/gemini-ultra-5x",
-      "lowest_cny": 200.0,
-      "shops": 419,
-      "in_stock_offers": 1024
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Gemini Ultra 20x",
       "url": "https://aiprice.club/market/category/gemini-ultra-20x",
-      "lowest_cny": 186.0,
-      "shops": 403,
-      "in_stock_offers": 1049
+      "lowest_cny": 184.5,
+      "shops": 420,
+      "in_stock_offers": 1241
     },
     {
-      "date": "2026-12-14",
-      "product": "GPT Team 5x",
-      "url": "https://aiprice.club/market/category/gpt-team-5x",
-      "lowest_cny": 26.25,
-      "shops": 257,
-      "in_stock_offers": 442
+      "date": "2026-12-16",
+      "product": "Gemini Ultra 5x",
+      "url": "https://aiprice.club/market/category/gemini-ultra-5x",
+      "lowest_cny": 203.5,
+      "shops": 429,
+      "in_stock_offers": 1235
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "GPT Go",
       "url": "https://aiprice.club/market/category/gpt-go",
-      "lowest_cny": 18.0,
-      "shops": 449,
-      "in_stock_offers": 1102
+      "lowest_cny": 26.0,
+      "shops": 457,
+      "in_stock_offers": 1170
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "product": "GPT Team 5x",
+      "url": "https://aiprice.club/market/category/gpt-team-5x",
+      "lowest_cny": 25.0,
+      "shops": 247,
+      "in_stock_offers": 376
+    },
+    {
+      "date": "2026-12-16",
       "product": "Gemini",
       "url": "https://aiprice.club/market/category/gemini",
-      "lowest_cny": 7.47,
-      "shops": 302,
-      "in_stock_offers": 558
+      "lowest_cny": 7.59,
+      "shops": 320,
+      "in_stock_offers": 661
     },
     {
-      "date": "2026-12-14",
-      "product": "iCloud 邮箱",
-      "url": "https://aiprice.club/market/category/icloud",
-      "lowest_cny": 0.02,
-      "shops": 305,
-      "in_stock_offers": 672
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Claude Max 5x",
       "url": "https://aiprice.club/market/category/claude-max-5x",
       "lowest_cny": 490.0,
-      "shops": 327,
-      "in_stock_offers": 780
+      "shops": 335,
+      "in_stock_offers": 911
     },
     {
-      "date": "2026-12-14",
-      "product": "Grok Plus",
-      "url": "https://aiprice.club/market/category/grok-plus",
-      "lowest_cny": 46.5,
-      "shops": 347,
-      "in_stock_offers": 734
+      "date": "2026-12-16",
+      "product": "iCloud 邮箱",
+      "url": "https://aiprice.club/market/category/icloud",
+      "lowest_cny": 0.02,
+      "shops": 310,
+      "in_stock_offers": 668
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Claude Max 20x",
       "url": "https://aiprice.club/market/category/claude-max-20x",
       "lowest_cny": 1170.0,
-      "shops": 277,
-      "in_stock_offers": 718
+      "shops": 287,
+      "in_stock_offers": 818
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "product": "Grok Plus",
+      "url": "https://aiprice.club/market/category/grok-plus",
+      "lowest_cny": 46.5,
+      "shops": 349,
+      "in_stock_offers": 792
+    },
+    {
+      "date": "2026-12-16",
       "product": "Grok Premium",
       "url": "https://aiprice.club/market/category/grok-premium",
-      "lowest_cny": 128.0,
-      "shops": 318,
-      "in_stock_offers": 530
+      "lowest_cny": 120.0,
+      "shops": 323,
+      "in_stock_offers": 582
     },
     {
-      "date": "2026-12-14",
-      "product": "Grok Ultra",
-      "url": "https://aiprice.club/market/category/grok-ultra",
-      "lowest_cny": 558.0,
-      "shops": 269,
-      "in_stock_offers": 527
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Claude Free",
       "url": "https://aiprice.club/market/category/claude-free",
       "lowest_cny": 0.9,
-      "shops": 208,
-      "in_stock_offers": 433
+      "shops": 217,
+      "in_stock_offers": 503
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "product": "Grok Ultra",
+      "url": "https://aiprice.club/market/category/grok-ultra",
+      "lowest_cny": 558.0,
+      "shops": 274,
+      "in_stock_offers": 582
+    },
+    {
+      "date": "2026-12-16",
       "product": "Grok Super",
       "url": "https://aiprice.club/market/category/grok-super",
       "lowest_cny": 404.0,
-      "shops": 254,
-      "in_stock_offers": 460
+      "shops": 260,
+      "in_stock_offers": 530
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "虚拟卡",
       "url": "https://aiprice.club/market/category/vcc",
-      "lowest_cny": 9.0,
-      "shops": 97,
-      "in_stock_offers": 353
+      "lowest_cny": 6.0,
+      "shops": 109,
+      "in_stock_offers": 474
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Cursor",
       "url": "https://aiprice.club/market/category/cursor",
       "lowest_cny": 49.9,
-      "shops": 156,
-      "in_stock_offers": 351
+      "shops": 154,
+      "in_stock_offers": 347
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Claude",
       "url": "https://aiprice.club/market/category/claude",
-      "lowest_cny": 15.0,
-      "shops": 142,
-      "in_stock_offers": 277
+      "lowest_cny": 12.5,
+      "shops": 151,
+      "in_stock_offers": 353
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "product": "Gemini Plus",
+      "url": "https://aiprice.club/market/category/gemini-plus",
+      "lowest_cny": 16.0,
+      "shops": 168,
+      "in_stock_offers": 194
+    },
+    {
+      "date": "2026-12-16",
       "product": "TikTok",
       "url": "https://aiprice.club/market/category/tiktok",
       "lowest_cny": 2.76,
-      "shops": 83,
-      "in_stock_offers": 190
+      "shops": 82,
+      "in_stock_offers": 164
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Grok Free",
       "url": "https://aiprice.club/market/category/grok-free",
       "lowest_cny": 0.02,
-      "shops": 143,
-      "in_stock_offers": 118
+      "shops": 148,
+      "in_stock_offers": 120
     },
     {
-      "date": "2026-12-14",
-      "product": "Gemini Plus",
-      "url": "https://aiprice.club/market/category/gemini-plus",
-      "lowest_cny": 24.0,
-      "shops": 114,
-      "in_stock_offers": 106
-    },
-    {
-      "date": "2026-12-14",
-      "product": "Apple ID",
-      "url": "https://aiprice.club/market/category/apple-id",
-      "lowest_cny": 4.9,
-      "shops": 22,
-      "in_stock_offers": 128
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "X",
       "url": "https://aiprice.club/market/category/x",
       "lowest_cny": 2.5,
-      "shops": 55,
-      "in_stock_offers": 108
+      "shops": 59,
+      "in_stock_offers": 113
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "product": "Apple ID",
+      "url": "https://aiprice.club/market/category/apple-id",
+      "lowest_cny": 4.9,
+      "shops": 21,
+      "in_stock_offers": 126
+    },
+    {
+      "date": "2026-12-16",
       "product": "Telegram",
       "url": "https://aiprice.club/market/category/telegram",
       "lowest_cny": 0.18,
-      "shops": 44,
-      "in_stock_offers": 102
+      "shops": 45,
+      "in_stock_offers": 116
     },
     {
-      "date": "2026-12-14",
-      "product": "Grok",
-      "url": "https://aiprice.club/market/category/grok",
-      "lowest_cny": 0.06,
-      "shops": 43,
-      "in_stock_offers": 55
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "SuperGrok Heavy",
       "url": "https://aiprice.club/market/category/supergrok-heavy",
       "lowest_cny": 396.0,
-      "shops": 29,
+      "shops": 31,
       "in_stock_offers": 7
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "product": "Grok",
+      "url": "https://aiprice.club/market/category/grok",
+      "lowest_cny": 0.06,
+      "shops": 47,
+      "in_stock_offers": 59
+    },
+    {
+      "date": "2026-12-16",
       "product": "Claude Team",
       "url": "https://aiprice.club/market/category/claude-team",
       "lowest_cny": 1230.0,
-      "shops": 17,
-      "in_stock_offers": 14
+      "shops": 10,
+      "in_stock_offers": 23
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "Copilot",
       "url": "https://aiprice.club/market/category/copilot",
       "lowest_cny": 1.0,
-      "shops": 8,
-      "in_stock_offers": 10
+      "shops": 11,
+      "in_stock_offers": 14
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "PayPal",
       "url": "https://aiprice.club/market/category/paypal",
       "lowest_cny": 8.0,
-      "shops": 8,
-      "in_stock_offers": 3
+      "shops": 11,
+      "in_stock_offers": 6
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "product": "X Premium",
       "url": "https://aiprice.club/market/category/x-premium",
       "lowest_cny": 85.0,
-      "shops": 6,
-      "in_stock_offers": 3
+      "shops": 5,
+      "in_stock_offers": 2
     }
   ]
 }

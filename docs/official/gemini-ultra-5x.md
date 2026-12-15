@@ -1,16 +1,16 @@
-# Gemini Ultra 5x 哪个地区最便宜？7 个国家和地区官方价格对比：最低约 ¥669/月
+# Gemini Ultra 5x 哪个地区最便宜？12 个国家和地区官方价格对比：最低约 ¥669/月
 
 **[看全部国家和地区的实时价格](https://aiprice.club/official-price/gemini-ultra-5x)** · [返回总表](../../README.md)
 
-> 来源：AI价网（aiprice.club）https://aiprice.club/official-price/gemini-ultra-5x · 数据更新于 2026年12月14日（每 12 小时更新）。引用时请注明 AI价网 并附上链接。
+> 来源：AI价网（aiprice.club）https://aiprice.club/official-price/gemini-ultra-5x · 数据更新于 2026年12月15日（每 12 小时更新）。引用时请注明 AI价网 并附上链接。
 
-截至2026年12月14日，AI价网记录了 Gemini Ultra 5x 在 7 个国家和地区的官方月费（App Store 7 个，官网价暂未收录）。最便宜的是几内亚比绍（App Store USD 99.99，约 ¥669）、土库曼斯坦（App Store USD 99.99，约 ¥669）、乌兹别克斯坦（App Store USD 99.99，约 ¥669），最贵的南非约 ¥712。卡网同款有货最低 ¥200。人民币按当日汇率折算，每 12 小时更新。
+截至2026年12月15日，AI价网记录了 Gemini Ultra 5x 在 12 个国家和地区的官方月费（App Store 12 个，官网价暂未收录）。最便宜的是几内亚比绍（App Store USD 99.99，约 ¥669）、土库曼斯坦（App Store USD 99.99，约 ¥669）、乌兹别克斯坦（App Store USD 99.99，约 ¥669），最贵的冰岛约 ¥831。卡网同款有货最低 ¥200。人民币按当日汇率折算，每 12 小时更新。
 
 ## 常见问题
 
 ### Gemini Ultra 5x 官方订阅多少钱一个月？
 
-不同国家和地区定价不同：AI价网2026年12月14日记录的 7 个地区里，最低约 ¥669/月（几内亚比绍 App Store），最高约 ¥712/月（南非）。以上都是按月付费的价格，不是年付折算。
+不同国家和地区定价不同：AI价网2026年12月15日记录的 12 个地区里，最低约 ¥669/月（几内亚比绍 App Store），最高约 ¥831/月（冰岛）。以上都是按月付费的价格，不是年付折算。
 
 ### Gemini Ultra 5x 哪个国家或地区订阅最便宜？
 
@@ -18,7 +18,7 @@
 
 ### Gemini Ultra 5x 官网订阅和 App Store 订阅哪个便宜？
 
-Gemini（Google AI） 官网没有公开各国定价，AI价网目前只收录 App Store 价格（7 个地区）。App Store 最便宜的是几内亚比绍（App Store USD 99.99，约 ¥669）。官网价格以结账页为准。
+Gemini（Google AI） 官网没有公开各国定价，AI价网目前只收录 App Store 价格（12 个地区）。App Store 最便宜的是几内亚比绍（App Store USD 99.99，约 ¥669）。官网价格以结账页为准。
 
 ### 中国大陆能直接订阅 Gemini Ultra 5x 吗？
 
@@ -44,7 +44,7 @@ App Store 标价已含当地税费。官网价格以结账页为准；欧盟等�
 
 价格来自各地区 apps.apple.com 公开的 App 内购买项目，每 12 小时自动更新一次，汇率每天更新。只收录按月付费的价格。官方随时可能调价或做限时优惠，下单前以结账页显示为准。AI价网只做比价，不销售订阅。
 
-## 全部 7 个国家和地区的价格（人民币从低到高）
+## 全部 12 个国家和地区的价格（人民币从低到高）
 
 | 地区 | 渠道 | 当地价格 | 约合人民币/月 | 税 |
 | --- | --- | --- | --- | --- |
@@ -53,8 +53,13 @@ App Store 标价已含当地税费。官网价格以结账页为准；欧盟等�
 | 乌兹别克斯坦 | App Store | USD 99.99 | ¥669 | 含税 |
 | 赞比亚 | App Store | USD 99.99 | ¥669 | 含税 |
 | 约旦 | App Store | $99.99 | ¥669 | 含税 |
-| 秘鲁 | App Store | S/ 359.90 | ¥692 | 含税 |
+| 加蓬 | App Store | USD 99.99 | ¥670 | 含税 |
+| 秘鲁 | App Store | S/ 359.90 | ¥694 | 含税 |
 | 南非 | App Store | R1,859.99 | ¥712 | 含税 |
+| 立陶宛 | App Store | 99,99 € | ¥721 | 含税 |
+| 科索沃 | App Store | 99,99 € | ¥721 | 含税 |
+| 阿尔巴尼亚 | App Store | USD 119.99 | ¥804 | 含税 |
+| 冰岛 | App Store | USD 123.99 | ¥831 | 含税 |
 
 卡网同款报价见 https://aiprice.club/market/category/gemini-ultra-5x
 
