@@ -30,7 +30,7 @@ TOKENPRICE_LLMS = 'https://tokenprice.cc/llms.txt'
 REPO = 'AIprice-club/aiprice'
 MCP_REPO = 'AIprice-club/aiprice-mcp'
 TOKENPRICE_REPO = 'tokenprice-cc/ai-coding-prices'
-SCREENSHOT_DATE = '2026-12-01'  # assets/ 下截图的拍摄日期，重新截图时一起改
+SCREENSHOT_DATE = '2026-12-18'  # assets/ 下截图的拍摄日期（北京时间），重新截图时一起改
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
@@ -144,7 +144,9 @@ def parse_qq(text: str | None) -> dict | None:
     url = str(info.get('joinUrl') or '').strip()
     if not info.get('enabled') or not number.isdigit() or not url.startswith('https://'):
         return None
-    return {'number': number, 'url': url}
+    group = re.search(r'([0-9一二三四五六七八九十]+)\s*群', str(info.get('title') or ''))
+    label = f'QQ {group[1]}群' if group else 'QQ 群'
+    return {'number': number, 'url': url, 'label': label}
 
 
 def mcp_published() -> bool:
@@ -377,7 +379,7 @@ def readme(d: dict, extra: dict) -> str:
         ('LICENSE', badge('数据和脚本', 'CC BY-NC 4.0', '2563eb'), '数据和脚本 CC BY-NC 4.0，仅限非商业使用'),
     ]
     if qq:
-        badges.append((qq['url'], badge('QQ 群', qq['number'], '12b7f5', 'qq'), f'QQ 群 {qq["number"]}'))
+        badges.append((qq['url'], badge(qq['label'], qq['number'], '12b7f5', 'qq'), f'{qq["label"]} {qq["number"]}'))
     badges.append((f'{gh}/stargazers', f'https://img.shields.io/github/stars/{REPO}?style=social', 'GitHub Stars'))
     badge_html = '\n'.join(f'  <a href="{href}"><img src="{src}" alt="{alt}"></a>' for href, src, alt in badges)
 
@@ -407,7 +409,7 @@ def readme(d: dict, extra: dict) -> str:
                   else AI_MD_SECTION.format(site=SITE))
     ai_en = (f'For AI agents there is an MCP server, [aiprice-mcp](https://github.com/{MCP_REPO}), and every page has a Markdown version listed in [llms.txt]({SITE}/llms.txt).'
              if mcp else f'For AI agents, every page has a Markdown version listed in [llms.txt]({SITE}/llms.txt).')
-    qq_line = f'，或加 [QQ 群 {qq["number"]}]({qq["url"]})' if qq else ''
+    qq_line = f'，或加入 [{qq["label"]}：{qq["number"]}]({qq["url"]})' if qq else ''
 
     return f"""<div align="center">
   <a href="{SITE}/"><img src="assets/logo.svg" width="88" height="88" alt="AI价网"></a>

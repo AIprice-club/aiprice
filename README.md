@@ -6,7 +6,7 @@
   <a href="https://aiprice.club/"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-aiprice.club-15803d" alt="AI价网"></a>
   <a href="https://github.com/AIprice-club/aiprice/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/AIprice-club/aiprice/update.yml?label=%E6%AF%8F%E6%97%A5%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0" alt="每日自动更新"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E5%92%8C%E8%84%9A%E6%9C%AC-CC%20BY--NC%204.0-2563eb" alt="数据和脚本 CC BY-NC 4.0，仅限非商业使用"></a>
-  <a href="https://qm.qq.com/q/8iSAYJpjLG"><img src="https://img.shields.io/badge/QQ%20%E7%BE%A4-1098552535-12b7f5?logo=qq" alt="QQ 群 1098552535"></a>
+  <a href="https://qm.qq.com/q/8iSAYJpjLG"><img src="https://img.shields.io/badge/QQ%202%E7%BE%A4-1098552535-12b7f5?logo=qq" alt="QQ 2群 1098552535"></a>
   <a href="https://github.com/AIprice-club/aiprice/stargazers"><img src="https://img.shields.io/github/stars/AIprice-club/aiprice?style=social" alt="GitHub Stars"></a>
   </p>
   <p><a href="#为什么用-ai价网">为什么用 AI价网</a> · <a href="#卡网最低价">卡网最低价</a> · <a href="#官方订阅哪个地区最便宜">官方订阅价</a> · <a href="#用-ai-查价mcp">用 AI 查价</a> · <a href="#开放数据">开放数据</a> · <a href="#姊妹站-tokenprice">TokenPrice</a> · <a href="README.en.md">English</a></p>
@@ -14,7 +14,7 @@
 
 <a href="https://aiprice.club/"><img src="assets/screenshot-home.webp" alt="AI价网首页：各标准商品的卡网有货最低价、库存和最低价店铺" width="100%"></a>
 
-<sub>截图拍摄于 2026-12-01，页面上的数字以 [aiprice.club](https://aiprice.club/) 实时显示为准。</sub>
+<sub>截图拍摄于 2026-12-18，页面上的数字以 [aiprice.club](https://aiprice.club/) 实时显示为准。</sub>
 
 [AI价网（aiprice.club）](https://aiprice.club/)，英文名 AIPrice，也有人叫 AI价格网、AI比价网，是 AI 会员订阅比价网站：每小时采集卡网上 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok、Cursor 等账号与订阅的价格和库存，按标准商品归类后给出有货最低价；同时对比官方订阅在各国家和地区的官网价和 App Store 价。网站只比价、不卖货。
 
@@ -196,7 +196,7 @@ curl -s https://raw.githubusercontent.com/AIprice-club/aiprice/main/data/kawang-
 
 **AI价网卖东西吗？** 不卖。AI价网只做比价和导航，不参与交易，最终价格以商家页面为准。
 
-**价格不对、想收录店铺怎么办？** 在网站右上角点“收录”提交，或加 [QQ 群 1098552535](https://qm.qq.com/q/8iSAYJpjLG)，也可以在本仓库开 Issue。
+**价格不对、想收录店铺怎么办？** 在网站右上角点“收录”提交，或加入 [QQ 2群：1098552535](https://qm.qq.com/q/8iSAYJpjLG)，也可以在本仓库开 Issue。
 
 ## Star 趋势
 
