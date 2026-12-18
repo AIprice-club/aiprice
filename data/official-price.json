@@ -1,6 +1,7 @@
 {
   "source": "https://aiprice.club/",
-  "license": "CC BY 4.0，转载请注明来源 AI价网（aiprice.club）并附 https://aiprice.club/ 链接",
+  "license": "CC BY-NC 4.0（署名 AI价网，https://aiprice.club/；仅限非商业使用）",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
   "updated_at": "2026-12-16T04:13:04+08:00",
   "count": 18,
   "fields": [

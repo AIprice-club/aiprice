@@ -5,8 +5,7 @@
   <p>
   <a href="https://aiprice.club/"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-aiprice.club-15803d" alt="AI价网"></a>
   <a href="https://github.com/AIprice-club/aiprice/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/AIprice-club/aiprice/update.yml?label=%E6%AF%8F%E6%97%A5%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0" alt="每日自动更新"></a>
-  <a href="#开放数据"><img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E8%AE%B8%E5%8F%AF-CC%20BY%204.0-2563eb" alt="数据许可 CC BY 4.0"></a>
-  <a href="scripts/LICENSE"><img src="https://img.shields.io/badge/%E8%84%9A%E6%9C%AC-MIT-64748b" alt="脚本许可 MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E5%92%8C%E8%84%9A%E6%9C%AC-CC%20BY--NC%204.0-2563eb" alt="数据和脚本 CC BY-NC 4.0，仅限非商业使用"></a>
   <a href="https://qm.qq.com/q/8iSAYJpjLG"><img src="https://img.shields.io/badge/QQ%20%E7%BE%A4-1098552535-12b7f5?logo=qq" alt="QQ 群 1098552535"></a>
   <a href="https://github.com/AIprice-club/aiprice/stargazers"><img src="https://img.shields.io/github/stars/AIprice-club/aiprice?style=social" alt="GitHub Stars"></a>
   </p>
@@ -177,13 +176,13 @@ claude mcp add aiprice -- npx -y github:AIprice-club/aiprice-mcp
 | `cheapest_cny` | 最便宜地区折合人民币，取整 |
 | `regions` | 该套餐有价格的国家和地区数 |
 
-JSON 文件和同名 CSV 内容相同，外面多一层 `source`、`license`、`updated_at`、`count`、`fields`，数字字段是数字类型：
+JSON 文件和同名 CSV 内容相同，外面多一层 `source`、`license`、`licenseUrl`、`updated_at`、`count`、`fields`，数字字段是数字类型：
 
 ```bash
 curl -s https://raw.githubusercontent.com/AIprice-club/aiprice/main/data/kawang-lowest.json
 ```
 
-数据以 [CC BY 4.0](LICENSE) 发布：可以自由转载、做图、商用，但须注明来源“AI价网（aiprice.club）”并附 https://aiprice.club/ 链接。`scripts/` 下的脚本以 [MIT](scripts/LICENSE) 发布。网站源码不在本仓库。
+本仓库的自有数据、文字和脚本按 [CC BY-NC 4.0](LICENSE) 发布，**仅限非商业使用**。分享时请注明来源“AI价网”，附 https://aiprice.club/ 和许可链接，并标明修改。商业比价、店铺定价、引流等商业用途须另行取得书面授权。网站源码不在本仓库。
 
 ## 姊妹站 TokenPrice
 
@@ -207,4 +206,4 @@ curl -s https://raw.githubusercontent.com/AIprice-club/aiprice/main/data/kawang-
 
 ## English summary
 
-[AIPrice (aiprice.club)](https://aiprice.club/en) compares AI subscription prices for Chinese users. It tracks 2,009 Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups (83,245 offers, crawled hourly), and official subscription prices for 18 plans in 244 countries and regions (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: the lowest in-stock card-shop price per product, and the cheapest country for each official plan. Data is licensed under CC BY 4.0 (credit "AIPrice, aiprice.club"); scripts are MIT. For AI agents there is an MCP server, [aiprice-mcp](https://github.com/AIprice-club/aiprice-mcp), and every page has a Markdown version listed in [llms.txt](https://aiprice.club/llms.txt). AIPrice only compares prices and sells nothing; the seller's page is authoritative.
+[AIPrice (aiprice.club)](https://aiprice.club/en) compares AI subscription prices for Chinese users. It tracks 2,009 Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups (83,245 offers, crawled hourly), and official subscription prices for 18 plans in 244 countries and regions (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: the lowest in-stock card-shop price per product, and the cheapest country for each official plan. AIPrice data, text and scripts are for noncommercial use only under [CC BY-NC 4.0](LICENSE). For AI agents there is an MCP server, [aiprice-mcp](https://github.com/AIprice-club/aiprice-mcp), and every page has a Markdown version listed in [llms.txt](https://aiprice.club/llms.txt). AIPrice only compares prices and sells nothing; the seller's page is authoritative.

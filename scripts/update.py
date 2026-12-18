@@ -206,7 +206,8 @@ def write_json(path: Path, at: datetime, header: list[str], rows: list[list[str]
     items = [{k: (as_number(v) if k in numeric else v) for k, v in zip(header, row)} for row in rows]
     doc = {
         'source': f'{SITE}/',
-        'license': 'CC BY 4.0，转载请注明来源 AI价网（aiprice.club）并附 https://aiprice.club/ 链接',
+        'license': 'CC BY-NC 4.0（署名 AI价网，https://aiprice.club/；仅限非商业使用）',
+        'licenseUrl': 'https://creativecommons.org/licenses/by-nc/4.0/',
         'updated_at': at.isoformat(timespec='seconds'),
         'count': len(items),
         'fields': header,
@@ -299,7 +300,7 @@ def readme_en(d: dict, pages: dict) -> str | None:
 | --- | --- | --- | --- | --- | --- | --- |
 {table}
 
-Data is refreshed daily by [GitHub Actions](.github/workflows/update.yml) and released under [CC BY 4.0](LICENSE). Please credit AIPrice with a link to {SITE}/ when you use it. CSV and JSON files are in [data/](data/).
+Data is refreshed daily by [GitHub Actions](.github/workflows/update.yml). AIPrice data, text and scripts are for noncommercial use only under [CC BY-NC 4.0](LICENSE). Credit AIPrice with a link to {SITE}/ and indicate changes when sharing. CSV and JSON files are in [data/](data/).
 
 AIPrice only compares public prices and sells nothing. Subscribing from another country may require a local payment method, and each provider's terms apply.
 """
@@ -373,8 +374,7 @@ def readme(d: dict, extra: dict) -> str:
         (f'{gh}/actions/workflows/update.yml',
          f'https://img.shields.io/github/actions/workflow/status/{REPO}/update.yml?label={urllib.parse.quote("每日自动更新")}',
          '每日自动更新'),
-        ('#开放数据', badge('数据许可', 'CC BY 4.0', '2563eb'), '数据许可 CC BY 4.0'),
-        ('scripts/LICENSE', badge('脚本', 'MIT', '64748b'), '脚本许可 MIT'),
+        ('LICENSE', badge('数据和脚本', 'CC BY-NC 4.0', '2563eb'), '数据和脚本 CC BY-NC 4.0，仅限非商业使用'),
     ]
     if qq:
         badges.append((qq['url'], badge('QQ 群', qq['number'], '12b7f5', 'qq'), f'QQ 群 {qq["number"]}'))
@@ -496,13 +496,13 @@ def readme(d: dict, extra: dict) -> str:
 | `cheapest_cny` | 最便宜地区折合人民币，取整 |
 | `regions` | 该套餐有价格的国家和地区数 |
 
-JSON 文件和同名 CSV 内容相同，外面多一层 `source`、`license`、`updated_at`、`count`、`fields`，数字字段是数字类型：
+JSON 文件和同名 CSV 内容相同，外面多一层 `source`、`license`、`licenseUrl`、`updated_at`、`count`、`fields`，数字字段是数字类型：
 
 ```bash
 curl -s https://raw.githubusercontent.com/{REPO}/main/data/kawang-lowest.json
 ```
 
-数据以 [CC BY 4.0](LICENSE) 发布：可以自由转载、做图、商用，但须注明来源“AI价网（aiprice.club）”并附 {SITE}/ 链接。`scripts/` 下的脚本以 [MIT](scripts/LICENSE) 发布。网站源码不在本仓库。
+本仓库的自有数据、文字和脚本按 [CC BY-NC 4.0](LICENSE) 发布，**仅限非商业使用**。分享时请注明来源“AI价网”，附 {SITE}/ 和许可链接，并标明修改。商业比价、店铺定价、引流等商业用途须另行取得书面授权。网站源码不在本仓库。
 
 ## 姊妹站 TokenPrice
 
@@ -526,7 +526,7 @@ curl -s https://raw.githubusercontent.com/{REPO}/main/data/kawang-lowest.json
 
 ## English summary
 
-[AIPrice (aiprice.club)]({SITE}/en) compares AI subscription prices for Chinese users. It tracks {shops} Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups ({offers} offers, crawled hourly), and official subscription prices for {plans} plans in {regions_en} (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: the lowest in-stock card-shop price per product, and the cheapest country for each official plan. Data is licensed under CC BY 4.0 (credit "AIPrice, aiprice.club"); scripts are MIT. {ai_en} AIPrice only compares prices and sells nothing; the seller's page is authoritative.
+[AIPrice (aiprice.club)]({SITE}/en) compares AI subscription prices for Chinese users. It tracks {shops} Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups ({offers} offers, crawled hourly), and official subscription prices for {plans} plans in {regions_en} (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: the lowest in-stock card-shop price per product, and the cheapest country for each official plan. AIPrice data, text and scripts are for noncommercial use only under [CC BY-NC 4.0](LICENSE). {ai_en} AIPrice only compares prices and sells nothing; the seller's page is authoritative.
 """
 
 

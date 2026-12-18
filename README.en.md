@@ -25,6 +25,6 @@ As of December 16, 2026, AIPrice tracks official monthly prices for 18 ChatGPT, 
 | [SuperGrok Heavy](https://aiprice.club/en/official-price/supergrok-heavy) | Philippines (App Store) | ₱ 14,990.00 | $233.65 | $300.00 | 133 | [details](docs/en/supergrok-heavy.md) |
 | [SuperGrok Lite](https://aiprice.club/en/official-price/supergrok-lite) | Indonesia (App Store) | Rp 169ribu | $9.17 | $10.00 | 160 | [details](docs/en/supergrok-lite.md) |
 
-Data is refreshed daily by [GitHub Actions](.github/workflows/update.yml) and released under [CC BY 4.0](LICENSE). Please credit AIPrice with a link to https://aiprice.club/ when you use it. CSV and JSON files are in [data/](data/).
+Data is refreshed daily by [GitHub Actions](.github/workflows/update.yml). AIPrice data, text and scripts are for noncommercial use only under [CC BY-NC 4.0](LICENSE). Credit AIPrice with a link to https://aiprice.club/ and indicate changes when sharing. CSV and JSON files are in [data/](data/).
 
 AIPrice only compares public prices and sells nothing. Subscribing from another country may require a local payment method, and each provider's terms apply.
