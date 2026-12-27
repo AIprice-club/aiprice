@@ -2,13 +2,13 @@
 
 **[看实时价格和全部店铺](https://aiprice.club/market/category/grok-super)** · [返回总表](../../README.md)
 
-> 来源：AI价网（aiprice.club）https://aiprice.club/market/category/grok-super · 数据更新于 2026年12月16日（每小时同步各店铺公开价格）。引用时请注明 AI价网 并附上链接。
+> 来源：AI价网（aiprice.club）https://aiprice.club/market/category/grok-super · 数据更新于 2026年12月27日（每小时同步各店铺公开价格）。引用时请注明 AI价网 并附上链接。
 
-## Grok Super 价格速览（2026年12月16日）
+## Grok Super 价格速览（2026年12月27日）
 
-- 截至 2026年12月16日 04:13（北京时间），AI价网收录了 260 家卡网的 580 条 Grok Super 报价，245 家店铺有货。有货最低 ¥404（低价AI会员订阅，帮您省钱），238 家有标准商品现货的店铺最低价的中位数约 ¥726。
-- 按交付方式：成品号最低 ¥450（18 家有货），代充最低 ¥404（135 家有货），卡密最低 ¥660（90 家有货），写明质保 28 天以上的最低 ¥404（133 家）。
-- 官方订阅最便宜的是加拿大（App Store），折合约 ¥599/月；美区（App Store）约 ¥670/月；卡网有货最低 ¥404。
+- 截至 2026年12月27日 15:19（北京时间），AI价网收录了 265 家卡网的 645 条 Grok Super 报价，265 家店铺有货。有货最低 ¥404（低价AI会员订阅，帮您省钱），260 家有标准商品现货的店铺最低价的中位数约 ¥726。
+- 按交付方式：成品号最低 ¥750（16 家有货），代充最低 ¥404（158 家有货），卡密最低 ¥660（107 家有货），写明质保 28 天以上的最低 ¥404（155 家）。
+- 官方订阅最便宜的是加拿大（App Store），折合约 ¥601/月；美区（App Store）约 ¥669/月；卡网有货最低 ¥404。
 - 口径：最低价只算有货的标准商品，优先取 14 天内核对过的报价；日抛、临期、短质保、功能受限等非标商品不算，0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤。合作店铺只排在表格前面，不影响最低价。
 - 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥726 的要警惕，再看质保天数和店铺运营时长。
 
@@ -16,7 +16,7 @@
 
 ### Grok Super 在卡网多少钱？
 
-根据 AI价网 2026年12月16日的数据，Grok Super 在卡网的有货最低价是 ¥404，238 家有货店铺的最低价中位数约 ¥726。按交付方式看，成品号最低 ¥450，代充最低 ¥404，卡密最低 ¥660；写明质保 28 天以上的最低 ¥404。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
+根据 AI价网 2026年12月27日的数据，Grok Super 在卡网的有货最低价是 ¥404，260 家有货店铺的最低价中位数约 ¥726。按交付方式看，成品号最低 ¥750，代充最低 ¥404，卡密最低 ¥660；写明质保 28 天以上的最低 ¥404。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
 
 ### 哪家卡网的 Grok Super 最便宜？
 
@@ -24,7 +24,7 @@
 
 ### Grok Super 卡网和官方订阅哪个便宜？
 
-官方订阅最便宜的地区是加拿大，折合约 ¥599/月，美区约 ¥670/月；卡网有货最低 ¥404。卡网通常更便宜，但官方渠道账号归属更清晰，可按自己的风险偏好选择。
+官方订阅最便宜的地区是加拿大，折合约 ¥601/月，美区约 ¥669/月；卡网有货最低 ¥404。卡网通常更便宜，但官方渠道账号归属更清晰，可按自己的风险偏好选择。
 
 ### 买 Grok Super 怎么挑靠谱的卡网店铺？
 
@@ -36,7 +36,7 @@
 
 ### Grok Super 价格多久更新一次？
 
-AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月16日 04:13（北京时间）。
+AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月27日 15:19（北京时间）。
 
 ## 有货最便宜的 50 家店铺（每家取最便宜的一条）
 
@@ -45,53 +45,53 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | 低价AI会员订阅，帮您省钱 | G.rok Super 月卡｜新版多合一｜官方正规充值【质保30天】 | ¥404 | 代充 | 30天 | — | https://aiprice.club/market/shop/16688-aizuidijia |
 | Ai之家 | G.rok Super 月卡｜新版多合一｜官方正规充值【质保30天】 | ¥428 | 代充 | 30天 | — | https://aiprice.club/market/shop/16688-s531753 |
 | 爱搜 AISO | G.rok Super 月卡｜新版多合一｜官方正规充值【质保30天】 | ¥428 | 代充 | 30天 | — | https://aiprice.club/market/shop/16688-aiso |
-| 诚心优选 | Gro Super 100刀代充（可换成品号) | ¥450 | 成品号 | — | 29 | https://aiprice.club/market/shop/ldxp-83vq1aas |
-| LXY的Ai百货 | Gro Super 100刀代充（可换成品号) | ¥450 | 成品号 | — | 29 | https://aiprice.club/market/shop/ldxp-9zv1izho |
-| 9号小铺 | Gro Super 100刀代充（可换成品号) | ¥466 | 成品号 | — | 29 | https://aiprice.club/market/shop/ldxp-9shop |
+| 奶小崽专卖小铺 | G.rok Super 月卡｜新版多合一｜官方正规充值【质保30天】 | ¥436 | 代充 | 30天 | — | https://aiprice.club/market/shop/16688-lccd |
 | 天才程序员，代理：j36cecfg | gr K Super 正价代充（质保订阅） | ¥473 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-3v6xrtoj |
 | AI源头代充 | G.rok Super 月卡｜新版多合一｜官方正规充值【质保30天】 | ¥486 | 代充 | 30天 | — | https://aiprice.club/market/shop/16688-s89999 |
+| ai低价货收集 | gr K Super 正价代充（质保订阅） | ¥488 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-m7tvrnha |
 | 👑XAI店铺（全品类✨超市）🔥 | gr K Super 正价代充（质保订阅） | ¥490 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-aidp |
+| 各类低价对接汇总 | gr K Super 正价代充（质保订阅） | ¥495 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-g062je24 |
 | 土豆AI批发 | gr K Super 正价代充（质保订阅） | ¥495 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-ng2rz58y |
-| 天地一家大Ai盟 | gr K Super 正价代充（质保订阅） | ¥495 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-r8hzq4sj |
+| 柳贯一的仙窍 | gr K Super 正价代充（质保订阅） | ¥495 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-ovpcrmua |
 | 何春秋的仙窍 | gr K Super 正价代充（质保订阅） | ¥495 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-w7htuuwa |
-| 吴帅的仙窍 | gr K Super 正价代充（质保订阅） | ¥495 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-nbl3s25s |
-| ai源头批发 | SuperGro30天【Gro Super + Cursor Super】 | ¥500 | — | — | 1 | https://aiprice.club/market/shop/ldxp-aturu7mu |
-| 幽羊 AI | SuperGro30天【Gro Super + Cursor Super】 | ¥507 | — | — | 1 | https://aiprice.club/market/shop/ldxp-z65qs0qg |
-| 真的不赚钱，就为了交个朋友 | SuperGro30天【Gro Super + Cursor Super】 | ¥515 | — | — | 1 | https://aiprice.club/market/shop/ldxp-aidijia |
-| 牛牛ai专卖店 | SuperGro30天【Gro Super + Cursor Super】 | ¥520 | — | — | 1 | https://aiprice.club/market/shop/ldxp-niuniushop |
-| 竹子猫小卖部 / 对接马：fbjb | SuperGro30天【Gro Super + Cursor Super】 | ¥520 | — | — | 1 | https://aiprice.club/market/shop/ldxp-ee8lwo59 |
-| 龙腾专卖店 | SuperGro30天【Gro Super + Cursor Super】 | ¥520 | — | — | 1 | https://aiprice.club/market/shop/ldxp-deqlopdb |
-| 账号制造者 | SuperGro30天【Gro Super + Cursor Super】 | ¥520 | — | — | 1 | https://aiprice.club/market/shop/ldxp-tpswg4x0 |
-| AI生产队 | SuperGro30天【Gro Super + Cursor Super】 | ¥520 | — | — | 1 | https://aiprice.club/market/shop/ldxp-scd |
-| 省心云卡 | SuperGro30天【Gro Super + Cursor Super】 | ¥530 | — | — | 1 | https://aiprice.club/market/shop/ldxp-shengxin |
-| 码愿AI | SuperGro30天【Gro Super + Cursor Super】 | ¥530 | — | — | 1 | https://aiprice.club/market/shop/ldxp-6yhgjopn |
-| 直连AI | SuperGro30天【Gro Super + Cursor Super】 | ¥540 | — | — | 1 | https://aiprice.club/market/shop/ldxp-3gyp7pko |
-| 梦泽AI | SuperGro30天【Gro Super + Cursor Super】 | ¥540 | — | — | 1 | https://aiprice.club/market/shop/ldxp-mengze |
-| xiaoxiao | SuperGro30天【Gro Super + Cursor Super】 | ¥545 | — | — | 1 | https://aiprice.club/market/shop/ldxp-yd93jlng |
-| deepchat | SuperGro30天【Gro Super + Cursor Super】 | ¥550 | — | — | 1 | https://aiprice.club/market/shop/ldxp-2r2xg2i7 |
-| Ai源 | SuperGro30天【Gro Super + Cursor Super】 | ¥550 | — | — | 1 | https://aiprice.club/market/shop/ldxp-sato |
-| AI批发的杂货店 | SuperGro30天【Gro Super + Cursor Super】 | ¥550 | — | — | 1 | https://aiprice.club/market/shop/ldxp-ya34kkg7 |
-| ELLEN代售 | SuperGro30天【Gro Super + Cursor Super】 | ¥550 | — | — | 1 | https://aiprice.club/market/shop/ldxp-52gho550 |
-| Cursor 专卖 | SuperGro30天【Gro Super + Cursor Super】 | ¥563 | — | — | 1 | https://aiprice.club/market/shop/ldxp-cursor-pro |
-| 鹰鹰小铺 | SuperGro30天【Gro Super + Cursor Super】 | ¥574 | — | — | 1 | https://aiprice.club/market/shop/ldxp-gueoi7z9 |
-| 路飞AI-低价商品汇总 | SuperGro30天【Gro Super + Cursor Super】 | ¥590 | — | — | 1 | https://aiprice.club/market/shop/ldxp-lufei |
-| 如鱼得水(玩转ai) | SuperGro30天【Gro Super + Cursor Super】 | ¥600 | — | — | 1 | https://aiprice.club/market/shop/ldxp-yes |
-| 人工智能小铺 | SuperGro30天【Gro Super + Cursor Super】 | ¥600 | — | — | 1 | https://aiprice.club/market/shop/ldxp-86ca7ta7 |
-| AI OPC | SuperGro30天【Gro Super + Cursor Super】 | ¥625 | — | — | 1 | https://aiprice.club/market/shop/ldxp-aiopc |
-| 派大星（7000人群） | SuperGro30天【Gro Super + Cursor Super】 | ¥650 | — | — | 1 | https://aiprice.club/market/shop/ldxp-harvey |
-| 麦当蟹AI | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥660 | 代充 | 30天 | 96 | https://aiprice.club/market/shop/ldxp-5ab1ga53 |
-| 小久 | 【卡冲官方充值】美区 Gork Super CDK | ¥660 | 卡密 | — | 196 | https://aiprice.club/market/shop/ldxp-xiaojiuban |
-| 小久 | 【卡冲官方充值】美区 Gork Super CDK 15x | ¥660 | 卡密 | — | 175 | https://aiprice.club/market/shop/16688-xiaojiu |
-| 还没想好 | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥660 | 代充 | 30天 | 96 | https://aiprice.club/market/shop/ldxp-kijss7tj |
-| 小久 | 【卡冲官方充值】美区 Grok Super CDK | ¥660 | 卡密 | — | 177 | https://aiprice.club/market/shop/98-xj-com |
-| 沐风AI codex源头 诚招代理 | 【官方充值】卡充Gr0K Super 100$质保30天订阅 | ¥660 | 代充 | 30天 | 3 | https://aiprice.club/market/shop/ldxp-aimfshop |
-| Aisou智充 | Grok·X·Cursor 三合一订阅 Super 月卡 | ¥660 | — | — | — | https://aiprice.club/market/shop/aisou-pro |
-| 沐风小铺 | 【官方充值】Grok Super CDK | ¥660 | 卡密 | — | 1 | https://aiprice.club/market/shop/shop-mfttai-com |
+| Ai二向箔 | gr K Super 正价代充（质保订阅） | ¥495 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-w5jrvp60 |
+| 小咪AI批发 | gr K Super 正价代充（质保订阅） | ¥495 | 代充 | 全程 | 27 | https://aiprice.club/market/shop/ldxp-gj95g47w |
+| 夏天ai | G、roK Super （蓝V+Bot+g、pok 15X） 月卡 | ¥655 | — | — | 46 | https://aiprice.club/market/shop/ldxp-xiatiangpt |
+| 麦当蟹AI | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥659 | 代充 | 30天 | 93 | https://aiprice.club/market/shop/ldxp-5ab1ga53 |
+| 小久 | 【卡冲官方充值】美区 Gork Super CDK | ¥660 | 卡密 | — | 195 | https://aiprice.club/market/shop/ldxp-xiaojiuban |
+| 沐风AI codex源头 诚招代理 | 【官方充值】卡充Gr0K Super 100$质保30天订阅 | ¥660 | 代充 | 30天 | 2 | https://aiprice.club/market/shop/ldxp-aimfshop |
+| 小久 | 【卡冲官方充值】美区 Gork Super CDK 15x | ¥660 | 卡密 | — | 173 | https://aiprice.club/market/shop/16688-xiaojiu |
 | 秋九一AI直购 | 【官方充值】Gro。k Super 卡充CDK 一个月（质保订阅） | ¥660 | 卡密 | 全程 | 50 | https://aiprice.club/market/shop/ldxp-qiujiuyi |
-| 驼铃小卖铺 | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥665 | 代充 | 30天 | 96 | https://aiprice.club/market/shop/ldxp-tuoling |
-| bigTools | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥675 | 代充 | 30天 | 96 | https://aiprice.club/market/shop/ldxp-bigtools |
-| AI甄选 | 【官方直充】Gro Super 100$ 1个月 卡充 质保30天 | ¥675 | 代充 | 30天 | 96 | https://aiprice.club/market/shop/ldxp-f7c1yegk |
-| 天才程序员驿站 | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥675 | 代充 | 30天 | 96 | https://aiprice.club/market/shop/ldxp-hhg20lin |
+| 小久 | 【卡冲官方充值】美区 Grok Super CDK | ¥660 | 卡密 | — | 171 | https://aiprice.club/market/shop/98-xj-com |
+| 沐风小铺 | 【官方充值】Grok Super CDK | ¥660 | 卡密 | — | 1 | https://aiprice.club/market/shop/shop-mfttai-com |
+| Aisou智充 | Grok·X·Cursor 三合一订阅 Super 月卡 | ¥660 | — | — | — | https://aiprice.club/market/shop/aisou-pro |
+| ai夏天 | GroK Super （蓝V+Bot+gpok 15X） 月卡 | ¥660 | — | — | 46 | https://aiprice.club/market/shop/catfk-xiatiangpt |
+| 还没想好 | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥660 | 代充 | 30天 | 93 | https://aiprice.club/market/shop/ldxp-kijss7tj |
+| 驼铃小卖铺 | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥665 | 代充 | 30天 | 93 | https://aiprice.club/market/shop/ldxp-tuoling |
+| 雪米AI | Gr0K Super 100$ 官方订阅卡充 质保30天订阅｜雪米AI现货 | ¥669 | 代充 | 30天 | 93 | https://aiprice.club/market/shop/ldxp-snowpeak |
+| 云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡 | 【卡冲官方充值】美区 Gork Super CDK 15x | ¥670 | 卡密 | — | 173 | https://aiprice.club/market/shop/16688-s751933 |
+| 麦当蟹AI | 【卡冲官方充值】美区 Gork Super CDK 15x | ¥670 | 卡密 | — | 173 | https://aiprice.club/market/shop/16688-maidangxie |
+| 真的不赚钱，就为了交个朋友 | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥670 | 代充 | 30天 | 93 | https://aiprice.club/market/shop/ldxp-aidijia |
+| 与世隔绝的AI小店 | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥670 | 代充 | 30天 | 93 | https://aiprice.club/market/shop/ldxp-luoerl |
+| LXY-全网最低ai店铺 | Grok·X·Cursor 三合一订阅 100美刀 Super 月卡 | ¥670 | — | — | — | https://aiprice.club/market/shop/lxyai-top |
+| 幽羊 AI | 【官方充值】卡充Gr0K Super 100$质保30天订阅 | ¥670 | 代充 | 30天 | 2 | https://aiprice.club/market/shop/ldxp-z65qs0qg |
+| 塔菲AI | 【卡冲官方充值】美区 Gork Super CDK 15x | ¥670 | 卡密 | — | 173 | https://aiprice.club/market/shop/16688-s930236 |
+| AIKING-AI 订阅商城 | Grok·X·Cursor 三合一订阅 100美刀 Super 月卡 | ¥672 | — | — | — | https://aiprice.club/market/shop/aiking88-store |
+| 小lic的AI小店—低价AI订阅 | Grok·X·Cursor 三合一订阅 100美刀 Super 月卡 | ¥673 | — | — | — | https://aiprice.club/market/shop/ahogolic-store |
+| 天才程序员驿站 | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥675 | 代充 | 30天 | 93 | https://aiprice.club/market/shop/ldxp-hhg20lin |
+| 橘猫 AI 批发小站——挑战全网最低价 | Grok·X·Cursor 三合一订阅 100美刀 Super 月卡 | ¥675 | — | — | — | https://aiprice.club/market/shop/aic888-vip |
+| AI甄选 | 【官方直充】Gro Super 100$ 1个月 卡充 质保30天 | ¥675 | 代充 | 30天 | 93 | https://aiprice.club/market/shop/ldxp-f7c1yegk |
+| bigTools | Gr0K Super 100$ 官方订阅卡充 质保30天订阅 | ¥675 | 代充 | 30天 | 93 | https://aiprice.club/market/shop/ldxp-bigtools |
+| AI极速充值站(91AIVIP) | 【卡冲官方充值】美区 Gork Super CDK 15x | ¥679 | 卡密 | — | 173 | https://aiprice.club/market/shop/16688-jaxxchen |
+| OneAiPss 商店【源头直供/招代理】 | xAi grk Super $100 官方正规代充（独享原号 / 极速开通）grk全家桶三合一 | ¥680 | 代充 | — | 49 | https://aiprice.club/market/shop/ldxp-ludan |
+| 主流Ai铺 | 【官方充值】卡充Gr0K Super 100$质保30天订阅 | ¥680 | 代充 | 30天 | 2 | https://aiprice.club/market/shop/ldxp-chen098 |
+| 移步新主页： 低价反重力 | 卡充Gro Super 100$【官冲】 质保30天订阅 | ¥680 | 代充 | 30天 | 8 | https://aiprice.club/market/shop/ldxp-gemini123 |
+| ai跑起来(开发票咨询客服) | 【卡冲官方充值】美区 Gork Super CDK 15x | ¥680 | 卡密 | — | 173 | https://aiprice.club/market/shop/16688-s704668 |
+| 低价AI代冲✅ 质询进群联系管理员1003186080 | 【卡冲官方充值】美区 Gork Super CDK 15x | ¥680 | 卡密 | — | 173 | https://aiprice.club/market/shop/16688-s162540 |
+| ikun的小铺 | 卡充Gro Super 100$【官冲】 质保30天订阅 | ¥680 | 代充 | 30天 | 8 | https://aiprice.club/market/shop/ldxp-9qd02ng3 |
+| ai旗舰店 | 卡充Gro Super 100$【官冲】 质保30天订阅 | ¥680 | 代充 | 30天 | 8 | https://aiprice.club/market/shop/ldxp-zxx |
+| 柴柴AI | 卡充Gro Super 100$【官冲】 质保30天订阅 | ¥680 | 代充 | 30天 | 8 | https://aiprice.club/market/shop/ldxp-chaiai |
+| 江南AI小店 | 卡充Gro Super 100$【官冲】 质保30天订阅 | ¥680 | 代充 | 30天 | 8 | https://aiprice.club/market/shop/ldxp-uzl7tib3 |
 
 官方订阅各地区价格见 https://aiprice.club/official-price/grok-super
 
