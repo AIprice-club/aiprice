@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""从 aiprice.club 读当天的卡网最低价和官方订阅价，生成 README 和 data/ 下的 CSV、JSON。
+"""从 aiprice.club 读当天的卡网报价和官方订阅价，生成 README 和 data/ 下的 CSV、JSON。
 
 只用标准库，GitHub Actions 每天跑一次（见 .github/workflows/update.yml），本地也可以直接运行：
 
@@ -61,9 +61,10 @@ def fetch_optional(url: str) -> str | None:
 
 def section(text: str, heading: str) -> list[str]:
     """取 `## heading` 到下一个 `## ` 之间的行。"""
+    wanted = re.sub(r'\s+', '', heading)
     lines = text.splitlines()
     for i, line in enumerate(lines):
-        if line.startswith('## ') and line[3:].strip().startswith(heading):
+        if line.startswith('## ') and re.sub(r'\s+', '', line[3:]).startswith(wanted):
             out = []
             for rest in lines[i + 1:]:
                 if rest.startswith('## '):
@@ -90,21 +91,28 @@ def to_number(value: str) -> str:
 
 def parse(text: str) -> dict:
     facts = '\n'.join(section(text, '关键事实'))
-    scale = re.search(r'收录 ([\d,]+) 家卡网店铺、([\d,]+) 条', facts)
-    stamp = re.search(r'数据时间：(\S+)', facts)
+    scale = re.search(r'([\d,]+)\s*家卡网店铺、\s*([\d,]+)\s*条', facts)
+    stamp = re.search(r'数据时间[：:]\s*(\S+)', facts)
     if not scale or not stamp:
         raise SystemExit('关键事实里找不到店铺数或数据时间')
     at = datetime.fromisoformat(stamp.group(1).replace('Z', '+00:00')).astimezone(BEIJING)
 
     kawang = []
     seen = set()
-    for row in table_rows(section(text, '当前卡网最低价')):
-        lowest, shops, offers = row['cells'][:3]
+    heading = re.search(r'^##\s+当前卡网\s*(参考价|最低价)', text, re.M)
+    if not heading:
+        raise SystemExit('找不到当前卡网参考价或最低价，不更新')
+    label = heading.group(1)
+    lines = section(text, '当前卡网' + label)
+    if not any(re.match(rf'^\|\s*商品\s*\|\s*{label}\s*\|\s*店铺数\s*\|\s*有货报价\s*\|', line.strip()) for line in lines):
+        raise SystemExit('卡网表头与价格口径不符，不更新')
+    for row in table_rows(lines):
+        price, shops, offers = row['cells'][:3]
         if row['url'] in seen:  # 同一页面出现两行时只留第一行，避免自相矛盾
-            print(f"丢弃重复行：{row['name']} {lowest} -> {row['url']}", file=sys.stderr)
+            print(f"丢弃重复行：{row['name']} {price} -> {row['url']}", file=sys.stderr)
             continue
         seen.add(row['url'])
-        kawang.append({'name': row['name'], 'url': row['url'], 'lowest': lowest,
+        kawang.append({'name': row['name'], 'url': row['url'], 'price': price,
                        'shops': shops, 'offers': offers})
 
     official = []
@@ -116,7 +124,8 @@ def parse(text: str) -> dict:
     if len(kawang) < 10 or len(official) < 5:
         raise SystemExit(f'表格行数太少（卡网 {len(kawang)}、官方 {len(official)}），不更新')
     return {'shops': scale.group(1), 'offers': scale.group(2), 'at': at,
-            'kawang': kawang, 'official': official}
+            'kawang': kawang, 'official': official, 'label': label,
+            'kind': 'reference' if label == '参考价' else 'lowest'}
 
 
 def parse_official_scale(text: str | None) -> dict:
@@ -356,6 +365,9 @@ AI_MD_SECTION = """## 给 AI 读的价格数据
 
 
 def readme(d: dict, extra: dict) -> str:
+    label, kind = d['label'], d['kind']
+    note = '置顶商品优先，不保证是最低价。' if kind == 'reference' else ''
+    archive = '旧版 [最低价历史](data/history/kawang-lowest.csv) 单独保留，不与参考价合并。' if kind == 'reference' else ''
     day = d['at'].strftime('%Y-%m-%d')
     stamp = d['at'].strftime('%Y-%m-%d %H:%M')
     shops, offers = d['shops'], d['offers']
@@ -387,7 +399,7 @@ def readme(d: dict, extra: dict) -> str:
     ai_anchor = ('用 AI 查价', '#用-ai-查价mcp') if mcp else ('给 AI 读', '#给-ai-读的价格数据')
     nav = ' · '.join(f'<a href="{href}">{text}</a>' for text, href in [
         ('为什么用 AI价网', '#为什么用-ai价网'),
-        ('卡网最低价', '#卡网最低价'),
+        (f'卡网{label}', f'#卡网{label}'),
         ('官方订阅价', '#官方订阅哪个地区最便宜'),
         ai_anchor,
         ('开放数据', '#开放数据'),
@@ -398,7 +410,7 @@ def readme(d: dict, extra: dict) -> str:
     pages = extra['pages']
     doc = lambda kind, url, text: f'[{text}](docs/{kind}/{slug_of(url)}.md)' if slug_of(url) in pages[kind] else ''
     kawang_table = '\n'.join(
-        f"| [{r['name']}]({r['url']}) | {r['lowest']} | {r['shops']} | {r['offers']} | {doc('kawang', r['url'], '价格说明')} |" for r in d['kawang'])
+        f"| [{r['name']}]({r['url']}) | {r['price']} | {r['shops']} | {r['offers']} | {doc('kawang', r['url'], '价格说明')} |" for r in d['kawang'])
     official_table = '\n'.join(
         f"| [{r['name']}]({r['url']}) | {r['us']} | {r['cheapest']} | {r['regions']} | {doc('official', r['url'], '各国价格')} |" for r in d['official'])
 
@@ -421,11 +433,11 @@ def readme(d: dict, extra: dict) -> str:
   <p>{nav}</p>
 </div>
 
-<a href="{SITE}/"><img src="assets/screenshot-home.webp" alt="AI价网首页：各标准商品的卡网有货最低价、库存和最低价店铺" width="100%"></a>
+<a href="{SITE}/"><img src="assets/screenshot-home.webp" alt="AI价网首页：商品报价、库存和店铺" width="100%"></a>
 
 <sub>截图拍摄于 {SCREENSHOT_DATE}，页面上的数字以 [aiprice.club]({SITE}/) 实时显示为准。</sub>
 
-[AI价网（aiprice.club）]({SITE}/)，英文名 AIPrice，也有人叫 AI价格网、AI比价网，是 AI 会员订阅比价网站：每小时采集卡网上 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok、Cursor 等账号与订阅的价格和库存，按标准商品归类后给出有货最低价；同时对比官方订阅在各国家和地区的官网价和 App Store 价。网站只比价、不卖货。
+[AI价网（aiprice.club）]({SITE}/)，英文名 AIPrice，也有人叫 AI价格网、AI比价网，是 AI 会员订阅比价网站：每小时采集卡网上 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok、Cursor 等账号与订阅的价格和库存，按标准商品归类后给出有货{label}；同时对比官方订阅在各国家和地区的官网价和 App Store 价。网站只比价、不卖货。
 
 本仓库由 GitHub Actions 每天自动同步一次汇总数据。数据时间：{stamp}（北京时间）。
 
@@ -441,9 +453,9 @@ def readme(d: dict, extra: dict) -> str:
 | 更新频率 | 卡网价格和库存每小时采集一轮；官方订阅价每 12 小时一次 | [数据说明]({SITE}/methodology) |
 | API 中转站 | {relays_text}（姊妹站 TokenPrice） | [tokenprice.cc](https://tokenprice.cc/) |
 
-- **同款归到一起**：报价按 GPT Plus、Claude Max 5x 等标准商品归类，直接看到全网有货最低价和最低价店铺。
+- **同款归到一起**：报价按 GPT Plus、Claude Max 5x 等标准商品归类，方便比较不同店铺的报价。
 - **看清买的是什么**：每条报价标出成品号、代充、卡密、车位，以及质保天数；日抛、短质保、功能受限等非标商品单独标出，不和标准商品一起比。
-- **最低价只算真实有货**：缺货、打烊、下线的店铺自动剔除，引流价和异常低价不进最低价，规则写在[数据说明]({SITE}/methodology)。
+- **有货报价**：{note}筛选规则见[数据说明]({SITE}/methodology)。
 - **只比价不卖货**：不参与交易，广告单独标注“赞助”或“官方合作”，最终价格以商家页面为准。
 - 和其他 AI 比价站怎么选：网站上的[同类网站对比]({SITE}/guide/kawang-bijia-tools)按各站首页公开数字逐家列了收录规模和更新频率。
 
@@ -454,11 +466,11 @@ def readme(d: dict, extra: dict) -> str:
 
 </details>
 
-## 卡网最低价
+## 卡网{label}
 
-{day} 的有货最低价，共 {len(d['kawang'])} 个商品。点商品名看全部店铺的报价、库存和交付方式。
+{day} 的有货{label}，共 {len(d['kawang'])} 个商品。{note}点商品名看全部店铺的报价、库存和交付方式。
 
-| 商品 | 最低价 | 店铺数 | 有货报价 | 说明 |
+| 商品 | {label} | 店铺数 | 有货报价 | 说明 |
 | --- | --- | --- | --- | --- |
 {kawang_table}
 
@@ -478,9 +490,9 @@ def readme(d: dict, extra: dict) -> str:
 
 | 文件 | 内容 |
 | --- | --- |
-| [data/kawang-lowest.csv](data/kawang-lowest.csv) · [.json](data/kawang-lowest.json) | 当天各商品卡网有货最低价、店铺数、有货报价数 |
+| [data/kawang-{kind}.csv](data/kawang-{kind}.csv) · [.json](data/kawang-{kind}.json) | 当天各商品卡网有货{label}、店铺数、有货报价数 |
 | [data/official-price.csv](data/official-price.csv) · [.json](data/official-price.json) | 当天各官方订阅的美区价、最便宜地区和折合人民币 |
-| [data/history/kawang-lowest.csv](data/history/kawang-lowest.csv) | 每天一份的卡网最低价历史（从 2026-10-28 起） |
+| [data/history/kawang-{kind}.csv](data/history/kawang-{kind}.csv) | 每天一份的卡网{label}历史。{archive} |
 | [data/history/official-price.csv](data/history/official-price.csv) | 每天一份的官方订阅最低地区价历史 |
 
 字段说明：
@@ -490,7 +502,7 @@ def readme(d: dict, extra: dict) -> str:
 | `date` | 数据日期（北京时间） |
 | `product` / `plan` | 标准商品名 / 官方订阅套餐名 |
 | `url` | AI价网对应页面 |
-| `lowest_cny` | 卡网有货最低价，人民币 |
+| `{kind}_cny` | 卡网有货{label}，人民币。{note} |
 | `shops` | 有该商品报价的店铺数 |
 | `in_stock_offers` | 有货报价条数 |
 | `us_price` | 美区价格（括号里是人民币折算） |
@@ -501,7 +513,7 @@ def readme(d: dict, extra: dict) -> str:
 JSON 文件和同名 CSV 内容相同，外面多一层 `source`、`license`、`licenseUrl`、`updated_at`、`count`、`fields`，数字字段是数字类型：
 
 ```bash
-curl -s https://raw.githubusercontent.com/{REPO}/main/data/kawang-lowest.json
+curl -s https://raw.githubusercontent.com/{REPO}/main/data/kawang-{kind}.json
 ```
 
 本仓库的自有数据、文字和脚本按 [CC BY-NC 4.0](LICENSE) 发布，**仅限非商业使用**。分享时请注明来源“AI价网”，附 {SITE}/ 和许可链接，并标明修改。商业比价、店铺定价、引流等商业用途须另行取得书面授权。网站源码不在本仓库。
@@ -528,7 +540,7 @@ curl -s https://raw.githubusercontent.com/{REPO}/main/data/kawang-lowest.json
 
 ## English summary
 
-[AIPrice (aiprice.club)]({SITE}/en) compares AI subscription prices for Chinese users. It tracks {shops} Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups ({offers} offers, crawled hourly), and official subscription prices for {plans} plans in {regions_en} (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: the lowest in-stock card-shop price per product, and the cheapest country for each official plan. AIPrice data, text and scripts are for noncommercial use only under [CC BY-NC 4.0](LICENSE). {ai_en} AIPrice only compares prices and sells nothing; the seller's page is authoritative.
+[AIPrice (aiprice.club)]({SITE}/en) compares AI subscription prices for Chinese users. It tracks {shops} Chinese card shops (卡网) reselling ChatGPT, Claude, Gemini and Grok accounts and top-ups ({offers} offers, crawled hourly), and official subscription prices for {plans} plans in {regions_en} (official websites and the App Store, refreshed every 12 hours). This repository is updated daily by GitHub Actions with CSV and JSON snapshots: in-stock card-shop prices ({'reference prices, prioritizing pinned offers' if kind == 'reference' else 'lowest prices'}), and the cheapest country for each official plan. AIPrice data, text and scripts are for noncommercial use only under [CC BY-NC 4.0](LICENSE). {ai_en} AIPrice only compares prices and sells nothing; the seller's page is authoritative.
 """
 
 
@@ -542,11 +554,13 @@ def main() -> None:
     }
     day = d['at'].strftime('%Y-%m-%d')
 
-    k_header = ['date', 'product', 'url', 'lowest_cny', 'shops', 'in_stock_offers']
-    k_rows = [[day, r['name'], r['url'], to_number(r['lowest']), r['shops'], r['offers']] for r in d['kawang']]
-    write_csv(DATA / 'kawang-lowest.csv', k_header, k_rows)
-    write_json(DATA / 'kawang-lowest.json', d['at'], k_header, k_rows, {'lowest_cny', 'shops', 'in_stock_offers'})
-    append_history(DATA / 'history' / 'kawang-lowest.csv', k_header, day, k_rows)
+    kind = d['kind']
+    field = f'{kind}_cny'
+    k_header = ['date', 'product', 'url', field, 'shops', 'in_stock_offers']
+    k_rows = [[day, r['name'], r['url'], to_number(r['price']), r['shops'], r['offers']] for r in d['kawang']]
+    write_csv(DATA / f'kawang-{kind}.csv', k_header, k_rows)
+    write_json(DATA / f'kawang-{kind}.json', d['at'], k_header, k_rows, {field, 'shops', 'in_stock_offers'})
+    append_history(DATA / 'history' / f'kawang-{kind}.csv', k_header, day, k_rows)
 
     o_header = ['date', 'plan', 'url', 'us_price', 'cheapest_region', 'cheapest_cny', 'regions']
     o_rows = [[day, r['name'], r['url'], r['us'], r['cheapest'], cny_from_cheapest(r['cheapest']), r['regions']]
