@@ -1,24 +1,24 @@
-# Gemini Ultra 5x price by country: cheapest is St. Kitts & Nevis at $99.99/month (6 regions compared)
+# Gemini Ultra 5x price by country: cheapest is Moldova at $99.99/month (5 regions compared)
 
 **[See live prices for every country](https://aiprice.club/en/official-price/gemini-ultra-5x)** · [Back to overview](../../README.en.md)
 
-> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/gemini-ultra-5x · data updated December 27, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
+> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/gemini-ultra-5x · data updated December 28, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
 
-As of December 27, 2026, AIPrice tracks the official monthly price of Gemini Ultra 5x in 6 countries and regions (App Store only, 6 regions). The cheapest are St. Kitts & Nevis (App Store USD 99.99, about $99.99), Moldova (App Store USD 99.99, about $99.99) and St. Vincent & Grenadines (App Store USD 99.99, about $99.99); the most expensive is Iceland at about $123.99. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
+As of December 28, 2026, AIPrice tracks the official monthly price of Gemini Ultra 5x in 5 countries and regions (App Store only, 5 regions). The cheapest are Moldova (App Store USD 99.99, about $99.99), St. Vincent & Grenadines (App Store USD 99.99, about $99.99) and Zimbabwe (App Store USD 99.99, about $99.99); the most expensive is Italy at about $106.97. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
 
 ## FAQ
 
 ### How much does Gemini Ultra 5x cost per month?
 
- The price depends on where you subscribe: across the 6 countries and regions AIPrice tracked on December 27, 2026, it ranges from about $99.99/month (St. Kitts & Nevis, App Store) to about $123.99/month (Iceland). All figures are monthly plans, not annual plans divided by twelve.
+ The price depends on where you subscribe: across the 5 countries and regions AIPrice tracked on December 28, 2026, it ranges from about $99.99/month (Moldova, App Store) to about $106.97/month (Italy). All figures are monthly plans, not annual plans divided by twelve.
 
 ### Which country has the cheapest Gemini Ultra 5x?
 
-Converted to US dollars, the five cheapest are St. Kitts & Nevis (App Store USD 99.99, about $99.99), Moldova (App Store USD 99.99, about $99.99), St. Vincent & Grenadines (App Store USD 99.99, about $99.99), Zimbabwe (App Store USD 99.99, about $99.99) and Egypt (App Store EGP 5,599.99, about $103.94). The table ranks both channels together; you can filter to the website or the App Store, or search for a country.
+Converted to US dollars, the five cheapest are Moldova (App Store USD 99.99, about $99.99), St. Vincent & Grenadines (App Store USD 99.99, about $99.99), Zimbabwe (App Store USD 99.99, about $99.99), Egypt (App Store EGP 5,599.99, about $103.94) and Italy (App Store 99,99 €, about $106.97). The table ranks both channels together; you can filter to the website or the App Store, or search for a country.
 
 ### Is Gemini Ultra 5x cheaper on the website or in the App Store?
 
-The Gemini Ultra 5x website does not publish per-country prices, so AIPrice only tracks App Store prices (6 regions). The cheapest App Store price is St. Kitts & Nevis (App Store USD 99.99, about $99.99). Check the checkout page for the website price.
+The Gemini Ultra 5x website does not publish per-country prices, so AIPrice only tracks App Store prices (5 regions). The cheapest App Store price is Moldova (App Store USD 99.99, about $99.99). Check the checkout page for the website price.
 
 ### Do Gemini Ultra 5x prices include tax?
 
@@ -32,16 +32,15 @@ The price is set by the country of your App Store account or your payment method
 
 Prices come from in-app purchase listings on apps.apple.com for each region, collected automatically every 12 hours; exchange rates update daily. Only monthly plans are included. Providers can change prices or run promotions at any time, so the checkout page is authoritative. AIPrice only compares prices and does not sell subscriptions.
 
-## All 6 countries and regions (cheapest first, USD)
+## All 5 countries and regions (cheapest first, USD)
 
 | Country / region | Channel | Local price | USD / month | Tax |
 | --- | --- | --- | --- | --- |
 | Moldova | App Store | USD 99.99 | $99.99 | included |
 | Zimbabwe | App Store | USD 99.99 | $99.99 | included |
-| St. Kitts & Nevis | App Store | USD 99.99 | $99.99 | included |
 | St. Vincent & Grenadines | App Store | USD 99.99 | $99.99 | included |
 | Egypt | App Store | EGP 5,599.99 | $103.94 | included |
-| Iceland | App Store | USD 123.99 | $123.99 | included |
+| Italy | App Store | 99,99 € | $106.97 | included |
 
 ---
 

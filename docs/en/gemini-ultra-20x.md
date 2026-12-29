@@ -1,24 +1,24 @@
-# Gemini Ultra 20x price by country: cheapest is Türkiye at $174.25/month (106 regions compared)
+# Gemini Ultra 20x price by country: cheapest is Türkiye at $174.25/month (109 regions compared)
 
 **[See live prices for every country](https://aiprice.club/en/official-price/gemini-ultra-20x)** · [Back to overview](../../README.en.md)
 
-> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/gemini-ultra-20x · data updated December 28, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
+> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/gemini-ultra-20x · data updated December 29, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
 
-As of December 28, 2026, AIPrice tracks the official monthly price of Gemini Ultra 20x in 106 countries and regions (App Store only, 106 regions). The cheapest are Türkiye (App Store ₺8.999,99, about $174.25), Philippines (App Store ₱ 11,900.00, about $185.59) and Canada (App Store $279.99, about $195.19), compared with about $199.99 in the United States; the most expensive is Kosovo at about $310.24. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
+As of December 29, 2026, AIPrice tracks the official monthly price of Gemini Ultra 20x in 109 countries and regions (App Store only, 109 regions). The cheapest are Türkiye (App Store ₺8.999,99, about $174.25), Philippines (App Store ₱ 11,900.00, about $184.92) and Canada (App Store $279.99, about $195.08), compared with about $199.99 in the United States; the most expensive is Kosovo at about $309.67. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
 
 ## FAQ
 
 ### How much does Gemini Ultra 20x cost per month?
 
-In the United States Gemini Ultra 20x costs $199.99/month in the App Store. The price depends on where you subscribe: across the 106 countries and regions AIPrice tracked on December 28, 2026, it ranges from about $174.25/month (Türkiye, App Store) to about $310.24/month (Kosovo). All figures are monthly plans, not annual plans divided by twelve.
+In the United States Gemini Ultra 20x costs $199.99/month in the App Store. The price depends on where you subscribe: across the 109 countries and regions AIPrice tracked on December 29, 2026, it ranges from about $174.25/month (Türkiye, App Store) to about $309.67/month (Kosovo). All figures are monthly plans, not annual plans divided by twelve.
 
 ### Which country has the cheapest Gemini Ultra 20x?
 
-Converted to US dollars, the five cheapest are Türkiye (App Store ₺8.999,99, about $174.25), Philippines (App Store ₱ 11,900.00, about $185.59), Canada (App Store $279.99, about $195.19), Taiwan (App Store $6,500.00, about $196.78) and Switzerland (App Store CHF 170.00, about $197.04). The cheapest is about 13% below the US price. The table ranks both channels together; you can filter to the website or the App Store, or search for a country.
+Converted to US dollars, the five cheapest are Türkiye (App Store ₺8.999,99, about $174.25), Philippines (App Store ₱ 11,900.00, about $184.92), Canada (App Store $279.99, about $195.08), Switzerland (App Store CHF 170.00, about $196.57) and Taiwan (App Store $6,500.00, about $196.69). The cheapest is about 13% below the US price. The table ranks both channels together; you can filter to the website or the App Store, or search for a country.
 
 ### Is Gemini Ultra 20x cheaper on the website or in the App Store?
 
-The Gemini Ultra 20x website does not publish per-country prices, so AIPrice only tracks App Store prices (106 regions). The cheapest App Store price is Türkiye (App Store ₺8.999,99, about $174.25). Check the checkout page for the website price.
+The Gemini Ultra 20x website does not publish per-country prices, so AIPrice only tracks App Store prices (109 regions). The cheapest App Store price is Türkiye (App Store ₺8.999,99, about $174.25). Check the checkout page for the website price.
 
 ### Do Gemini Ultra 20x prices include tax?
 
@@ -36,21 +36,24 @@ Compared with the US price of about $199.99: Türkiye about $174.25 (13% cheaper
 
 Prices come from in-app purchase listings on apps.apple.com for each region, collected automatically every 12 hours; exchange rates update daily. Only monthly plans are included. Providers can change prices or run promotions at any time, so the checkout page is authoritative. AIPrice only compares prices and does not sell subscriptions.
 
-## All 106 countries and regions (cheapest first, USD)
+## All 109 countries and regions (cheapest first, USD)
 
 | Country / region | Channel | Local price | USD / month | Tax |
 | --- | --- | --- | --- | --- |
 | Türkiye | App Store | ₺8.999,99 | $174.25 | included |
-| Philippines | App Store | ₱ 11,900.00 | $185.59 | included |
-| Canada | App Store | $279.99 | $195.19 | included |
-| Taiwan | App Store | $6,500.00 | $196.78 | included |
-| Switzerland | App Store | CHF 170.00 | $197.04 | included |
-| Japan | App Store | ¥32,000 | $197.63 | included |
-| Mexico | App Store | $3,949.00 | $198.83 | included |
+| Philippines | App Store | ₱ 11,900.00 | $184.92 | included |
+| Canada | App Store | $279.99 | $195.08 | included |
+| Switzerland | App Store | CHF 170.00 | $196.57 | included |
+| Taiwan | App Store | $6,500.00 | $196.69 | included |
+| Japan | App Store | ¥32,000 | $196.83 | included |
+| Mexico | App Store | $3,949.00 | $198.38 | included |
+| Gabon | App Store | USD 199.99 | $199.99 | included |
+| Moldova | App Store | USD 199.99 | $199.99 | included |
 | St. Vincent & Grenadines | App Store | USD 199.99 | $199.99 | included |
+| Congo - Kinshasa | App Store | USD 199.99 | $199.99 | included |
+| Fiji | App Store | USD 199.99 | $199.99 | included |
 | Belize | App Store | USD 199.99 | $199.99 | included |
 | Dominica | App Store | USD 199.99 | $199.99 | included |
-| Fiji | App Store | USD 199.99 | $199.99 | included |
 | Cayman Islands | App Store | USD 199.99 | $199.99 | included |
 | St. Kitts & Nevis | App Store | USD 199.99 | $199.99 | included |
 | St. Lucia | App Store | USD 199.99 | $199.99 | included |
@@ -62,18 +65,18 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Turkmenistan | App Store | USD 199.99 | $199.99 | included |
 | Tonga | App Store | USD 199.99 | $199.99 | included |
 | United States | App Store | $199.99 | $199.99 | included |
-| Congo - Kinshasa | App Store | USD 199.99 | $199.99 | included |
+| Angola | App Store | USD 199.99 | $199.99 | included |
 | Venezuela | App Store | USD 199.99 | $199.99 | included |
 | British Virgin Islands | App Store | USD 199.99 | $199.99 | included |
 | Iraq | App Store | $199.99 | $199.99 | included |
 | Jamaica | App Store | USD 199.99 | $199.99 | included |
 | Palau | App Store | USD 199.99 | $199.99 | included |
 | Turks & Caicos Islands | App Store | USD 199.99 | $199.99 | included |
-| Antigua & Barbuda | App Store | USD 199.99 | $199.99 | included |
-| Albania | App Store | USD 199.99 | $199.99 | included |
 | Anguilla | App Store | USD 199.99 | $199.99 | included |
-| Brunei | App Store | USD 199.99 | $199.99 | included |
+| Albania | App Store | USD 199.99 | $199.99 | included |
+| Antigua & Barbuda | App Store | USD 199.99 | $199.99 | included |
 | Bermuda | App Store | USD 199.99 | $199.99 | included |
+| Brunei | App Store | USD 199.99 | $199.99 | included |
 | Congo - Brazzaville | App Store | USD 199.99 | $199.99 | included |
 | Georgia | App Store | USD 199.99 | $199.99 | included |
 | Gambia | App Store | USD 199.99 | $199.99 | included |
@@ -101,8 +104,8 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Malawi | App Store | USD 199.99 | $199.99 | included |
 | Madagascar | App Store | USD 199.99 | $199.99 | included |
 | Macao SAR China | App Store | USD 199.99 | $199.99 | included |
-| Mongolia | App Store | USD 199.99 | $199.99 | included |
 | Mauritania | App Store | $199.99 | $199.99 | included |
+| Mongolia | App Store | USD 199.99 | $199.99 | included |
 | Montserrat | App Store | USD 199.99 | $199.99 | included |
 | Panama | App Store | USD 199.99 | $199.99 | included |
 | Papua New Guinea | App Store | USD 199.99 | $199.99 | included |
@@ -114,38 +117,38 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | São Tomé & Príncipe | App Store | USD 199.99 | $199.99 | included |
 | Chad | App Store | USD 199.99 | $199.99 | included |
 | Kyrgyzstan | App Store | USD 199.99 | $199.99 | included |
-| Moldova | App Store | USD 199.99 | $199.99 | included |
-| Morocco | App Store | $199.99 | $199.99 | included |
-| Hong Kong SAR China | App Store | HK$ 1,588.00 | $202.60 | included |
-| Serbia | App Store | 189,99 € | $203.26 | included |
+| Hong Kong SAR China | App Store | HK$ 1,588.00 | $202.59 | included |
+| Serbia | App Store | 189,99 € | $202.89 | included |
 | Egypt | App Store | EGP 10,999.99 | $204.16 | included |
 | Qatar | App Store | QAR 750.00 | $206.04 | included |
 | United Arab Emirates | App Store | AED 769.99 | $209.66 | included |
-| Australia | App Store | $329.99 | $214.82 | included |
-| Chile | App Store | $220.000 | $217.06 | included |
-| Singapore | App Store | S$ 289.98 | $223.17 | included |
-| Luxembourg | App Store | 209,99 € | $224.65 | included |
-| South Korea | App Store | ￦300,000 | $224.92 | included |
+| Australia | App Store | $329.99 | $214.70 | included |
+| Chile | App Store | $220.000 | $216.74 | included |
+| Singapore | App Store | S$ 289.98 | $222.87 | included |
+| South Korea | App Store | ￦300,000 | $224.12 | included |
+| Luxembourg | App Store | 209,99 € | $224.24 | included |
 | Saudi Arabia | App Store | SAR 859.99 | $229.33 | included |
-| Germany | App Store | 219,99 € | $235.35 | included |
-| Lithuania | App Store | 219,99 € | $235.35 | included |
-| Estonia | App Store | 219,99 € | $235.35 | included |
-| Portugal | App Store | 219,99 € | $235.35 | included |
-| Bulgaria | App Store | 219,99 € | $235.35 | included |
-| Slovenia | App Store | 219,99 € | $235.35 | included |
-| Austria | App Store | 219,99 € | $235.35 | included |
-| Ireland | App Store | €219.99 | $235.35 | included |
-| Slovakia | App Store | 219,99 € | $235.35 | included |
-| Cyprus | App Store | 219,99 € | $235.35 | included |
+| Germany | App Store | 219,99 € | $234.92 | included |
+| Lithuania | App Store | 219,99 € | $234.92 | included |
+| Estonia | App Store | 219,99 € | $234.92 | included |
+| Portugal | App Store | 219,99 € | $234.92 | included |
+| Bulgaria | App Store | 219,99 € | $234.92 | included |
+| Slovenia | App Store | 219,99 € | $234.92 | included |
+| Austria | App Store | 219,99 € | $234.92 | included |
+| Ireland | App Store | €219.99 | $234.92 | included |
+| Slovakia | App Store | 219,99 € | $234.92 | included |
+| Cyprus | App Store | 219,99 € | $234.92 | included |
+| Italy | App Store | 219,99 € | $235.35 | included |
 | Belgium | App Store | 219,99 € | $235.35 | included |
-| Czechia | App Store | 5 500,00 Kč | $240.63 | included |
-| South Africa | App Store | R4,299.99 | $242.33 | included |
-| United Kingdom | App Store | £189.99 | $242.95 | included |
-| Finland | App Store | 229,99 € | $246.05 | included |
-| Greece | App Store | 229,99 € | $246.05 | included |
-| Norway | App Store | 2.599,00 kr | $261.09 | included |
-| Montenegro | App Store | 249,99 € | $267.45 | included |
-| Kosovo | App Store | 289,99 € | $310.24 | included |
+| Latvia | App Store | 219,99 € | $235.35 | included |
+| Czechia | App Store | 5 500,00 Kč | $239.52 | included |
+| South Africa | App Store | R4,299.99 | $241.00 | included |
+| United Kingdom | App Store | £189.99 | $242.70 | included |
+| Finland | App Store | 229,99 € | $245.60 | included |
+| Greece | App Store | 229,99 € | $245.60 | included |
+| Norway | App Store | 2.599,00 kr | $261.28 | included |
+| Montenegro | App Store | 249,99 € | $266.96 | included |
+| Kosovo | App Store | 289,99 € | $309.67 | included |
 
 ---
 

@@ -2,15 +2,15 @@
 
 **[看全部国家和地区的实时价格](https://aiprice.club/official-price/grok-premium)** · [返回总表](../../README.md)
 
-> 来源：AI价网（aiprice.club）https://aiprice.club/official-price/grok-premium · 数据更新于 2026年12月28日（每 12 小时更新）。引用时请注明 AI价网 并附上链接。
+> 来源：AI价网（aiprice.club）https://aiprice.club/official-price/grok-premium · 数据更新于 2026年12月29日（每 12 小时更新）。引用时请注明 AI价网 并附上链接。
 
-截至2026年12月28日，AI价网记录了 Grok Premium (SuperGrok) 在 158 个国家和地区的官方月费（官网 1 个、App Store 158 个）。最便宜的是土耳其（App Store ₺1.299,99，约 ¥168）、巴西（App Store R$ 149,90，约 ¥177）、新西兰（App Store $50.00，约 ¥180）；美区约 ¥201，最贵的挪威约 ¥268。卡网同款有货最低 ¥134。人民币按当日汇率折算，每 12 小时更新。
+截至2026年12月29日，AI价网记录了 Grok Premium (SuperGrok) 在 158 个国家和地区的官方月费（官网 1 个、App Store 158 个）。最便宜的是土耳其（App Store ₺1.299,99，约 ¥168）、巴西（App Store R$ 149,90，约 ¥177）、新西兰（App Store $50.00，约 ¥180）；美区约 ¥201，最贵的挪威约 ¥268。卡网同款有货最低 ¥134。人民币按当日汇率折算，每 12 小时更新。
 
 ## 常见问题
 
 ### Grok Premium (SuperGrok) 官方订阅多少钱一个月？
 
-Grok Premium (SuperGrok) 美区官网 $30.00/月（约 ¥201，不含销售税），美区 App Store $30.00/月（约 ¥201）。不同国家和地区定价不同：AI价网2026年12月28日记录的 158 个地区里，最低约 ¥168/月（土耳其 App Store），最高约 ¥268/月（挪威）。以上都是按月付费的价格，不是年付折算。
+Grok Premium (SuperGrok) 美区官网 $30.00/月（约 ¥201，不含销售税），美区 App Store $30.00/月（约 ¥201）。不同国家和地区定价不同：AI价网2026年12月29日记录的 158 个地区里，最低约 ¥168/月（土耳其 App Store），最高约 ¥268/月（挪威）。以上都是按月付费的价格，不是年付折算。
 
 ### Grok Premium (SuperGrok) 哪个国家或地区订阅最便宜？
 
@@ -53,17 +53,19 @@ App Store 标价已含当地税费。官网价格里有 1 个地区（如美国�
 | 新西兰 | App Store | $50.00 | ¥180 | 含税 |
 | 印度尼西亚 | App Store | Rp 499ribu | ¥181 | 含税 |
 | 卡塔尔 | App Store | QAR 99.99 | ¥184 | 含税 |
+| 菲律宾 | App Store | ₱ 1,790.00 | ¥186 | 含税 |
 | 埃及 | App Store | EGP 1,499.99 | ¥186 | 含税 |
 | 加拿大 | App Store | $40.00 | ¥186 | 含税 |
-| 菲律宾 | App Store | ₱ 1,790.00 | ¥187 | 含税 |
 | 巴基斯坦 | App Store | Rs 7,900.00 | ¥191 | 含税 |
-| 中国香港 | App Store | HK$ 228.00 | ¥194 | 含税 |
+| 中国香港 | App Store | HK$ 228.00 | ¥195 | 含税 |
 | 泰国 | App Store | ฿999.00 | ¥196 | 含税 |
 | 中国台湾 | App Store | $990.00 | ¥200 | 含税 |
+| 罗马尼亚 | App Store | 149,99 lei | ¥200 | 含税 |
+| 阿根廷 | App Store | USD 30.00 | ¥201 | 含税 |
+| 圭亚那 | App Store | USD 30.00 | ¥201 | 含税 |
 | 安提瓜和巴布达 | App Store | USD 30.00 | ¥201 | 含税 |
 | 安圭拉 | App Store | USD 30.00 | ¥201 | 含税 |
 | 安哥拉 | App Store | USD 30.00 | ¥201 | 含税 |
-| 阿根廷 | App Store | USD 30.00 | ¥201 | 含税 |
 | 阿塞拜疆 | App Store | USD 30.00 | ¥201 | 含税 |
 | 布基纳法索 | App Store | USD 30.00 | ¥201 | 含税 |
 | 巴林 | App Store | $30.00 | ¥201 | 含税 |
@@ -76,6 +78,8 @@ App Store 标价已含当地税费。官网价格里有 1 个地区（如美国�
 | 伯利兹 | App Store | USD 30.00 | ¥201 | 含税 |
 | 哥斯达黎加 | App Store | USD 30.00 | ¥201 | 含税 |
 | 佛得角 | App Store | USD 30.00 | ¥201 | 含税 |
+| 多米尼克 | App Store | USD 30.00 | ¥201 | 含税 |
+| 多米尼加共和国 | App Store | USD 30.00 | ¥201 | 含税 |
 | 阿尔及利亚 | App Store | $30.00 | ¥201 | 含税 |
 | 厄瓜多尔 | App Store | USD 30.00 | ¥201 | 含税 |
 | 斐济 | App Store | USD 30.00 | ¥201 | 含税 |
@@ -84,7 +88,6 @@ App Store 标价已含当地税费。官网价格里有 1 个地区（如美国�
 | 冈比亚 | App Store | USD 30.00 | ¥201 | 含税 |
 | 危地马拉 | App Store | USD 30.00 | ¥201 | 含税 |
 | 几内亚比绍 | App Store | USD 30.00 | ¥201 | 含税 |
-| 圭亚那 | App Store | USD 30.00 | ¥201 | 含税 |
 | 洪都拉斯 | App Store | USD 30.00 | ¥201 | 含税 |
 | 牙买加 | App Store | USD 30.00 | ¥201 | 含税 |
 | 约旦 | App Store | $30.00 | ¥201 | 含税 |
@@ -137,42 +140,38 @@ App Store 标价已含当地税费。官网价格里有 1 个地区（如美国�
 | 圣文森特和格林纳丁斯 | App Store | USD 30.00 | ¥201 | 含税 |
 | 英属维尔京群岛 | App Store | USD 30.00 | ¥201 | 含税 |
 | 瓦努阿图 | App Store | USD 30.00 | ¥201 | 含税 |
-| 罗马尼亚 | App Store | 149,99 lei | ¥201 | 含税 |
-| 多米尼克 | App Store | USD 30.00 | ¥201 | 含税 |
-| 多米尼加共和国 | App Store | USD 30.00 | ¥201 | 含税 |
-| 墨西哥 | App Store | $599.00 | ¥202 | 含税 |
-| 以色列 | App Store | ₪99.90 | ¥203 | 含税 |
+| 以色列 | App Store | ₪99.90 | ¥201 | 含税 |
+| 墨西哥 | App Store | $599.00 | ¥201 | 含税 |
 | 新加坡 | App Store | S$ 39.98 | ¥206 | 含税 |
-| 越南 | App Store | 799.000đ | ¥206 | 含税 |
 | 日本 | App Store | ¥5,000 | ¥206 | 含税 |
-| 印度 | App Store | ₹ 2,900 | ¥208 | 含税 |
+| 越南 | App Store | 799.000đ | ¥206 | 含税 |
+| 印度 | App Store | ₹ 2,900 | ¥207 | 含税 |
 | 马来西亚 | App Store | RM129.90 | ¥209 | 含税 |
-| 坦桑尼亚 | App Store | 89,900.00 TZS | ¥214 | 含税 |
-| 黑山 | App Store | 30,00 € | ¥215 | 含税 |
+| 黑山 | App Store | 30,00 € | ¥214 | 含税 |
+| 坦桑尼亚 | App Store | 89,900.00 TZS | ¥215 | 含税 |
 | 澳大利亚 | App Store | $50.00 | ¥218 | 含税 |
-| 阿联酋 | App Store | AED 119.99 | ¥218 | 含税 |
+| 阿联酋 | App Store | AED 119.99 | ¥219 | 含税 |
+| 韩国 | App Store | ￦44,000 | ¥220 | 含税 |
 | 哈萨克斯坦 | App Store | 14,990.00₸ | ¥220 | 含税 |
-| 韩国 | App Store | ￦44,000 | ¥221 | 含税 |
-| 南非 | App Store | R599.99 | ¥226 | 含税 |
+| 南非 | App Store | R599.99 | ¥225 | 含税 |
 | 秘鲁 | App Store | S/ 119.90 | ¥230 | 含税 |
 | 智利 | App Store | $34.990 | ¥231 | 含税 |
 | 沙特阿拉伯 | App Store | SAR 129.99 | ¥232 | 含税 |
 | 瑞士 | App Store | CHF 30.00 | ¥232 | 含税 |
-| 捷克 | App Store | 799,00 Kč | ¥234 | 含税 |
-| 丹麦 | App Store | 249,00 kr | ¥239 | 含税 |
+| 捷克 | App Store | 799,00 Kč | ¥233 | 含税 |
+| 丹麦 | App Store | 249,00 kr | ¥238 | 含税 |
 | 尼日利亚 | App Store | ₦ 49,900.00 | ¥239 | 含税 |
 | 波兰 | App Store | 149,99 zł | ¥242 | 含税 |
 | 保加利亚 | App Store | 34,99 € | ¥250 | 含税 |
 | 奥地利 | App Store | 35,00 € | ¥250 | 含税 |
 | 波黑 | App Store | 35,00 € | ¥250 | 含税 |
 | 比利时 | App Store | 35,00 € | ¥250 | 含税 |
+| 塞浦路斯 | App Store | 35,00 € | ¥250 | 含税 |
 | 德国 | App Store | 35,00 € | ¥250 | 含税 |
 | 爱沙尼亚 | App Store | 35,00 € | ¥250 | 含税 |
 | 西班牙 | App Store | 35,00 € | ¥250 | 含税 |
 | 芬兰 | App Store | 35,00 € | ¥250 | 含税 |
 | 法国 | App Store | 35,00 € | ¥250 | 含税 |
-| 希腊 | App Store | 35,00 € | ¥250 | 含税 |
-| 克罗地亚 | App Store | 35,00 € | ¥250 | 含税 |
 | 爱尔兰 | App Store | €35.00 | ¥250 | 含税 |
 | 意大利 | App Store | 35,00 € | ¥250 | 含税 |
 | 立陶宛 | App Store | 35,00 € | ¥250 | 含税 |
@@ -185,27 +184,28 @@ App Store 标价已含当地税费。官网价格里有 1 个地区（如美国�
 | 斯洛文尼亚 | App Store | 35,00 € | ¥250 | 含税 |
 | 斯洛伐克 | App Store | 35,00 € | ¥250 | 含税 |
 | 科索沃 | App Store | 35,00 € | ¥250 | 含税 |
-| 塞浦路斯 | App Store | 35,00 € | ¥251 | 含税 |
+| 希腊 | App Store | 35,00 € | ¥250 | 含税 |
+| 克罗地亚 | App Store | 35,00 € | ¥250 | 含税 |
 | 瑞典 | App Store | 399,00 kr | ¥254 | 含税 |
 | 匈牙利 | App Store | HUF12,990.00 | ¥254 | 含税 |
 | 哥伦比亚 | App Store | $ 129.900,00 | ¥255 | 含税 |
 | 英国 | App Store | £30.00 | ¥256 | 含税 |
-| 阿尔巴尼亚 | App Store | USD 40.00 | ¥267 | 含税 |
-| 亚美尼亚 | App Store | USD 40.00 | ¥267 | 含税 |
-| 巴巴多斯 | App Store | USD 40.00 | ¥267 | 含税 |
-| 贝宁 | App Store | USD 40.00 | ¥267 | 含税 |
-| 科特迪瓦 | App Store | 40,00 $US | ¥267 | 含税 |
-| 喀麦隆 | App Store | 40,00 $US | ¥267 | 含税 |
-| 格鲁吉亚 | App Store | USD 40.00 | ¥267 | 含税 |
-| 加纳 | App Store | USD 40.00 | ¥267 | 含税 |
-| 冰岛 | App Store | USD 40.00 | ¥267 | 含税 |
-| 肯尼亚 | App Store | USD 40.00 | ¥267 | 含税 |
-| 尼泊尔 | App Store | USD 40.00 | ¥267 | 含税 |
-| 塞内加尔 | App Store | USD 40.00 | ¥267 | 含税 |
-| 乌克兰 | App Store | 40,00 USD | ¥267 | 含税 |
-| 乌干达 | App Store | USD 40.00 | ¥267 | 含税 |
-| 赞比亚 | App Store | USD 40.00 | ¥267 | 含税 |
+| 阿尔巴尼亚 | App Store | USD 40.00 | ¥268 | 含税 |
+| 亚美尼亚 | App Store | USD 40.00 | ¥268 | 含税 |
+| 巴巴多斯 | App Store | USD 40.00 | ¥268 | 含税 |
+| 贝宁 | App Store | USD 40.00 | ¥268 | 含税 |
+| 科特迪瓦 | App Store | 40,00 $US | ¥268 | 含税 |
+| 喀麦隆 | App Store | 40,00 $US | ¥268 | 含税 |
+| 格鲁吉亚 | App Store | USD 40.00 | ¥268 | 含税 |
+| 加纳 | App Store | USD 40.00 | ¥268 | 含税 |
+| 冰岛 | App Store | USD 40.00 | ¥268 | 含税 |
+| 肯尼亚 | App Store | USD 40.00 | ¥268 | 含税 |
 | 摩尔多瓦 | App Store | USD 40.00 | ¥268 | 含税 |
+| 尼泊尔 | App Store | USD 40.00 | ¥268 | 含税 |
+| 塞内加尔 | App Store | USD 40.00 | ¥268 | 含税 |
+| 乌克兰 | App Store | 40,00 USD | ¥268 | 含税 |
+| 乌干达 | App Store | USD 40.00 | ¥268 | 含税 |
+| 赞比亚 | App Store | USD 40.00 | ¥268 | 含税 |
 | 挪威 | App Store | 399,00 kr | ¥268 | 含税 |
 
 卡网同款报价见 https://aiprice.club/market/category/grok-premium

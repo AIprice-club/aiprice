@@ -1,24 +1,24 @@
-# Claude Max 20x (Ultra) price by country: cheapest is Brazil at $194.74/month (237 regions compared)
+# Claude Max 20x (Ultra) price by country: cheapest is Brazil at $194.11/month (237 regions compared)
 
 **[See live prices for every country](https://aiprice.club/en/official-price/claude-max-20x)** · [Back to overview](../../README.en.md)
 
-> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/claude-max-20x · data updated December 28, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
+> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/claude-max-20x · data updated December 29, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
 
-As of December 28, 2026, AIPrice tracks the official monthly price of Claude Max 20x (Ultra) in 237 countries and regions (237 on the website, 147 in the App Store). The cheapest are Brazil (website R$1,100.00, about $194.74), Canada (website CA$280.00, about $195.20) and Andorra (website $200.00, about $200.00), compared with about $200.00 in the United States; the most expensive is Colombia at about $352.64. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
+As of December 29, 2026, AIPrice tracks the official monthly price of Claude Max 20x (Ultra) in 237 countries and regions (237 on the website, 147 in the App Store). The cheapest are Brazil (website R$1,100.00, about $194.11), Canada (website CA$280.00, about $195.09) and Andorra (website $200.00, about $200.00), compared with about $200.00 in the United States; the most expensive is Colombia at about $352.04. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
 
 ## FAQ
 
 ### How much does Claude Max 20x (Ultra) cost per month?
 
-In the United States Claude Max 20x (Ultra) costs $200.00/month on the website and $249.99/month in the App Store. The price depends on where you subscribe: across the 237 countries and regions AIPrice tracked on December 28, 2026, it ranges from about $194.74/month (Brazil, website) to about $352.64/month (Colombia). All figures are monthly plans, not annual plans divided by twelve.
+In the United States Claude Max 20x (Ultra) costs $200.00/month on the website and $249.99/month in the App Store. The price depends on where you subscribe: across the 237 countries and regions AIPrice tracked on December 29, 2026, it ranges from about $194.11/month (Brazil, website) to about $352.04/month (Colombia). All figures are monthly plans, not annual plans divided by twelve.
 
 ### Which country has the cheapest Claude Max 20x (Ultra)?
 
-Converted to US dollars, the five cheapest are Brazil (website R$1,100.00, about $194.74), Canada (website CA$280.00, about $195.20), Andorra (website $200.00, about $200.00), United Arab Emirates (website $200.00, about $200.00) and Antigua & Barbuda (website $200.00, about $200.00). The cheapest is about 3% below the US price. The table ranks both channels together; you can filter to the website or the App Store, or search for a country.
+Converted to US dollars, the five cheapest are Brazil (website R$1,100.00, about $194.11), Canada (website CA$280.00, about $195.09), Andorra (website $200.00, about $200.00), United Arab Emirates (website $200.00, about $200.00) and Antigua & Barbuda (website $200.00, about $200.00). The cheapest is about 3% below the US price. The table ranks both channels together; you can filter to the website or the App Store, or search for a country.
 
 ### Is Claude Max 20x (Ultra) cheaper on the website or in the App Store?
 
-The cheapest website price is Brazil (website R$1,100.00, about $194.74); the cheapest App Store price is Indonesia (App Store Rp 3,999juta, about $216.88). In the 147 regions where both channels have a price, the App Store is clearly cheaper in 0 and the website in 146; the rest are about the same. App Store prices include local tax; some website prices have tax added at checkout.
+The cheapest website price is Brazil (website R$1,100.00, about $194.11); the cheapest App Store price is Indonesia (App Store Rp 3,999juta, about $216.61). In the 147 regions where both channels have a price, the App Store is clearly cheaper in 0 and the website in 146; the rest are about the same. App Store prices include local tax; some website prices have tax added at checkout.
 
 ### Do Claude Max 20x (Ultra) prices include tax?
 
@@ -30,7 +30,7 @@ The price is set by the country of your App Store account or your payment method
 
 ### Is Claude Max 20x (Ultra) cheaper in Turkey, India, Nigeria or Brazil?
 
-Compared with the US price of about $200.00: Türkiye about $200.00 (about the same); India about $200.00 (about the same); Nigeria about $200.00 (about the same); Brazil about $194.74 (3% cheaper). Providers have repriced several former low-price regions, so the cheapest countries today are Brazil, Canada and Andorra.
+Compared with the US price of about $200.00: Türkiye about $200.00 (about the same); India about $200.00 (about the same); Nigeria about $200.00 (about the same); Brazil about $194.11 (3% cheaper). Providers have repriced several former low-price regions, so the cheapest countries today are Brazil, Canada and Andorra.
 
 ### Where does the Claude Max 20x (Ultra) price data come from?
 
@@ -40,14 +40,13 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 
 | Country / region | Channel | Local price | USD / month | Tax |
 | --- | --- | --- | --- | --- |
-| Brazil | website | R$1,100.00 | $194.74 | — |
-| Canada | website | CA$280.00 | $195.20 | — |
+| Brazil | website | R$1,100.00 | $194.11 | — |
+| Canada | website | CA$280.00 | $195.09 | — |
 | South Sudan | website | $200.00 | $200.00 | — |
 | São Tomé & Príncipe | website | $200.00 | $200.00 | — |
 | Nauru | website | $200.00 | $200.00 | — |
 | Tonga | website | $200.00 | $200.00 | — |
 | South Africa | website | $200.00 | $200.00 | — |
-| Rwanda | website | $200.00 | $200.00 | — |
 | Iceland | website | $200.00 | $200.00 | — |
 | Senegal | website | $200.00 | $200.00 | — |
 | Bermuda | website | $200.00 | $200.00 | — |
@@ -61,19 +60,19 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Congo - Brazzaville | website | $200.00 | $200.00 | — |
 | Côte d’Ivoire | website | $200.00 | $200.00 | — |
 | Colombia | website | $200.00 | $200.00 | — |
-| Costa Rica | website | $200.00 | $200.00 | — |
 | Cape Verde | website | $200.00 | $200.00 | — |
 | Christmas Island | website | $200.00 | $200.00 | — |
+| Costa Rica | website | $200.00 | $200.00 | — |
 | Ecuador | website | $200.00 | $200.00 | — |
-| Western Sahara | website | $200.00 | $200.00 | — |
 | Egypt | website | $200.00 | $200.00 | — |
+| Western Sahara | website | $200.00 | $200.00 | — |
 | Ethiopia | website | $200.00 | $200.00 | — |
 | Faroe Islands | website | $200.00 | $200.00 | — |
 | Dominican Republic | website | $200.00 | $200.00 | — |
 | Falkland Islands | website | $200.00 | $200.00 | — |
 | Guernsey | website | $200.00 | $200.00 | — |
-| Guatemala | website | $200.00 | $200.00 | — |
 | Guam | website | $200.00 | $200.00 | — |
+| Guatemala | website | $200.00 | $200.00 | — |
 | Guyana | website | $200.00 | $200.00 | — |
 | Israel | website | $200.00 | $200.00 | — |
 | Guadeloupe | website | $200.00 | $200.00 | — |
@@ -127,8 +126,8 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Isle of Man | website | $200.00 | $200.00 | — |
 | Tanzania | website | $200.00 | $200.00 | — |
 | Gabon | website | $200.00 | $200.00 | — |
-| Grenada | website | $200.00 | $200.00 | — |
 | Georgia | website | $200.00 | $200.00 | — |
+| Grenada | website | $200.00 | $200.00 | — |
 | Greenland | website | $200.00 | $200.00 | — |
 | Iraq | website | $200.00 | $200.00 | — |
 | Jersey | website | $200.00 | $200.00 | — |
@@ -136,22 +135,22 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Kyrgyzstan | website | $200.00 | $200.00 | — |
 | Kazakhstan | website | $200.00 | $200.00 | — |
 | Qatar | website | $200.00 | $200.00 | — |
-| Vanuatu | website | $200.00 | $200.00 | — |
 | Liberia | website | $200.00 | $200.00 | — |
+| Vanuatu | website | $200.00 | $200.00 | — |
 | North Macedonia | website | $200.00 | $200.00 | — |
 | Wallis & Futuna | website | $200.00 | $200.00 | — |
 | Mayotte | website | $200.00 | $200.00 | — |
-| Mauritania | website | $200.00 | $200.00 | — |
 | Montserrat | website | $200.00 | $200.00 | — |
-| Namibia | website | $200.00 | $200.00 | — |
+| Mauritania | website | $200.00 | $200.00 | — |
 | Mozambique | website | $200.00 | $200.00 | — |
+| Namibia | website | $200.00 | $200.00 | — |
 | New Caledonia | website | $200.00 | $200.00 | — |
 | Pitcairn Islands | website | $200.00 | $200.00 | — |
 | Nepal | website | $200.00 | $200.00 | — |
 | Niue | website | $200.00 | $200.00 | — |
 | Svalbard & Jan Mayen | website | $200.00 | $200.00 | — |
-| Somalia | website | $200.00 | $200.00 | — |
 | Suriname | website | $200.00 | $200.00 | — |
+| Somalia | website | $200.00 | $200.00 | — |
 | El Salvador | website | $200.00 | $200.00 | — |
 | Sint Maarten | website | $200.00 | $200.00 | — |
 | Eswatini | website | $200.00 | $200.00 | — |
@@ -161,8 +160,8 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Trinidad & Tobago | website | $200.00 | $200.00 | — |
 | U.S. Outlying Islands | website | $200.00 | $200.00 | — |
 | Uzbekistan | website | $200.00 | $200.00 | — |
-| U.S. Virgin Islands | website | $200.00 | $200.00 | — |
 | British Virgin Islands | website | $200.00 | $200.00 | — |
+| U.S. Virgin Islands | website | $200.00 | $200.00 | — |
 | Kosovo | website | $200.00 | $200.00 | — |
 | Djibouti | website | $200.00 | $200.00 | — |
 | Eritrea | website | $200.00 | $200.00 | — |
@@ -205,13 +204,13 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Malawi | website | $200.00 | $200.00 | — |
 | Niger | website | $200.00 | $200.00 | — |
 | Nigeria | website | $200.00 | $200.00 | — |
+| Palau | website | $200.00 | $200.00 | — |
 | Puerto Rico | website | $200.00 | $200.00 | — |
 | Palestinian Territories | website | $200.00 | $200.00 | — |
-| Palau | website | $200.00 | $200.00 | — |
 | Bangladesh | website | $200.00 | $200.00 | — |
 | Saudi Arabia | website | $200.00 | $200.00 | — |
-| Uganda | website | $200.00 | $200.00 | — |
 | United States | website | $200.00 | $200.00 | — |
+| Uganda | website | $200.00 | $200.00 | — |
 | Vatican City | website | $200.00 | $200.00 | — |
 | St. Vincent & Grenadines | website | $200.00 | $200.00 | — |
 | Papua New Guinea | website | $200.00 | $200.00 | — |
@@ -233,6 +232,7 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Tokelau | website | $200.00 | $200.00 | — |
 | Ukraine | website | $200.00 | $200.00 | — |
 | Réunion | website | $200.00 | $200.00 | — |
+| Rwanda | website | $200.00 | $200.00 | — |
 | United Arab Emirates | website | $200.00 | $200.00 | — |
 | American Samoa | website | $200.00 | $200.00 | — |
 | Türkiye | website | $200.00 | $200.00 | — |
@@ -242,188 +242,188 @@ Prices come from in-app purchase listings on apps.apple.com for each region and 
 | Aruba | website | $200.00 | $200.00 | — |
 | Bahrain | website | $200.00 | $200.00 | — |
 | Benin | website | $200.00 | $200.00 | — |
-| New Zealand | website | NZ$400.00 | $215.64 | included |
+| New Zealand | website | NZ$400.00 | $215.09 | included |
 | Switzerland | website | $216.20 | $216.20 | included |
-| Indonesia | App Store | Rp 3,999juta | $216.88 | included |
-| South Korea | website | $220.00 | $220.00 | included |
+| Indonesia | App Store | Rp 3,999juta | $216.61 | included |
 | Japan | website | $220.00 | $220.00 | included |
-| Australia | website | A$340.00 | $221.34 | included |
-| Luxembourg | website | €210.60 | $225.31 | included |
-| Malta | website | €212.40 | $227.23 | included |
-| Cyprus | website | €214.20 | $229.16 | included |
-| Germany | website | €214.20 | $229.16 | included |
-| United Kingdom | website | £180.00 | $230.18 | included |
-| Singapore | website | SGD 300.00 | $230.88 | included |
-| Bulgaria | website | €216.00 | $231.08 | included |
-| Austria | website | €216.00 | $231.08 | included |
-| France | website | €216.00 | $231.08 | included |
-| Switzerland | App Store | CHF 200.00 | $231.81 | included |
-| Belgium | website | €217.80 | $233.01 | included |
-| Lithuania | website | €217.80 | $233.01 | included |
-| Netherlands | website | €217.80 | $233.01 | included |
-| Romania | website | €217.80 | $233.01 | included |
-| Latvia | website | €217.80 | $233.01 | included |
-| Spain | website | €217.80 | $233.01 | included |
-| Czechia | website | €217.80 | $233.01 | included |
-| Philippines | App Store | ₱ 14,990.00 | $233.78 | included |
-| Slovenia | website | €219.60 | $234.93 | included |
-| Italy | website | €219.60 | $234.93 | included |
-| Poland | website | €221.40 | $236.86 | included |
-| Slovakia | website | €221.40 | $236.86 | included |
-| Ireland | website | €221.40 | $236.86 | included |
-| Portugal | website | €221.40 | $236.86 | included |
-| Estonia | website | €223.20 | $238.79 | included |
-| Greece | website | €223.20 | $238.79 | included |
-| Croatia | website | €225.00 | $240.71 | included |
-| Sweden | website | €225.00 | $240.71 | included |
-| Denmark | website | €225.00 | $240.71 | included |
+| South Korea | website | $220.00 | $220.00 | included |
+| Australia | website | A$340.00 | $221.22 | included |
+| Luxembourg | website | €210.60 | $224.90 | included |
+| Malta | website | €212.40 | $226.82 | included |
+| Cyprus | website | €214.20 | $228.74 | included |
+| Germany | website | €214.20 | $228.74 | included |
+| United Kingdom | website | £180.00 | $229.93 | included |
+| Singapore | website | SGD 300.00 | $230.57 | included |
+| Bulgaria | website | €216.00 | $230.66 | included |
+| Austria | website | €216.00 | $230.66 | included |
+| France | website | €216.00 | $230.66 | included |
+| Switzerland | App Store | CHF 200.00 | $231.26 | included |
+| Spain | website | €217.80 | $232.58 | included |
+| Latvia | website | €217.80 | $232.58 | included |
+| Netherlands | website | €217.80 | $232.58 | included |
+| Czechia | website | €217.80 | $232.58 | included |
+| Lithuania | website | €217.80 | $232.58 | included |
+| Romania | website | €217.80 | $232.58 | included |
+| Belgium | website | €217.80 | $232.58 | included |
+| Philippines | App Store | ₱ 14,990.00 | $232.93 | included |
+| Italy | website | €219.60 | $234.51 | included |
+| Slovenia | website | €219.60 | $234.51 | included |
+| Ireland | website | €221.40 | $236.43 | included |
+| Poland | website | €221.40 | $236.43 | included |
+| Portugal | website | €221.40 | $236.43 | included |
+| Slovakia | website | €221.40 | $236.43 | included |
+| Greece | website | €223.20 | $238.35 | included |
+| Estonia | website | €223.20 | $238.35 | included |
+| Sweden | website | €225.00 | $240.27 | included |
+| Croatia | website | €225.00 | $240.27 | included |
+| Denmark | website | €225.00 | $240.27 | included |
+| Poland | App Store | 999,99 zł | $240.67 | included |
+| Finland | website | €225.90 | $241.23 | included |
 | Egypt | App Store | EGP 12,999.99 | $241.27 | included |
-| Finland | website | €225.90 | $241.67 | included |
-| Poland | App Store | 999,99 zł | $241.73 | included |
-| Taiwan | App Store | $7,990.00 | $241.77 | included |
-| Canada | App Store | $349.99 | $243.99 | included |
-| Hungary | website | €228.60 | $244.56 | included |
-| Montenegro | App Store | 229,99 € | $246.05 | included |
-| Japan | App Store | ¥40,000 | $247.04 | included |
-| Tanzania | App Store | 699,900.00 TZS | $249.07 | included |
-| Kuwait | App Store | $249.99 | $249.99 | included |
-| Palau | App Store | USD 249.99 | $249.99 | included |
-| Gabon | App Store | USD 249.99 | $249.99 | included |
-| Costa Rica | App Store | USD 249.99 | $249.99 | included |
-| Brunei | App Store | USD 249.99 | $249.99 | included |
-| United States | App Store | $249.99 | $249.99 | included |
-| Antigua & Barbuda | App Store | USD 249.99 | $249.99 | included |
-| Argentina | App Store | USD 249.99 | $249.99 | included |
-| Bhutan | App Store | USD 249.99 | $249.99 | included |
-| Madagascar | App Store | USD 249.99 | $249.99 | included |
-| Sri Lanka | App Store | USD 249.99 | $249.99 | included |
-| Botswana | App Store | USD 249.99 | $249.99 | included |
-| Bermuda | App Store | USD 249.99 | $249.99 | included |
-| Trinidad & Tobago | App Store | USD 249.99 | $249.99 | included |
-| Mali | App Store | USD 249.99 | $249.99 | included |
-| Belize | App Store | USD 249.99 | $249.99 | included |
-| Honduras | App Store | USD 249.99 | $249.99 | included |
-| Niger | App Store | USD 249.99 | $249.99 | included |
-| Maldives | App Store | USD 249.99 | $249.99 | included |
-| Nauru | App Store | USD 249.99 | $249.99 | included |
-| Libya | App Store | $249.99 | $249.99 | included |
+| Taiwan | App Store | $7,990.00 | $241.30 | included |
+| Canada | App Store | $349.99 | $243.85 | included |
+| Hungary | website | €228.60 | $244.12 | included |
+| Montenegro | App Store | 229,99 € | $245.60 | included |
+| Japan | App Store | ¥40,000 | $246.04 | included |
 | Uruguay | App Store | USD 249.99 | $249.99 | included |
-| Mozambique | App Store | USD 249.99 | $249.99 | included |
-| Namibia | App Store | USD 249.99 | $249.99 | included |
-| Morocco | App Store | $249.99 | $249.99 | included |
-| Grenada | App Store | USD 249.99 | $249.99 | included |
-| Mauritania | App Store | $249.99 | $249.99 | included |
-| Nicaragua | App Store | USD 249.99 | $249.99 | included |
+| Libya | App Store | $249.99 | $249.99 | included |
+| Guyana | App Store | USD 249.99 | $249.99 | included |
+| Bolivia | App Store | USD 249.99 | $249.99 | included |
 | Liberia | App Store | USD 249.99 | $249.99 | included |
+| North Macedonia | App Store | USD 249.99 | $249.99 | included |
+| Mongolia | App Store | USD 249.99 | $249.99 | included |
+| Gabon | App Store | USD 249.99 | $249.99 | included |
+| Congo - Kinshasa | App Store | USD 249.99 | $249.99 | included |
+| Sri Lanka | App Store | USD 249.99 | $249.99 | included |
+| Grenada | App Store | USD 249.99 | $249.99 | included |
+| Honduras | App Store | USD 249.99 | $249.99 | included |
+| Seychelles | App Store | USD 249.99 | $249.99 | included |
+| Panama | App Store | USD 249.99 | $249.99 | included |
+| Trinidad & Tobago | App Store | USD 249.99 | $249.99 | included |
+| Paraguay | App Store | USD 249.99 | $249.99 | included |
+| Nauru | App Store | USD 249.99 | $249.99 | included |
+| Oman | App Store | $249.99 | $249.99 | included |
+| United States | App Store | $249.99 | $249.99 | included |
+| El Salvador | App Store | USD 249.99 | $249.99 | included |
+| St. Lucia | App Store | USD 249.99 | $249.99 | included |
+| Kuwait | App Store | $249.99 | $249.99 | included |
+| Antigua & Barbuda | App Store | USD 249.99 | $249.99 | included |
+| Angola | App Store | USD 249.99 | $249.99 | included |
+| Burkina Faso | App Store | USD 249.99 | $249.99 | included |
+| Madagascar | App Store | USD 249.99 | $249.99 | included |
+| Argentina | App Store | USD 249.99 | $249.99 | included |
+| Mali | App Store | USD 249.99 | $249.99 | included |
+| Costa Rica | App Store | USD 249.99 | $249.99 | included |
+| Palau | App Store | USD 249.99 | $249.99 | included |
+| Brunei | App Store | USD 249.99 | $249.99 | included |
+| Chad | App Store | USD 249.99 | $249.99 | included |
+| Turkmenistan | App Store | USD 249.99 | $249.99 | included |
+| Botswana | App Store | USD 249.99 | $249.99 | included |
+| Bhutan | App Store | USD 249.99 | $249.99 | included |
+| Nicaragua | App Store | USD 249.99 | $249.99 | included |
+| Bermuda | App Store | USD 249.99 | $249.99 | included |
+| Mauritania | App Store | $249.99 | $249.99 | included |
+| Niger | App Store | USD 249.99 | $249.99 | included |
+| Morocco | App Store | $249.99 | $249.99 | included |
+| Belize | App Store | USD 249.99 | $249.99 | included |
+| Namibia | App Store | USD 249.99 | $249.99 | included |
+| Congo - Brazzaville | App Store | USD 249.99 | $249.99 | included |
 | Jamaica | App Store | USD 249.99 | $249.99 | included |
 | Lebanon | App Store | $249.99 | $249.99 | included |
-| Chad | App Store | USD 249.99 | $249.99 | included |
-| Mongolia | App Store | USD 249.99 | $249.99 | included |
-| Solomon Islands | App Store | USD 249.99 | $249.99 | included |
-| Bolivia | App Store | USD 249.99 | $249.99 | included |
-| Seychelles | App Store | USD 249.99 | $249.99 | included |
-| North Macedonia | App Store | USD 249.99 | $249.99 | included |
-| Fiji | App Store | USD 249.99 | $249.99 | included |
+| Mozambique | App Store | USD 249.99 | $249.99 | included |
 | Dominican Republic | App Store | USD 249.99 | $249.99 | included |
 | Algeria | App Store | $249.99 | $249.99 | included |
-| Tunisia | App Store | $249.99 | $249.99 | included |
+| Iraq | App Store | $249.99 | $249.99 | included |
+| Fiji | App Store | USD 249.99 | $249.99 | included |
+| Ecuador | App Store | USD 249.99 | $249.99 | included |
 | Guatemala | App Store | USD 249.99 | $249.99 | included |
 | Guinea-Bissau | App Store | USD 249.99 | $249.99 | included |
-| Guyana | App Store | USD 249.99 | $249.99 | included |
-| Turkmenistan | App Store | USD 249.99 | $249.99 | included |
-| Ecuador | App Store | USD 249.99 | $249.99 | included |
-| Panama | App Store | USD 249.99 | $249.99 | included |
-| Congo - Kinshasa | App Store | USD 249.99 | $249.99 | included |
-| Angola | App Store | USD 249.99 | $249.99 | included |
-| Iraq | App Store | $249.99 | $249.99 | included |
-| Paraguay | App Store | USD 249.99 | $249.99 | included |
+| Tunisia | App Store | $249.99 | $249.99 | included |
+| Maldives | App Store | USD 249.99 | $249.99 | included |
+| Solomon Islands | App Store | USD 249.99 | $249.99 | included |
 | Jordan | App Store | $249.99 | $249.99 | included |
-| St. Lucia | App Store | USD 249.99 | $249.99 | included |
-| Congo - Brazzaville | App Store | USD 249.99 | $249.99 | included |
-| Oman | App Store | $249.99 | $249.99 | included |
-| Burkina Faso | App Store | USD 249.99 | $249.99 | included |
-| El Salvador | App Store | USD 249.99 | $249.99 | included |
 | Norway | website | $250.00 | $250.00 | included |
-| Türkiye | App Store | ₺12.999,99 | $251.69 | included |
-| Mexico | App Store | $4,999.00 | $251.70 | included |
-| Pakistan | App Store | Rs 69,900.00 | $252.68 | included |
-| Romania | App Store | 1 299,99 lei | $260.09 | included |
-| Australia | App Store | $399.99 | $260.39 | included |
-| Brazil | App Store | R$ 1.499,90 | $265.53 | included |
+| Tanzania | App Store | 699,900.00 TZS | $250.32 | included |
+| Mexico | App Store | $4,999.00 | $251.12 | included |
+| Türkiye | App Store | ₺12.999,99 | $251.66 | included |
+| Pakistan | App Store | Rs 69,900.00 | $252.64 | included |
+| Romania | App Store | 1 299,99 lei | $259.54 | included |
+| Australia | App Store | $399.99 | $260.25 | included |
+| Brazil | App Store | R$ 1.499,90 | $264.68 | included |
+| India | App Store | ₹ 24,900 | $266.24 | included |
 | Saudi Arabia | App Store | SAR 999.99 | $266.66 | included |
-| India | App Store | ₹ 24,900 | $267.75 | included |
-| Singapore | App Store | S$ 349.98 | $269.35 | included |
-| New Zealand | App Store | $499.99 | $269.55 | included |
+| New Zealand | App Store | $499.99 | $268.85 | included |
+| Singapore | App Store | S$ 349.98 | $268.98 | included |
+| Israel | App Store | ₪899.90 | $270.99 | included |
 | United Arab Emirates | App Store | AED 999.99 | $272.29 | included |
-| Israel | App Store | ₪899.90 | $273.37 | included |
 | Qatar | App Store | QAR 999.99 | $274.72 | included |
-| South Africa | App Store | R4,999.99 | $281.78 | included |
-| Sweden | App Store | 2 995,00 kr | $285.34 | included |
-| Denmark | App Store | 1.999,00 kr | $286.24 | included |
-| Peru | App Store | S/ 999.90 | $286.39 | included |
-| Nigeria | App Store | ₦ 399,900.00 | $286.52 | included |
-| Malaysia | App Store | RM1,199.90 | $288.54 | included |
-| Hungary | App Store | HUF99,990.00 | $292.65 | included |
-| Thailand | App Store | ฿9,990.00 | $293.79 | included |
-| Chile | App Store | $299.990 | $295.98 | included |
-| Cambodia | App Store | USD 299.99 | $299.99 | included |
-| Armenia | App Store | USD 299.99 | $299.99 | included |
-| Albania | App Store | USD 299.99 | $299.99 | included |
-| Azerbaijan | App Store | USD 299.99 | $299.99 | included |
-| Tajikistan | App Store | USD 299.99 | $299.99 | included |
-| Barbados | App Store | USD 299.99 | $299.99 | included |
-| Nepal | App Store | USD 299.99 | $299.99 | included |
-| Mauritius | App Store | USD 299.99 | $299.99 | included |
-| Bahamas | App Store | USD 299.99 | $299.99 | included |
-| Ukraine | App Store | 299,99 USD | $299.99 | included |
-| Benin | App Store | USD 299.99 | $299.99 | included |
-| Bahrain | App Store | $299.99 | $299.99 | included |
+| South Africa | App Store | R4,999.99 | $280.23 | included |
+| Sweden | App Store | 2 995,00 kr | $284.86 | included |
+| Denmark | App Store | 1.999,00 kr | $285.52 | included |
+| Peru | App Store | S/ 999.90 | $286.05 | included |
+| Nigeria | App Store | ₦ 399,900.00 | $286.32 | included |
+| Malaysia | App Store | RM1,199.90 | $287.91 | included |
+| Hungary | App Store | HUF99,990.00 | $291.88 | included |
+| Thailand | App Store | ฿9,990.00 | $293.39 | included |
+| Chile | App Store | $299.990 | $295.54 | included |
+| Uzbekistan | App Store | USD 299.99 | $299.99 | included |
 | Zambia | App Store | USD 299.99 | $299.99 | included |
-| Zimbabwe | App Store | USD 299.99 | $299.99 | included |
-| Côte d’Ivoire | App Store | 299,99 $US | $299.99 | included |
-| Cameroon | App Store | 299,99 $US | $299.99 | included |
-| Senegal | App Store | USD 299.99 | $299.99 | included |
+| Albania | App Store | USD 299.99 | $299.99 | included |
 | Ghana | App Store | USD 299.99 | $299.99 | included |
 | Georgia | App Store | USD 299.99 | $299.99 | included |
 | Iceland | App Store | USD 299.99 | $299.99 | included |
 | Kenya | App Store | USD 299.99 | $299.99 | included |
+| Cambodia | App Store | USD 299.99 | $299.99 | included |
 | Laos | App Store | USD 299.99 | $299.99 | included |
+| Côte d’Ivoire | App Store | 299,99 $US | $299.99 | included |
+| Cameroon | App Store | 299,99 $US | $299.99 | included |
 | Moldova | App Store | USD 299.99 | $299.99 | included |
-| Kyrgyzstan | App Store | USD 299.99 | $299.99 | included |
+| Zimbabwe | App Store | USD 299.99 | $299.99 | included |
+| Bahrain | App Store | $299.99 | $299.99 | included |
+| Benin | App Store | USD 299.99 | $299.99 | included |
+| Bahamas | App Store | USD 299.99 | $299.99 | included |
+| Barbados | App Store | USD 299.99 | $299.99 | included |
+| Tajikistan | App Store | USD 299.99 | $299.99 | included |
+| Azerbaijan | App Store | USD 299.99 | $299.99 | included |
+| Armenia | App Store | USD 299.99 | $299.99 | included |
+| Ukraine | App Store | 299,99 USD | $299.99 | included |
+| Nepal | App Store | USD 299.99 | $299.99 | included |
+| Mauritius | App Store | USD 299.99 | $299.99 | included |
 | Suriname | App Store | USD 299.99 | $299.99 | included |
+| Senegal | App Store | USD 299.99 | $299.99 | included |
 | Uganda | App Store | USD 299.99 | $299.99 | included |
-| Uzbekistan | App Store | USD 299.99 | $299.99 | included |
-| Norway | App Store | 2.990,00 kr | $300.37 | included |
-| Czechia | App Store | 6 990,00 Kč | $305.82 | included |
-| Vietnam | App Store | 7.999.000đ | $308.60 | included |
-| United Kingdom | App Store | £249.99 | $319.68 | included |
-| Luxembourg | App Store | 299,99 € | $320.94 | included |
-| Portugal | App Store | 299,99 € | $320.94 | included |
-| Ireland | App Store | €299.99 | $320.94 | included |
-| Kosovo | App Store | 299,99 € | $320.94 | included |
-| France | App Store | 299,99 € | $320.94 | included |
-| Croatia | App Store | 299,99 € | $320.94 | included |
-| Serbia | App Store | 299,99 € | $320.94 | included |
-| Greece | App Store | 299,99 € | $320.94 | included |
-| Spain | App Store | 299,99 € | $320.94 | included |
-| Estonia | App Store | 299,99 € | $320.94 | included |
-| Slovenia | App Store | 299,99 € | $320.94 | included |
-| Bulgaria | App Store | 299,99 € | $320.94 | included |
-| Cyprus | App Store | 299,99 € | $320.94 | included |
-| Slovakia | App Store | 299,99 € | $320.94 | included |
-| Germany | App Store | 299,99 € | $320.94 | included |
-| Netherlands | App Store | € 299,99 | $320.94 | included |
-| Latvia | App Store | 299,99 € | $320.94 | included |
-| Italy | App Store | 299,99 € | $320.94 | included |
-| Lithuania | App Store | 299,99 € | $320.94 | included |
-| Belgium | App Store | 299,99 € | $320.94 | included |
-| Bosnia & Herzegovina | App Store | 299,99 € | $320.94 | included |
-| Finland | App Store | 299,99 € | $320.94 | included |
-| Malta | App Store | 299,99 € | $320.94 | included |
-| Austria | App Store | 299,99 € | $320.94 | included |
-| Kazakhstan | App Store | 149,990.00₸ | $328.78 | included |
-| South Korea | App Store | ￦449,000 | $336.63 | included |
-| Colombia | App Store | $ 1.199.900,00 | $352.64 | included |
+| Kyrgyzstan | App Store | USD 299.99 | $299.99 | included |
+| Norway | App Store | 2.990,00 kr | $300.59 | included |
+| Czechia | App Store | 6 990,00 Kč | $304.41 | included |
+| Vietnam | App Store | 7.999.000đ | $307.97 | included |
+| United Kingdom | App Store | £249.99 | $319.34 | included |
+| Lithuania | App Store | 299,99 € | $320.35 | included |
+| Luxembourg | App Store | 299,99 € | $320.35 | included |
+| Portugal | App Store | 299,99 € | $320.35 | included |
+| Ireland | App Store | €299.99 | $320.35 | included |
+| Kosovo | App Store | 299,99 € | $320.35 | included |
+| Germany | App Store | 299,99 € | $320.35 | included |
+| Serbia | App Store | 299,99 € | $320.35 | included |
+| Malta | App Store | 299,99 € | $320.35 | included |
+| Greece | App Store | 299,99 € | $320.35 | included |
+| Italy | App Store | 299,99 € | $320.35 | included |
+| Latvia | App Store | 299,99 € | $320.35 | included |
+| Finland | App Store | 299,99 € | $320.35 | included |
+| Cyprus | App Store | 299,99 € | $320.35 | included |
+| Austria | App Store | 299,99 € | $320.35 | included |
+| Slovakia | App Store | 299,99 € | $320.35 | included |
+| Croatia | App Store | 299,99 € | $320.35 | included |
+| France | App Store | 299,99 € | $320.35 | included |
+| Belgium | App Store | 299,99 € | $320.35 | included |
+| Spain | App Store | 299,99 € | $320.35 | included |
+| Bulgaria | App Store | 299,99 € | $320.35 | included |
+| Netherlands | App Store | € 299,99 | $320.35 | included |
+| Estonia | App Store | 299,99 € | $320.35 | included |
+| Bosnia & Herzegovina | App Store | 299,99 € | $320.35 | included |
+| Slovenia | App Store | 299,99 € | $320.35 | included |
+| Kazakhstan | App Store | 149,990.00₸ | $329.47 | included |
+| South Korea | App Store | ￦449,000 | $335.43 | included |
+| Colombia | App Store | $ 1.199.900,00 | $352.04 | included |
 
 ---
 
