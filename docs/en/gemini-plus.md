@@ -2,15 +2,15 @@
 
 **[See live prices for every country](https://aiprice.club/en/official-price/gemini-plus)** · [Back to overview](../../README.en.md)
 
-> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/gemini-plus · data updated December 29, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
+> Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/gemini-plus · data updated December 30, 2026 (every 12 hours). Please credit AIPrice with a link when citing.
 
-As of December 29, 2026, AIPrice tracks the official monthly price of Gemini Plus in 168 countries and regions (App Store only, 168 regions). The cheapest are Brazil (App Store R$ 24,99, about $4.41), Japan (App Store ¥720, about $4.43) and Tanzania (App Store 12,500.00 TZS, about $4.47), compared with about $4.99 in the United States; the most expensive is Montenegro at about $10.67. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
+As of December 30, 2026, AIPrice tracks the official monthly price of Gemini Plus in 168 countries and regions (App Store only, 168 regions). The cheapest are Brazil (App Store R$ 24,99, about $4.41), Japan (App Store ¥720, about $4.43) and Tanzania (App Store 12,500.00 TZS, about $4.47), compared with about $4.99 in the United States; the most expensive is Montenegro at about $10.67. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
 
 ## FAQ
 
 ### How much does Gemini Plus cost per month?
 
-In the United States Gemini Plus costs $4.99/month in the App Store. The price depends on where you subscribe: across the 168 countries and regions AIPrice tracked on December 29, 2026, it ranges from about $4.41/month (Brazil, App Store) to about $10.67/month (Montenegro). All figures are monthly plans, not annual plans divided by twelve.
+In the United States Gemini Plus costs $4.99/month in the App Store. The price depends on where you subscribe: across the 168 countries and regions AIPrice tracked on December 30, 2026, it ranges from about $4.41/month (Brazil, App Store) to about $10.67/month (Montenegro). All figures are monthly plans, not annual plans divided by twelve.
 
 ### Which country has the cheapest Gemini Plus?
 
@@ -52,26 +52,22 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Philippines | App Store | ₱ 320.00 | $4.97 | included |
 | Mexico | App Store | $99.00 | $4.97 | included |
 | Taiwan | App Store | $165.00 | $4.98 | included |
-| Burkina Faso | App Store | USD 4.99 | $4.99 | included |
 | Palau | App Store | USD 4.99 | $4.99 | included |
+| Mongolia | App Store | USD 4.99 | $4.99 | included |
 | Rwanda | App Store | USD 4.99 | $4.99 | included |
-| St. Vincent & Grenadines | App Store | USD 4.99 | $4.99 | included |
-| Armenia | App Store | USD 4.99 | $4.99 | included |
-| Moldova | App Store | USD 4.99 | $4.99 | included |
 | Zimbabwe | App Store | USD 4.99 | $4.99 | included |
+| Dominican Republic | App Store | USD 4.99 | $4.99 | included |
 | Benin | App Store | USD 4.99 | $4.99 | included |
-| Congo - Kinshasa | App Store | USD 4.99 | $4.99 | included |
 | Congo - Brazzaville | App Store | USD 4.99 | $4.99 | included |
-| Gambia | App Store | USD 4.99 | $4.99 | included |
-| Honduras | App Store | USD 4.99 | $4.99 | included |
 | Côte d’Ivoire | App Store | 4,99 $US | $4.99 | included |
 | Dominica | App Store | USD 4.99 | $4.99 | included |
+| Gambia | App Store | USD 4.99 | $4.99 | included |
+| Honduras | App Store | USD 4.99 | $4.99 | included |
 | Libya | App Store | $4.99 | $4.99 | included |
 | Namibia | App Store | USD 4.99 | $4.99 | included |
 | Niger | App Store | USD 4.99 | $4.99 | included |
-| Oman | App Store | $4.99 | $4.99 | included |
 | Mali | App Store | USD 4.99 | $4.99 | included |
-| Mongolia | App Store | USD 4.99 | $4.99 | included |
+| Oman | App Store | $4.99 | $4.99 | included |
 | Guatemala | App Store | USD 4.99 | $4.99 | included |
 | Kyrgyzstan | App Store | USD 4.99 | $4.99 | included |
 | Laos | App Store | USD 4.99 | $4.99 | included |
@@ -87,8 +83,8 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Trinidad & Tobago | App Store | USD 4.99 | $4.99 | included |
 | United States | App Store | $4.99 | $4.99 | included |
 | Ukraine | App Store | 4,99 USD | $4.99 | included |
-| Venezuela | App Store | USD 4.99 | $4.99 | included |
 | British Virgin Islands | App Store | USD 4.99 | $4.99 | included |
+| Venezuela | App Store | USD 4.99 | $4.99 | included |
 | Bermuda | App Store | USD 4.99 | $4.99 | included |
 | Fiji | App Store | USD 4.99 | $4.99 | included |
 | Iraq | App Store | $4.99 | $4.99 | included |
@@ -97,9 +93,9 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | El Salvador | App Store | USD 4.99 | $4.99 | included |
 | Turks & Caicos Islands | App Store | USD 4.99 | $4.99 | included |
 | St. Kitts & Nevis | App Store | USD 4.99 | $4.99 | included |
+| Antigua & Barbuda | App Store | USD 4.99 | $4.99 | included |
 | Anguilla | App Store | USD 4.99 | $4.99 | included |
 | Albania | App Store | USD 4.99 | $4.99 | included |
-| Antigua & Barbuda | App Store | USD 4.99 | $4.99 | included |
 | Azerbaijan | App Store | USD 4.99 | $4.99 | included |
 | Brunei | App Store | USD 4.99 | $4.99 | included |
 | Botswana | App Store | USD 4.99 | $4.99 | included |
@@ -123,7 +119,10 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Uzbekistan | App Store | USD 4.99 | $4.99 | included |
 | Vanuatu | App Store | USD 4.99 | $4.99 | included |
 | Yemen | App Store | $4.99 | $4.99 | included |
-| Dominican Republic | App Store | USD 4.99 | $4.99 | included |
+| Congo - Kinshasa | App Store | USD 4.99 | $4.99 | included |
+| St. Vincent & Grenadines | App Store | USD 4.99 | $4.99 | included |
+| Armenia | App Store | USD 4.99 | $4.99 | included |
+| Moldova | App Store | USD 4.99 | $4.99 | included |
 | Angola | App Store | USD 4.99 | $4.99 | included |
 | Grenada | App Store | USD 4.99 | $4.99 | included |
 | Ghana | App Store | USD 4.99 | $4.99 | included |
@@ -150,14 +149,15 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Solomon Islands | App Store | USD 4.99 | $4.99 | included |
 | Seychelles | App Store | USD 4.99 | $4.99 | included |
 | Sierra Leone | App Store | USD 4.99 | $4.99 | included |
-| Suriname | App Store | USD 4.99 | $4.99 | included |
 | Senegal | App Store | USD 4.99 | $4.99 | included |
+| Suriname | App Store | USD 4.99 | $4.99 | included |
 | São Tomé & Príncipe | App Store | USD 4.99 | $4.99 | included |
 | Eswatini | App Store | USD 4.99 | $4.99 | included |
-| Tajikistan | App Store | USD 4.99 | $4.99 | included |
 | Turkmenistan | App Store | USD 4.99 | $4.99 | included |
+| Tajikistan | App Store | USD 4.99 | $4.99 | included |
+| Burkina Faso | App Store | USD 4.99 | $4.99 | included |
+| Bosnia & Herzegovina | App Store | 4,69 € | $5.01 | included |
 | Serbia | App Store | 4,69 € | $5.01 | included |
-| Bosnia & Herzegovina | App Store | 4,69 € | $5.02 | included |
 | Pakistan | App Store | Rs 1,400.00 | $5.06 | included |
 | Saudi Arabia | App Store | SAR 18.99 | $5.06 | included |
 | Qatar | App Store | QAR 18.49 | $5.08 | included |
@@ -168,27 +168,27 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Egypt | App Store | EGP 279.99 | $5.20 | included |
 | Australia | App Store | $7.99 | $5.20 | included |
 | Sweden | App Store | 55,00 kr | $5.23 | included |
+| Malta | App Store | 4,99 € | $5.33 | included |
 | Slovenia | App Store | 4,99 € | $5.33 | included |
 | Bulgaria | App Store | 4,99 € | $5.33 | included |
 | Austria | App Store | 4,99 € | $5.33 | included |
-| Portugal | App Store | 4,99 € | $5.33 | included |
+| Belgium | App Store | 4,99 € | $5.33 | included |
 | Croatia | App Store | 4,99 € | $5.33 | included |
-| Italy | App Store | 4,99 € | $5.33 | included |
+| Portugal | App Store | 4,99 € | $5.33 | included |
+| Lithuania | App Store | 4,99 € | $5.33 | included |
 | Spain | App Store | 4,99 € | $5.33 | included |
-| Greece | App Store | 4,99 € | $5.33 | included |
 | Cyprus | App Store | 4,99 € | $5.33 | included |
+| Greece | App Store | 4,99 € | $5.33 | included |
 | Germany | App Store | 4,99 € | $5.33 | included |
 | Ireland | App Store | €4.99 | $5.33 | included |
 | Estonia | App Store | 4,99 € | $5.33 | included |
 | France | App Store | 4,99 € | $5.33 | included |
 | Luxembourg | App Store | 4,99 € | $5.33 | included |
-| Latvia | App Store | 4,99 € | $5.33 | included |
-| Lithuania | App Store | 4,99 € | $5.33 | included |
+| Italy | App Store | 4,99 € | $5.33 | included |
 | Finland | App Store | 4,99 € | $5.33 | included |
+| Latvia | App Store | 4,99 € | $5.33 | included |
 | Netherlands | App Store | € 4,99 | $5.33 | included |
-| Malta | App Store | 4,99 € | $5.33 | included |
 | Slovakia | App Store | 4,99 € | $5.33 | included |
-| Belgium | App Store | 4,99 € | $5.34 | included |
 | Singapore | App Store | S$ 6.98 | $5.36 | included |
 | Romania | App Store | 26,99 lei | $5.39 | included |
 | Nigeria | App Store | ₦ 7,700.00 | $5.51 | included |
