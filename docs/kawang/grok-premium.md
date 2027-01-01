@@ -6,9 +6,9 @@
 
 ## Grok Premium 价格速览（2027年1月1日）
 
-- 截至 2027年1月1日 09:48（北京时间），AI价网收录了 305 家卡网的 771 条 Grok Premium 报价，305 家店铺有货。有货最低 ¥134（Aisou智充），297 家有标准商品现货的店铺最低价的中位数约 ¥225。
-- 按交付方式：成品号最低 ¥227（17 家有货），代充最低 ¥181（142 家有货），卡密最低 ¥175（136 家有货），写明质保 28 天以上的最低 ¥181（139 家）。
-- 官方订阅最便宜的是土耳其（App Store），折合约 ¥168/月；美区（官网）约 ¥200/月；卡网有货最低 ¥134。
+- 截至 2027年1月1日 16:15（北京时间），AI价网收录了 306 家卡网的 772 条 Grok Premium 报价，306 家店铺有货。有货最低 ¥134（Aisou智充），297 家有标准商品现货的店铺最低价的中位数约 ¥225。
+- 按交付方式：成品号最低 ¥227（16 家有货），代充最低 ¥181（143 家有货），卡密最低 ¥175（137 家有货），写明质保 28 天以上的最低 ¥181（141 家）。
+- 官方订阅最便宜的是土耳其（App Store），折合约 ¥167/月；美区（官网）约 ¥200/月；卡网有货最低 ¥134。
 - 口径：最低价只算有货的标准商品，优先取 14 天内核对过的报价；日抛、临期、短质保、功能受限等非标商品不算，0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤。合作店铺只排在表格前面，不影响最低价。
 - 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥225 的要警惕，再看质保天数和店铺运营时长。
 
@@ -24,7 +24,7 @@
 
 ### Grok Premium 卡网和官方订阅哪个便宜？
 
-官方订阅最便宜的地区是土耳其，折合约 ¥168/月，美区约 ¥200/月；卡网有货最低 ¥134。卡网通常更便宜，但官方渠道账号归属更清晰，可按自己的风险偏好选择。
+官方订阅最便宜的地区是土耳其，折合约 ¥167/月，美区约 ¥200/月；卡网有货最低 ¥134。卡网通常更便宜，但官方渠道账号归属更清晰，可按自己的风险偏好选择。
 
 ### 买 Grok Premium 怎么挑靠谱的卡网店铺？
 
@@ -36,7 +36,7 @@
 
 ### Grok Premium 价格多久更新一次？
 
-AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2027年1月1日 09:48（北京时间）。
+AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2027年1月1日 16:15（北京时间）。
 
 ## 有货最便宜的 50 家店铺（每家取最便宜的一条）
 
@@ -45,45 +45,45 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | Aisou智充 | 独立站 | Grok·X·Cursor 三合一订阅 Premium 减免33%优惠月卡 | ¥134 | — | — | — | https://aiprice.club/market/shop/aisou-pro |
 | KuaiXiang Cloud 368 | 独立站 | G.rok Premium 30USD plan, half-price eligibility required / US official top-up monthly card / 30-day warranty, invoice available | ¥135 | — | — | — | https://aiprice.club/market/shop/kxy368-cn |
 | xueai.do | 独立站 | Grok·X·Cursor 三合一订阅 Premium 减免33%优惠月卡 | ¥161 | — | — | 5 | https://aiprice.club/market/shop/51xueai-org |
-| 驼铃小卖铺 | 链动小铺 | 【旧版】狗rok Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥175 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-tuoling |
+| 驼铃小卖铺 | 链动小铺 | 【旧版】狗rok Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥175 | 卡密 | — | 29 | https://aiprice.club/market/shop/ldxp-tuoling |
 | 真的不赚钱，就为了交个朋友 | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥177 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-aidijia |
 | 源头AI - Bot | 链动小铺 | 旧版哥roK Super充值码，对应30美元一个月的旧版Super订阅 | ¥181 | 卡密 | — | 4 | https://aiprice.club/market/shop/ldxp-a8kys0fy |
 | 佩佩AI | 独立站 | 【33%OFF】Gr0K Premium 30$ 官方订阅卡充 质保30天订阅 | ¥181 | 代充 | 30天 | — | https://aiprice.club/market/shop/peipeiai-cc |
 | 天才程序员，代理：j36cecfg | 链动小铺 | Gro——k Premium 代充 仅限新用户开通 续费价格*2 | ¥184 | 代充 | — | 91 | https://aiprice.club/market/shop/ldxp-3v6xrtoj |
+| 各类低价对接汇总 | 链动小铺 | 旧版哥roK Super充值码，对应30美元一个月的旧版Super订阅 | ¥185 | 卡密 | — | 3 | https://aiprice.club/market/shop/ldxp-g062je24 |
 | 小头 | 链动小铺 | 旧版哥roK Super充值码，对应30美元一个月的旧版Super订阅 | ¥185 | 卡密 | — | 5 | https://aiprice.club/market/shop/ldxp-xt123 |
-| 各类低价对接汇总 | 链动小铺 | 旧版哥roK Super充值码，对应30美元一个月的旧版Super订阅 | ¥185 | 卡密 | — | 5 | https://aiprice.club/market/shop/ldxp-g062je24 |
-| AKMOZ.com魔卡AI（销量40k+）只做精品Ai 直接源头掌握核心科技 / 对接代码akmoz | 链动小铺 | 旧版哥roK Super充值码，对应30美元一个月的旧版Super订阅 | ¥185 | 卡密 | — | 5 | https://aiprice.club/market/shop/ldxp-akmoz |
+| AKMOZ.com魔卡AI（销量40k+）只做精品Ai 直接源头掌握核心科技 / 对接代码akmoz | 链动小铺 | 旧版哥roK Super充值码，对应30美元一个月的旧版Super订阅 | ¥185 | 卡密 | — | 4 | https://aiprice.club/market/shop/ldxp-akmoz |
 | 路飞AI-低价商品汇总 | 链动小铺 | G2ok旧版 Super充值码30美元一个月的不包含cursor/x premium/ 非全家桶 | ¥186 | 卡密 | — | 1 | https://aiprice.club/market/shop/ldxp-lufei |
-| 何春秋的仙窍 | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥187 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-w7htuuwa |
-| 👑XAI店铺（全品类✨超市）🔥 | 链动小铺 | 【旧版】gro Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥187 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-aidp |
-| 柳贯一的仙窍 | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥187 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-ovpcrmua |
+| AGC代理 | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥187 | 卡密 | — | 29 | https://aiprice.club/market/shop/ldxp-hvau78ih |
 | 小咪AI批发 | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥187 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-gj95g47w |
 | 土豆AI批发 | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥187 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-ng2rz58y |
-| AGC代理 | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥187 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-hvau78ih |
+| 👑XAI店铺（全品类✨超市）🔥 | 链动小铺 | 【旧版】gro Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥187 | 卡密 | — | 30 | https://aiprice.club/market/shop/ldxp-aidp |
+| 何春秋的仙窍 | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥187 | 卡密 | — | 30 | https://aiprice.club/market/shop/ldxp-w7htuuwa |
 | ChatGPT、Claude、Gemini、Grok 会员充值 - 特惠购 tehuio.com | 独立站 | Super Grok 自助开通卡密/支持续费 1个月iOS内购 | ¥188 | 卡密 | — | — | https://aiprice.club/market/shop/tehuio-com |
 | 玄奇仙市 | 链动小铺 | 旧版哥roK Super充值码，对应30美元一个月的旧版Super订阅 | ¥189 | 卡密 | — | 5 | https://aiprice.club/market/shop/ldxp-1777 |
 | 爪爪AI专卖 | 链动小铺 | 旧版哥roK Super充值码，对应30美元一个月的旧版Super订阅 | ¥189 | 卡密 | — | 5 | https://aiprice.club/market/shop/ldxp-kiv8orxv |
 | ai低价货收集 | 链动小铺 | Gro——k Premium 代充 仅限新用户开通 续费价格*2 | ¥190 | 代充 | — | 91 | https://aiprice.club/market/shop/ldxp-m7tvrnha |
-| Ai二向箔 | 链动小铺 | Gro——k Premium 代充 仅限新用户开通 续费价格*2 | ¥193 | 代充 | — | 91 | https://aiprice.club/market/shop/ldxp-w5jrvp60 |
+| 柳贯一的仙窍 | 链动小铺 | Gro——k Premium 代充 仅限新用户开通 续费价格*2 | ¥193 | 代充 | — | 91 | https://aiprice.club/market/shop/ldxp-ovpcrmua |
 | Ai小铺 | 链动小铺 | Gro——k Premium 代充 仅限新用户开通 续费价格*2 | ¥193 | 代充 | — | 91 | https://aiprice.club/market/shop/ldxp-wpxsce1b |
-| 小新 | 独立站 | 【官方充值】美区 Grok Premium CDK | ¥195 | 卡密 | — | 10 | https://aiprice.club/market/shop/xiaoxin-98-xin |
+| Ai二向箔 | 链动小铺 | Gro——k Premium 代充 仅限新用户开通 续费价格*2 | ¥193 | 代充 | — | 91 | https://aiprice.club/market/shop/ldxp-w5jrvp60 |
 | FT7 | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥195 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-ft7 |
+| 小新 | 独立站 | 【官方充值】美区 Grok Premium CDK | ¥195 | 卡密 | — | 10 | https://aiprice.club/market/shop/xiaoxin-98-xin |
 | 光年AI | 链动小铺 | 【旧版】Gro,k Super官方正规充值1个月卡密（质保不掉订阅，手工充值） | ¥199 | 卡密 | — | 32 | https://aiprice.club/market/shop/ldxp-m24hf217 |
 | RISA AI | 独立站 | super grok一个月卡密自助充值 | ¥199 | 卡密 | — | 1 | https://aiprice.club/market/shop/cdstools-shop |
-| KKfaka | 独立站 | 【卡冲官方充值】正价 Grok Premium CDK | ¥200 | 卡密 | — | 1 | https://aiprice.club/market/shop/kkfaka-xyz |
-| 小久 | 独立站 | 【卡冲官方充值】美区 Grok Premium CDK | ¥200 | 卡密 | — | 179 | https://aiprice.club/market/shop/98-xj-com |
 | 沐风小铺 | 独立站 | 【官方充值】Grok Premium CDK | ¥200 | 卡密 | — | 1 | https://aiprice.club/market/shop/shop-mfttai-com |
-| 小久 | 链动小铺 | 【卡冲官方充值】美区 Gork Premium CDK（质保三十天） | ¥200 | 卡密 | 30天 | 140 | https://aiprice.club/market/shop/ldxp-xiaojiuban |
-| 沐风AI codex源头 诚招代理 | 链动小铺 | 【官方充值】卡充Gr0K Premium 30$质保30天订阅 | ¥200 | 代充 | 30天 | 15 | https://aiprice.club/market/shop/ldxp-aimfshop |
 | 全网最低批发ai账号店铺 | 独立站 | Grok·X·Cursor 三合一订阅 30美刀 Premium 月卡 | ¥200 | — | — | — | https://aiprice.club/market/shop/zhanghao66-com |
 | 小久 | 16688 | 【卡冲官方充值】美区 Gork Premium CDK | ¥200 | 卡密 | — | 129 | https://aiprice.club/market/shop/16688-xiaojiu |
+| 小久 | 独立站 | 【卡冲官方充值】美区 Grok Premium CDK | ¥200 | 卡密 | — | 179 | https://aiprice.club/market/shop/98-xj-com |
+| 沐风AI codex源头 诚招代理 | 链动小铺 | 【官方充值】卡充Gr0K Premium 30$质保30天订阅 | ¥200 | 代充 | 30天 | 14 | https://aiprice.club/market/shop/ldxp-aimfshop |
+| 小久 | 链动小铺 | 【卡冲官方充值】美区 Gork Premium CDK（质保三十天） | ¥200 | 卡密 | 30天 | 140 | https://aiprice.club/market/shop/ldxp-xiaojiuban |
+| KKfaka | 独立站 | 【卡冲官方充值】正价 Grok Premium CDK | ¥200 | 卡密 | — | 1 | https://aiprice.club/market/shop/kkfaka-xyz |
 | 小鸟 ai | 16688 | 【卡冲官方充值】美区 Gork Premium CDK | ¥202 | 卡密 | — | 129 | https://aiprice.club/market/shop/16688-kotori |
 | 水水ai小铺 | 16688 | 【卡冲官方充值】美区 Gork Premium CDK | ¥204 | 卡密 | — | 129 | https://aiprice.club/market/shop/16688-ss11 |
 | 幽羊 AI | 链动小铺 | 【旧版本】gro-Super 30刀 1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票 | ¥204 | — | 无质保 | 91 | https://aiprice.club/market/shop/ldxp-z65qs0qg |
-| 麦当蟹AI | 16688 | 【卡冲官方充值】美区 Gork Premium CDK | ¥204 | 卡密 | — | 130 | https://aiprice.club/market/shop/16688-maidangxie |
+| 麦当蟹AI | 16688 | 【卡冲官方充值】美区 Gork Premium CDK | ¥204 | 卡密 | — | 129 | https://aiprice.club/market/shop/16688-maidangxie |
 | LXY-全网最低ai店铺 | 独立站 | Grok·X·Cursor 三合一订阅 30美刀 Premium 月卡 | ¥204 | — | — | — | https://aiprice.club/market/shop/lxyai-top |
 | 云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡 | 16688 | 【卡冲官方充值】美区 Gork Premium CDK | ¥204 | 卡密 | — | 129 | https://aiprice.club/market/shop/16688-s751933 |
-| OneAiPss 商店【源头直供/招代理】 | 链动小铺 | xAi grk Premium $30 官方正规代充（独享原号 / 极速开通）grk全家桶三合一 | ¥205 | 代充 | — | 17 | https://aiprice.club/market/shop/ldxp-ludan |
+| OneAiPss 商店【源头直供/招代理】 | 链动小铺 | xAi grk Premium $30 grk全家桶三合一 | ¥205 | — | — | 28 | https://aiprice.club/market/shop/ldxp-ludan |
 | 天顺AI小站——全网最低价AI账号源头供货中心 | 独立站 | Grok·X·Cursor 三合一订阅 30美刀 Premium 月卡 | ¥206 | — | — | — | https://aiprice.club/market/shop/tsai888-top |
 | 土豆AI小铺 | 16688 | 【卡冲官方充值】美区 Gork Premium CDK | ¥206 | 卡密 | — | 129 | https://aiprice.club/market/shop/16688-s545395 |
 | 低价AI会员订阅，帮您省钱 | 16688 | 【旧版本】Gro-k-Super 30刀1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票 | ¥206 | — | 无质保 | 10 | https://aiprice.club/market/shop/16688-aizuidijia |

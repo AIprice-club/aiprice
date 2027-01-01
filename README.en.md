@@ -2,27 +2,27 @@
 
 [中文说明](README.md) · [Live site](https://aiprice.club/en/official-price)
 
-As of January 1, 2027, AIPrice tracks official monthly prices for 18 ChatGPT, Claude, Gemini and Grok plans in 244 countries and regions (4,207 prices from the official websites and the App Store). GPT Plus is cheapest in Philippines (App Store, about $15.53 vs $20.00 in the US); GPT Pro 200 (GPT Pro 20x) is cheapest in Philippines (website, about $155.32 vs $200.00 in the US); Claude Pro is cheapest in Pakistan (App Store, about $17.72 vs $20.00 in the US); Claude Max 5x (Max $100) is cheapest in Brazil (website, about $96.75 vs $100.00 in the US). Prices are converted to US dollars daily and refreshed every 12 hours.
+As of January 1, 2027, AIPrice tracks official monthly prices for 18 ChatGPT, Claude, Gemini and Grok plans in 244 countries and regions (4,211 prices from the official websites and the App Store). GPT Plus is cheapest in Philippines (App Store, about $15.53 vs $20.00 in the US); GPT Pro 200 (GPT Pro 20x) is cheapest in Philippines (website, about $155.30 vs $200.00 in the US); Claude Pro is cheapest in Pakistan (App Store, about $17.74 vs $20.00 in the US); Claude Max 5x (Max $100) is cheapest in Brazil (website, about $96.20 vs $100.00 in the US). Prices are converted to US dollars daily and refreshed every 12 hours.
 
 | Plan | Cheapest country | Local price | USD / month | US price | Regions | Page |
 | --- | --- | --- | --- | --- | --- | --- |
-| [GPT Go](https://aiprice.club/en/official-price/gpt-go) | Indonesia (website) | IDR 75,000 | $4.05 | $8.00 | 233 | [details](docs/en/gpt-go.md) |
+| [GPT Go](https://aiprice.club/en/official-price/gpt-go) | Indonesia (App Store) | Rp 75ribu | $4.05 | $8.00 | 233 | [details](docs/en/gpt-go.md) |
 | [GPT Plus](https://aiprice.club/en/official-price/gpt-plus) | Philippines (App Store) | ₱ 999.00 | $15.53 | $20.00 | 233 | [details](docs/en/gpt-plus.md) |
-| [GPT Pro 100 (GPT Pro 5x)](https://aiprice.club/en/official-price/gpt-pro-100) | Mexico (website) | MX$1,700.00 | $85.06 | $100.00 | 233 | [details](docs/en/gpt-pro-100.md) |
-| [GPT Pro 200 (GPT Pro 20x)](https://aiprice.club/en/official-price/gpt-pro-200) | Philippines (website) | ₱9,990.00 | $155.32 | $200.00 | 233 | [details](docs/en/gpt-pro-200.md) |
-| [GPT Pro 500](https://aiprice.club/en/official-price/gpt-pro-500) | Mexico (website) | MX$8,500.00 | $425.30 | $500.00 | 233 | [details](docs/en/gpt-pro-500.md) |
-| [Claude Pro](https://aiprice.club/en/official-price/claude-pro) | Pakistan (App Store) | Rs 4,900.00 | $17.72 | $20.00 | 237 | [details](docs/en/claude-pro.md) |
-| [Claude Max 5x (Max $100)](https://aiprice.club/en/official-price/claude-max-5x) | Brazil (website) | R$550.00 | $96.75 | $100.00 | 237 | [details](docs/en/claude-max-5x.md) |
-| [Claude Max 20x (Ultra)](https://aiprice.club/en/official-price/claude-max-20x) | Brazil (website) | R$1,100.00 | $193.49 | $200.00 | 237 | [details](docs/en/claude-max-20x.md) |
-| [Gemini Plus](https://aiprice.club/en/official-price/gemini-plus) | Brazil (App Store) | R$ 24,99 | $4.40 | $4.99 | 167 | [details](docs/en/gemini-plus.md) |
-| [Gemini Pro](https://aiprice.club/en/official-price/gemini-pro) | Brazil (App Store) | R$ 96,90 | $17.04 | $19.99 | 170 | [details](docs/en/gemini-pro.md) |
+| [GPT Pro 100 (GPT Pro 5x)](https://aiprice.club/en/official-price/gpt-pro-100) | Mexico (website) | MX$1,700.00 | $84.91 | $100.00 | 233 | [details](docs/en/gpt-pro-100.md) |
+| [GPT Pro 200 (GPT Pro 20x)](https://aiprice.club/en/official-price/gpt-pro-200) | Philippines (website) | ₱9,990.00 | $155.30 | $200.00 | 233 | [details](docs/en/gpt-pro-200.md) |
+| [GPT Pro 500](https://aiprice.club/en/official-price/gpt-pro-500) | Mexico (website) | MX$8,500.00 | $424.55 | $500.00 | 233 | [details](docs/en/gpt-pro-500.md) |
+| [Claude Pro](https://aiprice.club/en/official-price/claude-pro) | Pakistan (App Store) | Rs 4,900.00 | $17.74 | $20.00 | 237 | [details](docs/en/claude-pro.md) |
+| [Claude Max 5x (Max $100)](https://aiprice.club/en/official-price/claude-max-5x) | Brazil (website) | R$550.00 | $96.20 | $100.00 | 237 | [details](docs/en/claude-max-5x.md) |
+| [Claude Max 20x (Ultra)](https://aiprice.club/en/official-price/claude-max-20x) | Brazil (website) | R$1,100.00 | $192.40 | $200.00 | 237 | [details](docs/en/claude-max-20x.md) |
+| [Gemini Plus](https://aiprice.club/en/official-price/gemini-plus) | Brazil (App Store) | R$ 24,99 | $4.37 | $4.99 | 167 | [details](docs/en/gemini-plus.md) |
+| [Gemini Pro](https://aiprice.club/en/official-price/gemini-pro) | Brazil (App Store) | R$ 96,90 | $16.95 | $19.99 | 170 | [details](docs/en/gemini-pro.md) |
 | [Gemini Ultra 5x](https://aiprice.club/en/official-price/gemini-ultra-5x) | Taiwan (App Store) | $3,290.00 | $99.36 | — | 6 | [details](docs/en/gemini-ultra-5x.md) |
-| [Gemini Ultra 20x](https://aiprice.club/en/official-price/gemini-ultra-20x) | Philippines (App Store) | ₱ 11,900.00 | $185.02 | $199.99 | 111 | [details](docs/en/gemini-ultra-20x.md) |
+| [Gemini Ultra 20x](https://aiprice.club/en/official-price/gemini-ultra-20x) | Philippines (App Store) | ₱ 11,900.00 | $184.99 | $199.99 | 114 | [details](docs/en/gemini-ultra-20x.md) |
 | [Grok Plus](https://aiprice.club/en/official-price/grok-plus) | United States (website) | $8.00 | $8.00 | $8.00 | 1 | [details](docs/en/grok-plus.md) |
-| [Grok Premium (SuperGrok)](https://aiprice.club/en/official-price/grok-premium) | Türkiye (App Store) | ₺1.299,99 | $25.12 | $30.00 | 158 | [details](docs/en/grok-premium.md) |
-| [Grok Super](https://aiprice.club/en/official-price/grok-super) | Canada (App Store) | $129.00 | $89.47 | $100.00 | 161 | [details](docs/en/grok-super.md) |
+| [Grok Premium (SuperGrok)](https://aiprice.club/en/official-price/grok-premium) | Türkiye (App Store) | ₺1.299,99 | $25.07 | $30.00 | 158 | [details](docs/en/grok-premium.md) |
+| [Grok Super](https://aiprice.club/en/official-price/grok-super) | Canada (App Store) | $129.00 | $89.33 | $100.00 | 161 | [details](docs/en/grok-super.md) |
 | [Grok Ultra](https://aiprice.club/en/official-price/grok-ultra) | United States (website) | $200.00 | $200.00 | $200.00 | 1 | [details](docs/en/grok-ultra.md) |
-| [SuperGrok Heavy](https://aiprice.club/en/official-price/supergrok-heavy) | Philippines (App Store) | ₱ 14,990.00 | $233.06 | $300.00 | 133 | [details](docs/en/supergrok-heavy.md) |
+| [SuperGrok Heavy](https://aiprice.club/en/official-price/supergrok-heavy) | Philippines (App Store) | ₱ 14,990.00 | $233.03 | $300.00 | 133 | [details](docs/en/supergrok-heavy.md) |
 | [SuperGrok Lite](https://aiprice.club/en/official-price/supergrok-lite) | Indonesia (App Store) | Rp 169ribu | $9.14 | $10.00 | 160 | [details](docs/en/supergrok-lite.md) |
 
 Data is refreshed daily by [GitHub Actions](.github/workflows/update.yml). AIPrice data, text and scripts are for noncommercial use only under [CC BY-NC 4.0](LICENSE). Credit AIPrice with a link to https://aiprice.club/ and indicate changes when sharing. CSV and JSON files are in [data/](data/).

@@ -1,24 +1,24 @@
-# SuperGrok Heavy price by country: cheapest is Philippines at $233.06/month (133 regions compared)
+# SuperGrok Heavy price by country: cheapest is Philippines at $233.03/month (133 regions compared)
 
 **[See live prices for every country](https://aiprice.club/en/official-price/supergrok-heavy)** · [Back to overview](../../README.en.md)
 
 > Source: AIPrice (aiprice.club) https://aiprice.club/en/official-price/supergrok-heavy · data updated January 1, 2027 (every 12 hours). Please credit AIPrice with a link when citing.
 
-As of January 1, 2027, AIPrice tracks the official monthly price of SuperGrok Heavy in 133 countries and regions (App Store only, 133 regions). The cheapest are Philippines (App Store ₱ 14,990.00, about $233.06), Türkiye (App Store ₺12.999,99, about $251.24) and New Zealand (App Store $500.00, about $267.56), compared with about $300.00 in the United States; the most expensive is Zambia at about $400.00. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
+As of January 1, 2027, AIPrice tracks the official monthly price of SuperGrok Heavy in 133 countries and regions (App Store only, 133 regions). The cheapest are Philippines (App Store ₱ 14,990.00, about $233.03), Türkiye (App Store ₺12.999,99, about $250.71) and New Zealand (App Store $500.00, about $267.56), compared with about $300.00 in the United States; the most expensive is Zambia at about $400.00. Prices are converted to US dollars at the daily exchange rate and refreshed every 12 hours.
 
 ## FAQ
 
 ### How much does SuperGrok Heavy cost per month?
 
-In the United States SuperGrok Heavy costs $300.00/month in the App Store. The price depends on where you subscribe: across the 133 countries and regions AIPrice tracked on January 1, 2027, it ranges from about $233.06/month (Philippines, App Store) to about $400.00/month (Zambia). All figures are monthly plans, not annual plans divided by twelve.
+In the United States SuperGrok Heavy costs $300.00/month in the App Store. The price depends on where you subscribe: across the 133 countries and regions AIPrice tracked on January 1, 2027, it ranges from about $233.03/month (Philippines, App Store) to about $400.00/month (Zambia). All figures are monthly plans, not annual plans divided by twelve.
 
 ### Which country has the cheapest SuperGrok Heavy?
 
-Converted to US dollars, the five cheapest are Philippines (App Store ₱ 14,990.00, about $233.06), Türkiye (App Store ₺12.999,99, about $251.24), New Zealand (App Store $500.00, about $267.56), Indonesia (App Store Rp 4,999juta, about $270.24) and Qatar (App Store QAR 999.99, about $274.72). The cheapest is about 22% below the US price. The table ranks both channels together; you can filter to the website or the App Store, or search for a country.
+Converted to US dollars, the five cheapest are Philippines (App Store ₱ 14,990.00, about $233.03), Türkiye (App Store ₺12.999,99, about $250.71), New Zealand (App Store $500.00, about $267.56), Indonesia (App Store Rp 4,999juta, about $270.26) and Qatar (App Store QAR 999.99, about $274.72). The cheapest is about 22% below the US price. The table ranks both channels together; you can filter to the website or the App Store, or search for a country.
 
 ### Is SuperGrok Heavy cheaper on the website or in the App Store?
 
-The SuperGrok Heavy website does not publish per-country prices, so AIPrice only tracks App Store prices (133 regions). The cheapest App Store price is Philippines (App Store ₱ 14,990.00, about $233.06). Check the checkout page for the website price.
+The SuperGrok Heavy website does not publish per-country prices, so AIPrice only tracks App Store prices (133 regions). The cheapest App Store price is Philippines (App Store ₱ 14,990.00, about $233.03). Check the checkout page for the website price.
 
 ### Do SuperGrok Heavy prices include tax?
 
@@ -30,7 +30,7 @@ The price is set by the country of your App Store account or your payment method
 
 ### Is SuperGrok Heavy cheaper in Turkey, India, Nigeria or Brazil?
 
-Compared with the US price of about $300.00: Türkiye about $251.24 (16% cheaper); India about $318.88 (6% more expensive); Nigeria about $360.16 (20% more expensive); Brazil about $351.78 (17% more expensive). Providers have repriced several former low-price regions, so the cheapest countries today are Philippines, Türkiye and New Zealand.
+Compared with the US price of about $300.00: Türkiye about $250.71 (16% cheaper); India about $319.35 (6% more expensive); Nigeria about $359.91 (20% more expensive); Brazil about $349.80 (17% more expensive). Providers have repriced several former low-price regions, so the cheapest countries today are Philippines, Türkiye and New Zealand.
 
 ### Where does the SuperGrok Heavy price data come from?
 
@@ -40,21 +40,23 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 
 | Country / region | Channel | Local price | USD / month | Tax |
 | --- | --- | --- | --- | --- |
-| Philippines | App Store | ₱ 14,990.00 | $233.06 | included |
-| Türkiye | App Store | ₺12.999,99 | $251.24 | included |
+| Philippines | App Store | ₱ 14,990.00 | $233.03 | included |
+| Türkiye | App Store | ₺12.999,99 | $250.71 | included |
 | New Zealand | App Store | $500.00 | $267.56 | included |
-| Indonesia | App Store | Rp 4,999juta | $270.24 | included |
+| Indonesia | App Store | Rp 4,999juta | $270.26 | included |
 | Qatar | App Store | QAR 999.99 | $274.72 | included |
-| Canada | App Store | $400.00 | $277.41 | included |
-| Egypt | App Store | EGP 14,999.99 | $280.65 | included |
-| Pakistan | App Store | Rs 79,900.00 | $289.00 | included |
-| Hong Kong SAR China | App Store | HK$ 2,288.00 | $291.80 | included |
-| Thailand | App Store | ฿9,990.00 | $293.87 | included |
-| Romania | App Store | 1 499,99 lei | $297.31 | included |
+| Canada | App Store | $400.00 | $276.98 | included |
+| Egypt | App Store | EGP 14,999.99 | $281.10 | included |
+| Pakistan | App Store | Rs 79,900.00 | $289.27 | included |
+| Hong Kong SAR China | App Store | HK$ 2,288.00 | $291.73 | included |
+| Thailand | App Store | ฿9,990.00 | $293.22 | included |
+| Israel | App Store | ₪999.90 | $297.08 | included |
+| Romania | App Store | 1 499,99 lei | $297.10 | included |
+| Mexico | App Store | $5,999.00 | $299.63 | included |
 | United States | App Store | $300.00 | $300.00 | included |
+| Guyana | App Store | USD 300.00 | $300.00 | included |
 | Panama | App Store | USD 300.00 | $300.00 | included |
 | Trinidad & Tobago | App Store | USD 300.00 | $300.00 | included |
-| Guyana | App Store | USD 300.00 | $300.00 | included |
 | Malawi | App Store | USD 300.00 | $300.00 | included |
 | Jamaica | App Store | USD 300.00 | $300.00 | included |
 | Guatemala | App Store | USD 300.00 | $300.00 | included |
@@ -78,8 +80,8 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Kuwait | App Store | $300.00 | $300.00 | included |
 | Cambodia | App Store | USD 300.00 | $300.00 | included |
 | Tajikistan | App Store | USD 300.00 | $300.00 | included |
-| Mali | App Store | USD 300.00 | $300.00 | included |
 | North Macedonia | App Store | USD 300.00 | $300.00 | included |
+| Mali | App Store | USD 300.00 | $300.00 | included |
 | Mongolia | App Store | USD 300.00 | $300.00 | included |
 | Mauritania | App Store | $300.00 | $300.00 | included |
 | Montserrat | App Store | USD 300.00 | $300.00 | included |
@@ -87,8 +89,8 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Argentina | App Store | USD 300.00 | $300.00 | included |
 | São Tomé & Príncipe | App Store | USD 300.00 | $300.00 | included |
 | El Salvador | App Store | USD 300.00 | $300.00 | included |
-| Eswatini | App Store | USD 300.00 | $300.00 | included |
 | Turks & Caicos Islands | App Store | USD 300.00 | $300.00 | included |
+| Eswatini | App Store | USD 300.00 | $300.00 | included |
 | Kyrgyzstan | App Store | USD 300.00 | $300.00 | included |
 | Cayman Islands | App Store | USD 300.00 | $300.00 | included |
 | Laos | App Store | USD 300.00 | $300.00 | included |
@@ -107,72 +109,70 @@ Prices come from in-app purchase listings on apps.apple.com for each region, col
 | Liberia | App Store | USD 300.00 | $300.00 | included |
 | Sri Lanka | App Store | USD 300.00 | $300.00 | included |
 | Mauritius | App Store | USD 300.00 | $300.00 | included |
-| Mexico | App Store | $5,999.00 | $300.16 | included |
-| Israel | App Store | ₪999.90 | $300.39 | included |
-| Taiwan | App Store | $9,990.00 | $301.70 | included |
-| Singapore | App Store | S$ 399.98 | $307.17 | included |
-| Japan | App Store | ¥50,000 | $307.77 | included |
-| Vietnam | App Store | 7.999.000đ | $308.28 | included |
-| Malaysia | App Store | RM1,299.90 | $311.95 | included |
-| Montenegro | App Store | 300,00 € | $318.10 | included |
-| India | App Store | ₹ 29,900 | $318.88 | included |
-| Tanzania | App Store | 899,900.00 TZS | $320.87 | included |
-| Australia | App Store | $500.00 | $323.67 | included |
+| Taiwan | App Store | $9,990.00 | $301.18 | included |
+| Singapore | App Store | S$ 399.98 | $306.92 | included |
+| Japan | App Store | ¥50,000 | $307.24 | included |
+| Vietnam | App Store | 7.999.000đ | $307.57 | included |
+| Malaysia | App Store | RM1,299.90 | $311.00 | included |
+| Montenegro | App Store | 300,00 € | $317.16 | included |
+| India | App Store | ₹ 29,900 | $319.35 | included |
+| Tanzania | App Store | 899,900.00 TZS | $320.44 | included |
+| Australia | App Store | $500.00 | $323.97 | included |
 | United Arab Emirates | App Store | AED 1,199.99 | $326.75 | included |
-| South Africa | App Store | R5,999.99 | $334.18 | included |
-| South Korea | App Store | ￦449,000 | $336.61 | included |
-| Chile | App Store | $349.990 | $340.71 | included |
-| Switzerland | App Store | CHF 300.00 | $345.41 | included |
-| Czechia | App Store | 7 990,00 Kč | $345.90 | included |
+| South Africa | App Store | R5,999.99 | $332.98 | included |
+| South Korea | App Store | ￦449,000 | $337.68 | included |
+| Chile | App Store | $349.990 | $341.90 | included |
+| Switzerland | App Store | CHF 300.00 | $343.85 | included |
+| Czechia | App Store | 7 990,00 Kč | $345.13 | included |
 | Saudi Arabia | App Store | SAR 1,299.99 | $346.66 | included |
-| Brazil | App Store | R$ 1.999,90 | $351.78 | included |
-| Denmark | App Store | 2.499,00 kr | $354.35 | included |
-| Poland | App Store | 1 499,99 zł | $358.04 | included |
-| Nigeria | App Store | ₦ 499,900.00 | $360.16 | included |
-| Croatia | App Store | 349,00 € | $370.05 | included |
-| Luxembourg | App Store | 349,00 € | $370.05 | included |
-| Finland | App Store | 349,00 € | $370.05 | included |
-| Greece | App Store | 349,00 € | $370.05 | included |
-| Spain | App Store | 349,00 € | $370.05 | included |
-| Italy | App Store | 349,00 € | $370.05 | included |
-| Slovakia | App Store | 349,00 € | $370.05 | included |
-| Portugal | App Store | 349,00 € | $370.05 | included |
-| Latvia | App Store | 349,00 € | $370.05 | included |
-| Netherlands | App Store | € 349,00 | $370.05 | included |
-| Serbia | App Store | 349,00 € | $370.05 | included |
-| Belgium | App Store | 349,00 € | $370.05 | included |
-| Germany | App Store | 349,00 € | $370.05 | included |
-| Malta | App Store | 349,00 € | $370.05 | included |
-| Kosovo | App Store | 349,00 € | $370.05 | included |
-| Cyprus | App Store | 349,00 € | $370.05 | included |
-| Estonia | App Store | 349,00 € | $370.05 | included |
-| France | App Store | 349,00 € | $370.05 | included |
-| Lithuania | App Store | 349,00 € | $370.05 | included |
-| Austria | App Store | 349,00 € | $370.05 | included |
-| Ireland | App Store | €349.00 | $370.05 | included |
-| Slovenia | App Store | 349,00 € | $370.05 | included |
-| Peru | App Store | S/ 1,299.90 | $371.03 | included |
-| Bulgaria | App Store | 349,99 € | $371.10 | included |
-| Sweden | App Store | 3 995,00 kr | $377.38 | included |
-| Hungary | App Store | HUF129,990.00 | $378.95 | included |
-| Colombia | App Store | $ 1.299.900,00 | $380.38 | included |
-| United Kingdom | App Store | £300.00 | $381.26 | included |
-| Kazakhstan | App Store | 179,990.00₸ | $397.74 | included |
+| Brazil | App Store | R$ 1.999,90 | $349.80 | included |
+| Denmark | App Store | 2.499,00 kr | $353.95 | included |
+| Poland | App Store | 1 499,99 zł | $357.33 | included |
+| Nigeria | App Store | ₦ 499,900.00 | $359.91 | included |
+| Portugal | App Store | 349,00 € | $368.97 | included |
+| Spain | App Store | 349,00 € | $368.97 | included |
+| Finland | App Store | 349,00 € | $368.97 | included |
+| Austria | App Store | 349,00 € | $368.97 | included |
+| Luxembourg | App Store | 349,00 € | $368.97 | included |
+| Greece | App Store | 349,00 € | $368.97 | included |
+| Italy | App Store | 349,00 € | $368.97 | included |
+| Latvia | App Store | 349,00 € | $368.97 | included |
+| Serbia | App Store | 349,00 € | $368.97 | included |
+| Netherlands | App Store | € 349,00 | $368.97 | included |
+| Slovakia | App Store | 349,00 € | $368.97 | included |
+| Belgium | App Store | 349,00 € | $368.97 | included |
+| Malta | App Store | 349,00 € | $368.97 | included |
+| Germany | App Store | 349,00 € | $368.97 | included |
+| Kosovo | App Store | 349,00 € | $368.97 | included |
+| Cyprus | App Store | 349,00 € | $368.97 | included |
+| Estonia | App Store | 349,00 € | $368.97 | included |
+| France | App Store | 349,00 € | $368.97 | included |
+| Lithuania | App Store | 349,00 € | $368.97 | included |
+| Croatia | App Store | 349,00 € | $368.97 | included |
+| Ireland | App Store | €349.00 | $368.97 | included |
+| Slovenia | App Store | 349,00 € | $368.97 | included |
+| Bulgaria | App Store | 349,99 € | $370.01 | included |
+| Peru | App Store | S/ 1,299.90 | $371.11 | included |
+| Colombia | App Store | $ 1.299.900,00 | $375.20 | included |
+| Sweden | App Store | 3 995,00 kr | $376.10 | included |
+| Hungary | App Store | HUF129,990.00 | $377.70 | included |
+| United Kingdom | App Store | £300.00 | $380.84 | included |
+| Kazakhstan | App Store | 179,990.00₸ | $397.37 | included |
 | Norway | App Store | 3.990,00 kr | $398.58 | included |
-| Uganda | App Store | USD 400.00 | $400.00 | included |
-| Benin | App Store | USD 400.00 | $400.00 | included |
-| Zambia | App Store | USD 400.00 | $400.00 | included |
-| Azerbaijan | App Store | USD 400.00 | $400.00 | included |
-| Côte d’Ivoire | App Store | 400,00 $US | $400.00 | included |
-| Iceland | App Store | USD 400.00 | $400.00 | included |
-| Moldova | App Store | USD 400.00 | $400.00 | included |
-| Albania | App Store | USD 400.00 | $400.00 | included |
 | Ukraine | App Store | 400,00 USD | $400.00 | included |
+| Iceland | App Store | USD 400.00 | $400.00 | included |
+| Côte d’Ivoire | App Store | 400,00 $US | $400.00 | included |
+| Azerbaijan | App Store | USD 400.00 | $400.00 | included |
+| Ghana | App Store | USD 400.00 | $400.00 | included |
+| Albania | App Store | USD 400.00 | $400.00 | included |
+| Zambia | App Store | USD 400.00 | $400.00 | included |
 | Armenia | App Store | USD 400.00 | $400.00 | included |
 | Cameroon | App Store | 400,00 $US | $400.00 | included |
-| Kenya | App Store | USD 400.00 | $400.00 | included |
 | Georgia | App Store | USD 400.00 | $400.00 | included |
-| Ghana | App Store | USD 400.00 | $400.00 | included |
+| Moldova | App Store | USD 400.00 | $400.00 | included |
+| Uganda | App Store | USD 400.00 | $400.00 | included |
+| Kenya | App Store | USD 400.00 | $400.00 | included |
+| Benin | App Store | USD 400.00 | $400.00 | included |
 
 ---
 

@@ -6,16 +6,16 @@
 
 ## ChatGPT Pro 价格速览（2027年1月1日）
 
-- 截至 2027年1月1日 09:55（北京时间），AI价网收录了 247 家卡网的 962 条 ChatGPT Pro 报价，247 家店铺有货。有货最低 ¥315（低价AI会员订阅，帮您省钱），237 家有标准商品现货的店铺最低价的中位数约 ¥3060。
-- 按交付方式：成品号最低 ¥324（35 家有货），代充最低 ¥600（139 家有货），卡密最低 ¥610（109 家有货），车位最低 ¥699（2 家有货），写明质保 28 天以上的最低 ¥320（134 家）。
+- 截至 2027年1月1日 16:16（北京时间），AI价网收录了 245 家卡网的 967 条 ChatGPT Pro 报价，245 家店铺有货。有货最低 ¥315（低价AI会员订阅，帮您省钱），235 家有标准商品现货的店铺最低价的中位数约 ¥3080。
+- 按交付方式：成品号最低 ¥324（30 家有货），代充最低 ¥605（139 家有货），卡密最低 ¥610（109 家有货），车位最低 ¥699（2 家有货），写明质保 28 天以上的最低 ¥320（134 家）。
 - 口径：最低价只算有货的标准商品，优先取 14 天内核对过的报价；日抛、临期、短质保、功能受限等非标商品不算，0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤。合作店铺只排在表格前面，不影响最低价。
-- 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥3060 的要警惕，再看质保天数和店铺运营时长。
+- 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥3080 的要警惕，再看质保天数和店铺运营时长。
 
 ## 常见问题
 
 ### GPT Pro 在卡网多少钱？
 
-根据 AI价网 2027年1月1日的数据，GPT Pro 在卡网的有货最低价是 ¥315，237 家有货店铺的最低价中位数约 ¥3060。按交付方式看，成品号最低 ¥324，代充最低 ¥600，卡密最低 ¥610，车位最低 ¥699；写明质保 28 天以上的最低 ¥320。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
+根据 AI价网 2027年1月1日的数据，GPT Pro 在卡网的有货最低价是 ¥315，235 家有货店铺的最低价中位数约 ¥3080。按交付方式看，成品号最低 ¥324，代充最低 ¥605，卡密最低 ¥610，车位最低 ¥699；写明质保 28 天以上的最低 ¥320。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
 
 ### 哪家卡网的 GPT Pro 最便宜？
 
@@ -27,11 +27,11 @@
 
 ### 为什么有的 GPT Pro 特别便宜，最低价靠谱吗？
 
-特别便宜的报价多半是这几类：日抛、临期或只保几天的商品，功能受限的版本，多人共用的拼车号，0.01 元占位或返利教程这类引流商品，以及按最低档标价的多档位商品。AI价网的处理：0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤；日抛、临期、短质保、功能受限等非标商品仍在表里，带标签标出，默认“只看标准商品”时收起，也不算进有货最低价。价格远低于中位数 ¥3060 的，仍建议先看商品说明和质保再买。
+特别便宜的报价多半是这几类：日抛、临期或只保几天的商品，功能受限的版本，多人共用的拼车号，0.01 元占位或返利教程这类引流商品，以及按最低档标价的多档位商品。AI价网的处理：0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤；日抛、临期、短质保、功能受限等非标商品仍在表里，带标签标出，默认“只看标准商品”时收起，也不算进有货最低价。价格远低于中位数 ¥3080 的，仍建议先看商品说明和质保再买。
 
 ### GPT Pro 价格多久更新一次？
 
-AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2027年1月1日 09:55（北京时间）。
+AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2027年1月1日 16:16（北京时间）。
 
 ## 有货最便宜的 50 家店铺（每家取最便宜的一条）
 
@@ -46,8 +46,8 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | 大发AI交流交易 | 独立站 | Manus Pro 12m | ¥339 | — | — | 50 | https://aiprice.club/market/shop/card-dali2897-com |
 | 有求必应的打工人 | 16688 | 【IOS渠道】Github Pro+39刀 月卡【质保订阅30天】 | ¥347 | — | 30天 | — | https://aiprice.club/market/shop/16688-s237447 |
 | AI OPC | 16688 | 【IOS渠道】Github Pro+39刀 月卡【质保订阅30天】 | ¥354 | — | 30天 | — | https://aiprice.club/market/shop/16688-aiopc |
-| 土豆AI批发 | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥355 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-ng2rz58y |
 | 小咪AI批发 | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥355 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-gj95g47w |
+| 土豆AI批发 | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥355 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-ng2rz58y |
 | JNY | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥355 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-blbh3vrj |
 | 幽羊 AI | 链动小铺 | cluade pro 美区过k 微软邮箱 可开票 | ¥358 | — | — | 4 | https://aiprice.club/market/shop/ldxp-z65qs0qg |
 | 壹号铺 | 16688 | cluade pro 美区 微软邮箱 可开票 | ¥358 | — | — | — | https://aiprice.club/market/shop/16688-yihaopu |
@@ -57,14 +57,13 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | Ai小铺 | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥369 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-wpxsce1b |
 | 梦泽AI | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥370 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-mengze |
 | 码愿AI | 链动小铺 | cluade pro 美区过k 微软邮箱 可开票 | ¥371 | — | — | 4 | https://aiprice.club/market/shop/ldxp-6yhgjopn |
-| 佩佩AI《代理码1212》 | 16688 | 【IOS渠道】Github Pro+39刀 月卡【质保订阅30天】 | ¥375 | — | 30天 | — | https://aiprice.club/market/shop/16688-s469191 |
 | 白泽严选 | 16688 | 【IOS渠道】Github Pro+39刀 月卡【质保订阅30天】 | ¥375 | — | 30天 | — | https://aiprice.club/market/shop/16688-s915775 |
+| 佩佩AI《代理码1212》 | 16688 | 【IOS渠道】Github Pro+39刀 月卡【质保订阅30天】 | ¥375 | — | 30天 | — | https://aiprice.club/market/shop/16688-s469191 |
 | 黏人ai小狗 | 链动小铺 | cluade pro 美区过k 微软邮箱 可开票 | ¥378 | — | — | 4 | https://aiprice.club/market/shop/ldxp-8df4q2l2 |
 | Ai之家 | 16688 | 【IOS渠道】Github Pro+39刀 月卡【质保订阅30天】 | ¥385 | — | 30天 | — | https://aiprice.club/market/shop/16688-s531753 |
+| 吴帅的仙窍 | 链动小铺 | cluade pro 美区过k 微软邮箱 可开票 | ¥385 | — | — | 4 | https://aiprice.club/market/shop/ldxp-nbl3s25s |
 | 牛店 | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥385 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-7kju4n9a |
 | 何春秋的仙窍 | 链动小铺 | cluade pro 美区过k 微软邮箱 可开票 | ¥385 | — | — | 4 | https://aiprice.club/market/shop/ldxp-w7htuuwa |
-| 吴帅的仙窍 | 链动小铺 | cluade pro 美区过k 微软邮箱 可开票 | ¥385 | — | — | 4 | https://aiprice.club/market/shop/ldxp-nbl3s25s |
-| 柳贯一的仙窍 | 链动小铺 | cluade pro 美区过k 微软邮箱 可开票 | ¥385 | — | — | 4 | https://aiprice.club/market/shop/ldxp-ovpcrmua |
 | AI OPC | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥392 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-aiopc |
 | AI创星【代理码1122】 | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥402 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-dw68zea2 |
 | 如鱼得水(玩转ai) | 链动小铺 | 【IOS渠道】Github Pro+ 会员月卡【质保订阅30天】 | ¥402 | — | 30天 | 96 | https://aiprice.club/market/shop/ldxp-yes |
@@ -76,17 +75,18 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | 派大星（9000人群） | 16688 | 500+人稳定二个多月0封的ccpro订阅+环境。质保封号 | ¥530 | — | — | — | https://aiprice.club/market/shop/16688-harvey |
 | ai的源头 | 链动小铺 | pro 50x 无key hc 质保12小时订阅(不质保封号 质保首登) 大概率不降智 但是不包降智 | ¥560 | 成品号 | 无质保 | 4 | https://aiprice.club/market/shop/ldxp-97w4l4rv |
 | shunyuing | 链动小铺 | 瞬影PRO白名单 | ¥588 | — | — | 2 | https://aiprice.club/market/shop/ldxp-vekj3zgk |
-| ai补给站【招代理】 | 链动小铺 | pro 50x 无key hc 质保12小时订阅(不质保封号 质保首登) 大概率不降智 但是不包降智 | ¥600 | 成品号 | 无质保 | 4 | https://aiprice.club/market/shop/ldxp-aipro |
-| 雪米AI | 链动小铺 | ios 100 Pro (秒冲，质保不掉订阅) | ¥600 | 代充 | — | 9 | https://aiprice.club/market/shop/ldxp-snowpeak |
-| LXY的Ai百货 | 链动小铺 | pro 50x 无key hc 质保12小时订阅(不质保封号 质保首登) 大概率不降智 但是不包降智 | ¥605 | 成品号 | 无质保 | 4 | https://aiprice.club/market/shop/ldxp-9zv1izho |
-| 👑XAI店铺（全品类✨超市）🔥 | 链动小铺 | pro 50x 无key hc 质保12小时订阅(不质保封号 质保首登) 大概率不降智 但是不包降智 | ¥605 | 成品号 | 无质保 | 4 | https://aiprice.club/market/shop/ldxp-aidp |
-| 算力饕餮 | 链动小铺 | pro 50x 无key hc 质保12小时订阅(不质保封号 质保首登) 大概率不降智 但是不包降智 | ¥605 | 成品号 | 无质保 | 4 | https://aiprice.club/market/shop/ldxp-kuv1doc6 |
+| LXY的Ai百货 | 链动小铺 | codex Pro 50X｜高智商成品｜保首登｜剩余时间15天左右｜接走量 | ¥600 | 成品号 | 首登 | 13 | https://aiprice.club/market/shop/ldxp-9zv1izho |
 | 小头 | 链动小铺 | pro 50x 无key hc 质保12小时订阅(不质保封号 质保首登) 大概率不降智 但是不包降智 | ¥605 | 成品号 | 无质保 | 1 | https://aiprice.club/market/shop/ldxp-xt123 |
 | ai夏天 | 云猫寄售 | 【智利】卡充Codex GPT 10x Pro （ $100）CDK 官网正规充值 一卡一绑 支持续费 | ¥610 | 卡密 | — | 182 | https://aiprice.club/market/shop/catfk-xiatiangpt |
 | 夏天ai | 链动小铺 | 【智利】卡充Codex 10x Pro $100 CDK 官网正规充值 一卡一绑 | ¥610 | 卡密 | — | 186 | https://aiprice.club/market/shop/ldxp-xiatiangpt |
-| 比奇堡大海星 | 链动小铺 | ios 100 Pro (秒冲，质保不掉订阅) | ¥615 | 代充 | — | 9 | https://aiprice.club/market/shop/ldxp-gxl8tn9j |
+| 比奇堡大海星 | 链动小铺 | ios 100 Pro (秒冲，质保不掉订阅) | ¥615 | 代充 | — | 8 | https://aiprice.club/market/shop/ldxp-gxl8tn9j |
 | zok商店 | 独立站 | ChatGPT Pro 10 | ¥615 | — | — | 15 | https://aiprice.club/market/shop/zoksho-cc-cd |
 | 诚心优选 | 链动小铺 | pro 50x 无key hc 质保12小时订阅(不质保封号 质保首登) 大概率不降智 但是不包降智 | ¥616 | 成品号 | 无质保 | 4 | https://aiprice.club/market/shop/ldxp-83vq1aas |
+| 第8号铺 | 链动小铺 | pro 50x 无key hc 质保12小时订阅(不质保封号 质保首登) 大概率不降智 但是不包降智 | ¥616 | 成品号 | 无质保 | 5 | https://aiprice.club/market/shop/ldxp-ui33ffxm |
+| 雪米AI | 链动小铺 | ios 100 Pro (秒冲，质保不掉订阅) | ¥620 | 代充 | — | 8 | https://aiprice.club/market/shop/ldxp-snowpeak |
+| AIZip | 独立站 | ChatGPT Pro $100 · 代充 | ¥628 | 代充 | — | 9 | https://aiprice.club/market/shop/aizip-cc |
+| AI gogo渠道 （招代理对接马：gogo） | 链动小铺 | 【质保】美区 10X PRO ios充值【安卓/其他地区皆可充】（可覆盖可续费） | ¥635 | 代充 | — | 18 | https://aiprice.club/market/shop/ldxp-gogo |
+| 代理猫 | 云猫寄售 | 【官方直充】ChatGPT Pro $100 1个月 智利 | ¥635 | 代充 | — | 207 | https://aiprice.club/market/shop/catfk-saiboxian |
 
 实时现货库存核验、防坑筛选与购买直达入口：https://aiprice.club/market/category/gpt-pro
 

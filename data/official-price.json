@@ -2,7 +2,7 @@
   "source": "https://aiprice.club/",
   "license": "CC BY-NC 4.0（署名 AI价网，https://aiprice.club/；仅限非商业使用）",
   "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "updated_at": "2027-01-01T09:52:49+08:00",
+  "updated_at": "2027-01-01T16:16:46+08:00",
   "count": 18,
   "fields": [
     "date",
@@ -37,8 +37,8 @@
       "plan": "GPT Pro 100 (GPT Pro 5x)",
       "url": "https://aiprice.club/official-price/gpt-pro-100",
       "us_price": "$100.00（约 ¥668）",
-      "cheapest_region": "墨西哥官网 MX$1,700.00（约 ¥568）",
-      "cheapest_cny": 568,
+      "cheapest_region": "墨西哥官网 MX$1,700.00（约 ¥567）",
+      "cheapest_cny": 567,
       "regions": 233
     },
     {
@@ -55,8 +55,8 @@
       "plan": "GPT Pro 500",
       "url": "https://aiprice.club/official-price/gpt-pro-500",
       "us_price": "$500.00（约 ¥3338）",
-      "cheapest_region": "墨西哥官网 MX$8,500.00（约 ¥2839）",
-      "cheapest_cny": 2839,
+      "cheapest_region": "墨西哥官网 MX$8,500.00（约 ¥2834）",
+      "cheapest_cny": 2834,
       "regions": 233
     },
     {
@@ -73,8 +73,8 @@
       "plan": "Claude Max 5x (Max $100)",
       "url": "https://aiprice.club/official-price/claude-max-5x",
       "us_price": "$100.00（约 ¥668）",
-      "cheapest_region": "巴西官网 R$550.00（约 ¥646）",
-      "cheapest_cny": 646,
+      "cheapest_region": "巴西官网 R$550.00（约 ¥642）",
+      "cheapest_cny": 642,
       "regions": 237
     },
     {
@@ -82,8 +82,8 @@
       "plan": "Claude Max 20x (Ultra)",
       "url": "https://aiprice.club/official-price/claude-max-20x",
       "us_price": "$200.00（约 ¥1335）",
-      "cheapest_region": "巴西官网 R$1,100.00（约 ¥1292）",
-      "cheapest_cny": 1292,
+      "cheapest_region": "巴西官网 R$1,100.00（约 ¥1285）",
+      "cheapest_cny": 1285,
       "regions": 237
     },
     {
@@ -100,8 +100,8 @@
       "plan": "Gemini Pro",
       "url": "https://aiprice.club/official-price/gemini-pro",
       "us_price": "$19.99（约 ¥133）",
-      "cheapest_region": "巴西 App Store R$ 96,90（约 ¥114）",
-      "cheapest_cny": 114,
+      "cheapest_region": "巴西 App Store R$ 96,90（约 ¥113）",
+      "cheapest_cny": 113,
       "regions": 170
     },
     {
@@ -120,7 +120,7 @@
       "us_price": "$199.99（约 ¥1335）",
       "cheapest_region": "菲律宾 App Store ₱ 11,900.00（约 ¥1235）",
       "cheapest_cny": 1235,
-      "regions": 111
+      "regions": 114
     },
     {
       "date": "2027-01-01",
@@ -136,8 +136,8 @@
       "plan": "Grok Premium (SuperGrok)",
       "url": "https://aiprice.club/official-price/grok-premium",
       "us_price": "$30.00（约 ¥200）",
-      "cheapest_region": "土耳其 App Store ₺1.299,99（约 ¥168）",
-      "cheapest_cny": 168,
+      "cheapest_region": "土耳其 App Store ₺1.299,99（约 ¥167）",
+      "cheapest_cny": 167,
       "regions": 158
     },
     {
@@ -145,8 +145,8 @@
       "plan": "Grok Super",
       "url": "https://aiprice.club/official-price/grok-super",
       "us_price": "$100.00（约 ¥668）",
-      "cheapest_region": "加拿大 App Store $129.00（约 ¥597）",
-      "cheapest_cny": 597,
+      "cheapest_region": "加拿大 App Store $129.00（约 ¥596）",
+      "cheapest_cny": 596,
       "regions": 161
     },
     {

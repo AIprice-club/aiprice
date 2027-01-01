@@ -6,9 +6,9 @@
 
 ## Claude Max 20x 价格速览（2027年1月1日）
 
-- 截至 2027年1月1日 09:51（北京时间），AI价网收录了 273 家卡网的 1012 条 Claude Max 20x 报价，273 家店铺有货。有货最低 ¥1400（基德小铺），271 家有标准商品现货的店铺最低价的中位数约 ¥1800。
-- 按交付方式：成品号最低 ¥1400（113 家有货），代充最低 ¥1400（218 家有货），卡密最低 ¥1600（4 家有货），写明质保 28 天以上的最低 ¥1400（187 家）。
-- 官方订阅最便宜的是巴西（官网），折合约 ¥1292/月；美区（官网）约 ¥1335/月；卡网有货最低 ¥1400。
+- 截至 2027年1月1日 16:15（北京时间），AI价网收录了 274 家卡网的 1014 条 Claude Max 20x 报价，274 家店铺有货。有货最低 ¥1400（基德小铺），272 家有标准商品现货的店铺最低价的中位数约 ¥1800。
+- 按交付方式：成品号最低 ¥1400（114 家有货），代充最低 ¥1400（219 家有货），卡密最低 ¥1600（4 家有货），写明质保 28 天以上的最低 ¥1400（188 家）。
+- 官方订阅最便宜的是巴西（官网），折合约 ¥1285/月；美区（官网）约 ¥1335/月；卡网有货最低 ¥1400。
 - 口径：最低价只算有货的标准商品，优先取 14 天内核对过的报价；日抛、临期、短质保、功能受限等非标商品不算，0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤。合作店铺只排在表格前面，不影响最低价。
 - 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥1800 的要警惕，再看质保天数和店铺运营时长。
 
@@ -20,7 +20,7 @@
 
 ### Claude Max 20x 在卡网多少钱？
 
-根据 AI价网 2027年1月1日的数据，Claude Max 20x 在卡网的有货最低价是 ¥1400，271 家有货店铺的最低价中位数约 ¥1800。按交付方式看，成品号最低 ¥1400，代充最低 ¥1400，卡密最低 ¥1600；写明质保 28 天以上的最低 ¥1400。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
+根据 AI价网 2027年1月1日的数据，Claude Max 20x 在卡网的有货最低价是 ¥1400，272 家有货店铺的最低价中位数约 ¥1800。按交付方式看，成品号最低 ¥1400，代充最低 ¥1400，卡密最低 ¥1600；写明质保 28 天以上的最低 ¥1400。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
 
 ### 哪家卡网的 Claude Max 20x 最便宜？
 
@@ -28,7 +28,7 @@
 
 ### Claude Max 20x 卡网和官方订阅哪个便宜？
 
-官方订阅最便宜的地区是巴西，折合约 ¥1292/月，美区约 ¥1335/月；卡网有货最低 ¥1400。卡网通常更便宜，但官方渠道账号归属更清晰，可按自己的风险偏好选择。
+官方订阅最便宜的地区是巴西，折合约 ¥1285/月，美区约 ¥1335/月；卡网有货最低 ¥1400。卡网通常更便宜，但官方渠道账号归属更清晰，可按自己的风险偏好选择。
 
 ### 买 Claude Max 20x 怎么挑靠谱的卡网店铺？
 
@@ -40,7 +40,7 @@
 
 ### Claude Max 20x 价格多久更新一次？
 
-AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2027年1月1日 09:51（北京时间）。
+AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2027年1月1日 16:15（北京时间）。
 
 ## 有货最便宜的 50 家店铺（每家取最便宜的一条）
 
@@ -63,10 +63,10 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | Aisou智充 | 独立站 | Claude Max 20X 充值月卡 (美区卡付) | ¥1460 | 代充 | — | — | https://aiprice.club/market/shop/aisou-pro |
 | 大树AI | 16688 | 【卡冲官方充值】Claude max20x | ¥1460 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s346613 |
 | 嘟嘟AI很给力 | 16688 | 【卡冲官方充值】Claude max20x | ¥1465 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s454502 |
-| 团团店铺 | 链动小铺 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1470 | 代充 | 30天 | 30 | https://aiprice.club/market/shop/ldxp-9chtn3oq |
-| LXY的Ai百货 | 链动小铺 | 【主站自营】必读商品介绍｜Claude Max 20x 直充｜当前卡网仅展示不发货，前往主站拍 | ¥1470 | 代充 | — | 99 | https://aiprice.club/market/shop/ldxp-9zv1izho |
-| 土豆AI批发 | 链动小铺 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1470 | 代充 | 30天 | 30 | https://aiprice.club/market/shop/ldxp-ng2rz58y |
+| LXY的Ai百货 | 链动小铺 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1470 | 代充 | 30天 | 30 | https://aiprice.club/market/shop/ldxp-9zv1izho |
 | 小咪AI批发 | 链动小铺 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1470 | 代充 | 30天 | 30 | https://aiprice.club/market/shop/ldxp-gj95g47w |
+| 团团店铺 | 链动小铺 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1470 | 代充 | 30天 | 30 | https://aiprice.club/market/shop/ldxp-9chtn3oq |
+| 土豆AI批发 | 链动小铺 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1470 | 代充 | 30天 | 30 | https://aiprice.club/market/shop/ldxp-ng2rz58y |
 | 水水ai小铺 | 16688 | 【卡冲官方充值】Claude max20x | ¥1472 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-ss11 |
 | 小克王国 | 16688 | 【卡冲官方充值】Claude max20x | ¥1481 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-littlek |
 | 奶小崽专卖小铺 | 16688 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1484 | 代充 | 30天 | 21 | https://aiprice.club/market/shop/16688-lccd |
@@ -75,27 +75,27 @@ AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常
 | open科技 | 16688 | 【卡冲官方充值】Claude max20x | ¥1495 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-abc123 |
 | 咪咪AI小铺 | 链动小铺 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1498 | 代充 | 30天 | 30 | https://aiprice.club/market/shop/ldxp-ujfekshb |
 | 速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有 | 16688 | 【卡冲官方充值】Claude max20x | ¥1520 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-susuai |
-| Tl源头 诚招代理:T1108 | 16688 | 【卡冲官方充值】Claude max20x | ¥1523 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s21108 |
 | 栗子AI代充 | 16688 | 【卡冲官方充值】Claude max20x | ¥1523 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s376329 |
+| Tl源头 诚招代理:T1108 | 16688 | 【卡冲官方充值】Claude max20x | ¥1523 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s21108 |
 | 麦当蟹AI | 链动小铺 | Claude 20X【质保订阅】（IOS 渠道正价代充） | ¥1529 | 代充 | 全程 | 1092 | https://aiprice.club/market/shop/ldxp-5ab1ga53 |
 | 与世隔绝的AI小店 | 链动小铺 | Claude 20X【质保订阅】（IOS 渠道正价代充） | ¥1529 | 代充 | 全程 | 1092 | https://aiprice.club/market/shop/ldxp-luoerl |
 | 有求必应的打工人 | 16688 | 【卡冲官方充值】Claude max20x | ¥1530 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s237447 |
-| 雪米AI | 链动小铺 | Claude 20X【质保订阅】（IOS 渠道正价代充）｜雪米AI现货 | ¥1533 | 代充 | 全程 | 1092 | https://aiprice.club/market/shop/ldxp-snowpeak |
 | Ai之家 | 16688 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1540 | 代充 | 30天 | 21 | https://aiprice.club/market/shop/16688-s531753 |
 | 吴帅的仙窍 | 链动小铺 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1540 | 代充 | 30天 | 30 | https://aiprice.club/market/shop/ldxp-nbl3s25s |
 | 壹号铺 | 16688 | 【质保30天订阅】Claude20x IOS官方充值 下单前看说明！ | ¥1540 | 代充 | 30天 | 21 | https://aiprice.club/market/shop/16688-yihaopu |
 | 老冯Ai小店 | 链动小铺 | Claude 20X【质保订阅】（IOS 渠道正价代充） | ¥1548 | 代充 | 全程 | 1092 | https://aiprice.club/market/shop/ldxp-laofeng |
 | 土豆AI批发 | 16688 | 【卡冲官方充值】Claude max20x | ¥1550 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s10096 |
+| 何春秋的仙窍 | 链动小铺 | claude ultra 20x成品号 随机地区支付方式（质保首登无其它任何质保） | ¥1550 | 成品号 | 首登 | 80 | https://aiprice.club/market/shop/ldxp-w7htuuwa |
 | 低价AI代冲✅ 质询进群联系管理员1003186080 | 16688 | 【卡冲官方充值】Claude max20x | ¥1550 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s162540 |
-| 柳贯一的仙窍 | 链动小铺 | claude ultra 20x成品号 随机地区支付方式（质保首登无其它任何质保） | ¥1550 | 成品号 | 首登 | 80 | https://aiprice.club/market/shop/ldxp-ovpcrmua |
 | 幽羊 AI | 链动小铺 | Claude 20X【质保订阅】（IOS 渠道正价代充） | ¥1558 | 代充 | 全程 | 1092 | https://aiprice.club/market/shop/ldxp-z65qs0qg |
 | shop.novelforge.cn | 独立站 | Claude Max 20X 卡冲充值 | ¥1560 | 代充 | — | 1 | https://aiprice.club/market/shop/shop-novelforge-cn |
-| 棉被的ai小铺 | 链动小铺 | Claude Max 20x 正规IOS渠道代充（质保订阅） | ¥1569 | 代充 | 全程 | 1092 | https://aiprice.club/market/shop/ldxp-cg7lq4ar |
+| 雪米AI | 链动小铺 | Claude 20X【质保订阅】（IOS 渠道正价代充）｜雪米AI现货 | ¥1573 | 代充 | 全程 | 1092 | https://aiprice.club/market/shop/ldxp-snowpeak |
 | AI小铺（源头直供，代理对接 99） | 链动小铺 | Claude 20X 质保订阅｜IOS渠道正价代充 | ¥1574 | 代充 | 全程 | 1092 | https://aiprice.club/market/shop/ldxp-chatgpt-ai |
 | Alexander | 链动小铺 | Claude 20X【质保订阅】（IOS 渠道正价代充） | ¥1578 | 代充 | 全程 | 1092 | https://aiprice.club/market/shop/ldxp-a527dvfs |
 | AI小铺 | 16688 | 【卡冲官方充值】Claude max20x | ¥1588 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s992287 |
 | Tora-雪诺AI代购娘小铺 | 链动小铺 | 质保订阅-Claude Max 20x 200刀 代充 | ¥1590 | 代充 | 全程 | 975 | https://aiprice.club/market/shop/ldxp-tora |
 | 低价AI会员订阅，帮您省钱 | 16688 | Claude ultra 20X成品号，正价订阅，质保订阅和首登，不质保封号 | ¥1590 | 成品号 | 无质保 | 30 | https://aiprice.club/market/shop/16688-aizuidijia |
+| 一梦AI货源 招代理 对接吗yimeng | 16688 | 【卡冲官方充值】Claude max20x | ¥1595 | 代充 | — | 99 | https://aiprice.club/market/shop/16688-s104052 |
 
 实时现货库存核验、防坑筛选与购买直达入口：https://aiprice.club/market/category/claude-max-20x
 
