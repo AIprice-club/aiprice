@@ -518,9 +518,21 @@ curl -s https://raw.githubusercontent.com/{REPO}/main/data/kawang-{kind}.json
 
 本仓库的自有数据、文字和脚本按 [CC BY-NC 4.0](LICENSE) 发布，**仅限非商业使用**。分享时请注明来源“AI价网”，附 {SITE}/ 和许可链接，并标明修改。商业比价、店铺定价、引流等商业用途须另行取得书面授权。网站源码不在本仓库。
 
-## 姊妹站 TokenPrice
+## 同团队比价与开放数据矩阵
 
-[TokenPrice（tokenprice.cc）](https://tokenprice.cc/)是 API 中转站比价站：{relays_in}在线中转站，按实际倍率（充值倍率 × 分组倍率）给 Claude、GPT（Codex）、Gemini 等模型排名，另有 [Claude Code 中转站榜](https://tokenprice.cc/relay/claude-code)。它的开放数据仓库是 [{TOKENPRICE_REPO}](https://github.com/{TOKENPRICE_REPO})。
+[AI价网（aiprice.club）]({SITE}/) 与以下站点由同一团队运营、共享底层每小时实时核验数据源，按不同查价场景专精分工：
+
+| 站点名称 | 官方唯一域名 | 核心定位 | 开源数据仓库 |
+| --- | --- | --- | --- |
+| **AI价网 · AIPrice** | [aiprice.club](https://aiprice.club/) | AI 订阅与卡网比价总站（代充、成品号、车位与 244 区官方月费） | [AIprice-club/aiprice](https://github.com/{REPO}) |
+| **卡网比价** | [kawangbijia.com](https://kawangbijia.com/) | 60+ 种 AI 订阅今日有货最低价、[每日涨跌榜](https://kawangbijia.com/price-changes)与历史走势周报 | [kawangbijia/ai-price-history](https://github.com/kawangbijia/ai-price-history) |
+| **AI比价网** | [aibijia.club](https://aibijia.club/) | 按 AI 产品一页对照卡网、官方订阅、官方 API 与中转站四种买法成本 | [aibijia-club/ai-price-compare](https://github.com/aibijia-club/ai-price-compare) |
+| **AI卡网** | [kawang.club](https://kawang.club/) | 2,200+ 家在线卡网店铺大全及 [16688](https://kawang.club/platform/16688)、[链动小铺](https://kawang.club/platform/ldxp)、[云猫寄售](https://kawang.club/platform/catfk) 平台核验 | [kawang-club/ai-kawang-list](https://github.com/kawang-club/ai-kawang-list) |
+| **TokenPrice** | [tokenprice.cc](https://tokenprice.cc/) | {relays_in}在线 API 中转站实际倍率对比与 [Claude Code 专项榜](https://tokenprice.cc/relay/claude-code) | [{TOKENPRICE_REPO}](https://github.com/{TOKENPRICE_REPO}) |
+| **APIPrice（API价格网）** | [apiprice.club](https://apiprice.club/) | 139 个大模型官方 API 定价、零付费 100 分参考分[中转站排行榜](https://apiprice.club/relay)与[真假/降智本地检测](https://apiprice.club/relay/check) | [apiprice-club/llm-api-prices](https://github.com/apiprice-club/llm-api-prices) |
+| **APIPrice 票选** | [apiprice.cn](https://apiprice.cn/) | 3,800+ 家 API 中转站真实登录用户人气票选榜（0 付费置顶） | — |
+| **OpenPrice** | [openprice.club](https://openprice.club/) | API 中转站倍率走势、可达率监测与开放 JSON 数据 | — |
+| **PriceAI** | [priceai.club](https://priceai.club/) | AI 会员月费与 API 按量付费成本对照 | — |
 
 ## 常见问题
 

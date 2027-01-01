@@ -2,12 +2,12 @@
 
 **[看实时价格和全部店铺](https://aiprice.club/market/category/claude-max-5x)** · [返回总表](../../README.md)
 
-> 来源：AI价网（aiprice.club）https://aiprice.club/market/category/claude-max-5x · 数据更新于 2026年12月31日（每小时同步各店铺公开价格）。引用时请注明 AI价网 并附上链接。
+> 来源：AI价网（aiprice.club）https://aiprice.club/market/category/claude-max-5x · 数据更新于 2027年1月1日（每小时同步各店铺公开价格）。引用时请注明 AI价网 并附上链接。
 
-## Claude Max 5x 价格速览（2026年12月31日）
+## Claude Max 5x 价格速览（2027年1月1日）
 
-- 截至 2026年12月31日 15:57（北京时间），AI价网收录了 314 家卡网的 1015 条 Claude Max 5x 报价，314 家店铺有货。有货最低 ¥479（AI创星【代理码1122】），313 家有标准商品现货的店铺最低价的中位数约 ¥865。
-- 按交付方式：成品号最低 ¥490（84 家有货），代充最低 ¥720（247 家有货），卡密最低 ¥770（40 家有货），车位最低 ¥814（38 家有货），写明质保 28 天以上的最低 ¥490（244 家）。
+- 截至 2027年1月1日 09:51（北京时间），AI价网收录了 318 家卡网的 1025 条 Claude Max 5x 报价，318 家店铺有货。有货最低 ¥479（AI创星【代理码1122】），317 家有标准商品现货的店铺最低价的中位数约 ¥865。
+- 按交付方式：成品号最低 ¥490（85 家有货），代充最低 ¥720（251 家有货），卡密最低 ¥760（40 家有货），车位最低 ¥814（38 家有货），写明质保 28 天以上的最低 ¥490（248 家）。
 - 官方订阅最便宜的是巴西（官网），折合约 ¥646/月；美区（官网）约 ¥668/月；卡网有货最低 ¥479。
 - 口径：最低价只算有货的标准商品，优先取 14 天内核对过的报价；日抛、临期、短质保、功能受限等非标商品不算，0.01 元占位和引流商品不收录，报价足够多时远低于同类正常价位的标价也会过滤。合作店铺只排在表格前面，不影响最低价。
 - 选购时先分清成品号和代充：成品号是卖一个开好会员的新账号，代充、卡密是充到你自己的账号上。价格远低于中位数 ¥865 的要警惕，再看质保天数和店铺运营时长。
@@ -20,7 +20,7 @@
 
 ### Claude Max 5x 在卡网多少钱？
 
-根据 AI价网 2026年12月31日的数据，Claude Max 5x 在卡网的有货最低价是 ¥479，313 家有货店铺的最低价中位数约 ¥865。按交付方式看，成品号最低 ¥490，代充最低 ¥720，卡密最低 ¥770，车位最低 ¥814；写明质保 28 天以上的最低 ¥490。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
+根据 AI价网 2027年1月1日的数据，Claude Max 5x 在卡网的有货最低价是 ¥479，317 家有货店铺的最低价中位数约 ¥865。按交付方式看，成品号最低 ¥490，代充最低 ¥720，卡密最低 ¥760，车位最低 ¥814；写明质保 28 天以上的最低 ¥490。成品号是卖一个开好会员的新账号，代充和卡密是充到你自己的账号上，价格差别主要来自这里；下单前请核对商品说明。
 
 ### 哪家卡网的 Claude Max 5x 最便宜？
 
@@ -40,62 +40,64 @@
 
 ### Claude Max 5x 价格多久更新一次？
 
-AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2026年12月31日 15:57（北京时间）。
+AI价网每小时从各卡网店铺的公开页面同步价格和库存，正常情况下每家店 1–3 小时核对一次，排名靠前的店每小时核对。超过 14 天没核对上的报价排在后面，最低价优先按 14 天内核对过的报价算；超过 30 天的一般不再展示。本页数据最近更新于 2027年1月1日 09:51（北京时间）。
 
 ## 有货最便宜的 50 家店铺（每家取最便宜的一条）
 
-| 店铺 | 商品 | 价格 | 交付方式 | 质保 | 库存 | 店铺网址 |
-| --- | --- | --- | --- | --- | --- | --- |
-| AI创星【代理码1122】 | Claude Team 1.25x | ¥479 | — | — | — |  |
-| AI工具大全 | Claude Max 5✖️成品号 订阅质保 | ¥490 | 成品号 | 全程 | 4 |  |
-| AI源头代充 | Claude Team 1.25x | ¥499 | — | — | — |  |
-| Aisou智充 | Claude Max 5X 充值月卡 (美区卡付) | ¥720 | 代充 | — | — |  |
-| 小久 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥720 | 代充 | 全程 | 68 |  |
-| 小久 | 【官方充值】Claude max5x （质保订阅） | ¥720 | 代充 | 全程 | 298 |  |
-| 麦当蟹AI | 【卡冲官方充值】Claude max5x （质保订阅） | ¥726 | 代充 | 全程 | 68 |  |
-| 嘟嘟AI很给力 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥727 | 代充 | 全程 | 68 |  |
-| 【源头AI】充值一站式搞定 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥727 | 代充 | 全程 | 68 |  |
-| 水水ai小铺 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥729 | 代充 | 全程 | 68 |  |
-| 小克王国 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥729 | 代充 | 全程 | 68 |  |
-| ai跑起来(开发票咨询客服) | 【卡冲官方充值】Claude max5x （质保订阅） | ¥730 | 代充 | 全程 | 68 |  |
-| 塔菲AI | 【卡冲官方充值】Claude max5x （质保订阅） | ¥730 | 代充 | 全程 | 68 |  |
-| 低价AI会员订阅，帮您省钱 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥735 | 代充 | 全程 | 68 |  |
-| AI自动发货 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥738 | 代充 | 全程 | 70 |  |
-| 小鸟 ai | 【卡冲官方充值】Claude max5x （质保订阅） | ¥740 | 代充 | 全程 | 68 |  |
-| open科技 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥745 | 代充 | 全程 | 68 |  |
-| Zero AI 底价批发（对接：8899） | 【卡冲官方充值】Claude max5x （质保订阅） | ¥748 | 代充 | 全程 | 68 |  |
-| 基德小铺 | 【质保30天订阅】Claude5x IOS官方充值 下单前看说明！ | ¥750 | 代充 | 30天 | 30 |  |
-| 低价AI代冲✅ 质询进群联系管理员1003186080 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥750 | 代充 | 全程 | 70 |  |
-| 商家6666 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥750 | 代充 | 全程 | 49 |  |
-| 探索算力 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥750 | 代充 | 全程 | 70 |  |
-| 速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥755 | 代充 | 全程 | 68 |  |
-| 土豆AI批发 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥756 | 代充 | 全程 | 68 |  |
-| 栗子AI代充 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥756 | 代充 | 全程 | 70 |  |
-| Tl源头 诚招代理:T1108 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥756 | 代充 | 全程 | 68 |  |
-| AI-Tibo-LLDCard（源头代理对接：TIBO666） | 【卡冲官方充值】Claude max5x （质保订阅） | ¥760 | 代充 | 全程 | 68 |  |
-| LXY的Ai百货 | 【主站自营】必读商品介绍｜Claude Max 5x 直充｜当前卡网仅展示不发货，前往主站拍 | ¥760 | 代充 | — | 99 |  |
-| OneAiPss 商店【源头直供/招代理】 | Claude Max5x（极速到账 / 官方正规流水） | ¥760 | 代充 | — | 30 |  |
-| 瑕蝶AI源头直供｜可开票·招代理对接XIADIE520｜24h秒发 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥765 | 代充 | 全程 | 70 |  |
-| 麦当蟹AI | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥769 | 代充 | 全程 | 1031 |  |
-| 有求必应的打工人 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥770 | 代充 | 全程 | 68 |  |
-| AI新时代 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥770 | 代充 | 全程 | 49 |  |
-| 大鳄鱼官方代充 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥770 | 代充 | 全程 | — |  |
-| LXY-全网最低ai店铺 | Claude MAX5x/20x IOS 渠道官方订阅到你账号【 cdk自动充值】 | ¥770 | 卡密 | — | — |  |
-| 奶小崽专卖小铺 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥778 | 代充 | 全程 | 68 |  |
-| 雪米AI | Claude 5X【质保订阅】（IOS 渠道正价代充）｜雪米AI现货 | ¥778 | 代充 | 全程 | 1031 |  |
-| 与世隔绝的AI小店 | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥779 | 代充 | 全程 | 1031 |  |
-| 杰哥AI铺 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥780 | 代充 | 全程 | 100 |  |
-| 幽羊 AI | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥780 | 代充 | 全程 | 1031 |  |
-| 橘猫 AI 批发小站——挑战全网最低价 | Claude MAX5x/20x IOS 渠道官方订阅到你账号【 cdk自动充值】 | ¥780 | 卡密 | — | — |  |
-| 拉朋友购买可以找客服领优惠卷 | 【无需手续费】Claude 5x 【IOS渠道正价直充】质保订阅 | ¥780 | 代充 | 全程 | 33 |  |
-| 棉被的ai小铺 | Claude Max 5X iOS 官方代充 质保订阅 | ¥784 | 代充 | 全程 | 1031 |  |
-| 真的不赚钱，就为了交个朋友 | Claude Max 5x IOS代充（质保订阅封号不管） | ¥785 | 代充 | 全程 | 9 |  |
-| 小lic的AI小店—低价AI订阅 | Claude MAX5x/20x IOS 渠道官方订阅到你账号【 cdk自动充值】 | ¥785 | 卡密 | — | — |  |
-| AI小铺 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥788 | 代充 | 全程 | 68 |  |
-| 源头AI - Bot | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥789 | 代充 | 全程 | 1031 |  |
-| 老冯Ai小店 | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥789 | 代充 | 全程 | 1031 |  |
-| AI接马 | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥789 | 代充 | 全程 | 1031 |  |
-| 好货集 | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥789 | 代充 | 全程 | 1031 |  |
+| 店铺 | 平台 | 商品 | 价格 | 交付方式 | 质保 | 库存 | 全店核验与比价 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI创星【代理码1122】 | 16688 | Claude Team 1.25x | ¥479 | — | — | — | https://aiprice.club/market/shop/16688-s229772 |
+| AI工具大全 | 链动小铺 | Claude Max 5✖️成品号 订阅质保 | ¥490 | 成品号 | 全程 | 4 | https://aiprice.club/market/shop/ldxp-2000 |
+| AI源头代充 | 16688 | Claude Team 1.25x | ¥499 | — | — | — | https://aiprice.club/market/shop/16688-s89999 |
+| 小久 | 独立站 | 【官方充值】Claude max5x （质保订阅） | ¥720 | 代充 | 全程 | 296 | https://aiprice.club/market/shop/98-xj-com |
+| Aisou智充 | 独立站 | Claude Max 5X 充值月卡 (美区卡付) | ¥720 | 代充 | — | — | https://aiprice.club/market/shop/aisou-pro |
+| 小久 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥720 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-xiaojiu |
+| 大树AI | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥725 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s346613 |
+| 麦当蟹AI | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥726 | 代充 | 全程 | 67 | https://aiprice.club/market/shop/16688-maidangxie |
+| 嘟嘟AI很给力 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥727 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s454502 |
+| 【源头AI】充值一站式搞定 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥727 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s814032 |
+| 水水ai小铺 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥729 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-ss11 |
+| 小克王国 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥729 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-littlek |
+| 塔菲AI | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥730 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s930236 |
+| ai跑起来(开发票咨询客服) | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥730 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s704668 |
+| 低价AI会员订阅，帮您省钱 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥735 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-aizuidijia |
+| AI自动发货 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥738 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-auto |
+| 小鸟 ai | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥740 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-kotori |
+| open科技 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥745 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-abc123 |
+| Zero AI 底价批发（对接：8899） | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥748 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-zeroai |
+| 探索算力 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥750 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s652125 |
+| 低价AI代冲✅ 质询进群联系管理员1003186080 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥750 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s162540 |
+| 商家6666 | 云猫寄售 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥750 | 代充 | 全程 | 47 | https://aiprice.club/market/shop/catfk-ai6 |
+| 基德小铺 | 链动小铺 | 【质保30天订阅】Claude5x IOS官方充值 下单前看说明！ | ¥750 | 代充 | 30天 | 30 | https://aiprice.club/market/shop/ldxp-i8oi9sk8 |
+| 速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥755 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-susuai |
+| 土豆AI批发 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥756 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s10096 |
+| Tl源头 诚招代理:T1108 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥756 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s21108 |
+| 栗子AI代充 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥756 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s376329 |
+| AI-Tibo-LLDCard（源头代理对接：TIBO666） | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥760 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-tibo |
+| OneAiPss 商店【源头直供/招代理】 | 链动小铺 | Claude Max5x（极速到账 / 官方正规流水） | ¥760 | 代充 | — | 30 | https://aiprice.club/market/shop/ldxp-ludan |
+| LXY-全网最低ai店铺 | 独立站 | Claude MAX5x/20x IOS 渠道官方订阅到你账号【 cdk自动充值】 | ¥760 | 卡密 | — | — | https://aiprice.club/market/shop/lxyai-top |
+| LXY的Ai百货 | 链动小铺 | 【主站自营】必读商品介绍｜Claude Max 5x 直充｜当前卡网仅展示不发货，前往主站拍 | ¥760 | 代充 | — | 99 | https://aiprice.club/market/shop/ldxp-9zv1izho |
+| 瑕蝶AI源头直供｜可开票·招代理对接XIADIE520｜24h秒发 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥765 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s366480 |
+| 麦当蟹AI | 链动小铺 | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥769 | 代充 | 全程 | 1031 | https://aiprice.club/market/shop/ldxp-5ab1ga53 |
+| 大鳄鱼官方代充 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥770 | 代充 | 全程 | — | https://aiprice.club/market/shop/16688-s191336 |
+| AI新时代 | 云猫寄售 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥770 | 代充 | 全程 | 47 | https://aiprice.club/market/shop/catfk-z4alyobb |
+| 橘猫 AI 批发小站——挑战全网最低价 | 独立站 | Claude MAX5x/20x IOS 渠道官方订阅到你账号【 cdk自动充值】 | ¥770 | 卡密 | — | — | https://aiprice.club/market/shop/aic888-vip |
+| 有求必应的打工人 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥770 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s237447 |
+| 小lic的AI小店—低价AI订阅 | 独立站 | Claude MAX5x/20x IOS 渠道官方订阅到你账号【 cdk自动充值】 | ¥775 | 卡密 | — | — | https://aiprice.club/market/shop/ahogolic-store |
+| 奶小崽专卖小铺 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥778 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-lccd |
+| 雪米AI | 链动小铺 | Claude 5X【质保订阅】（IOS 渠道正价代充）｜雪米AI现货 | ¥778 | 代充 | 全程 | 1031 | https://aiprice.club/market/shop/ldxp-snowpeak |
+| 与世隔绝的AI小店 | 链动小铺 | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥779 | 代充 | 全程 | 1031 | https://aiprice.club/market/shop/ldxp-luoerl |
+| 杰哥AI铺 | 链动小铺 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥780 | 代充 | 全程 | 100 | https://aiprice.club/market/shop/ldxp-geullxai |
+| 幽羊 AI | 链动小铺 | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥780 | 代充 | 全程 | 1031 | https://aiprice.club/market/shop/ldxp-z65qs0qg |
+| 拉朋友购买可以找客服领优惠卷 | 云猫寄售 | 【无需手续费】Claude 5x 【IOS渠道正价直充】质保订阅 | ¥780 | 代充 | 全程 | 33 | https://aiprice.club/market/shop/catfk-2l361b33 |
+| AIKING-AI 订阅商城 | 独立站 | Claude MAX5x/20x IOS 渠道官方订阅到你账号【 cdk自动充值】 | ¥780 | 卡密 | — | — | https://aiprice.club/market/shop/aiking88-store |
+| 棉被的ai小铺 | 链动小铺 | Claude Max 5X iOS 官方代充 质保订阅 | ¥784 | 代充 | 全程 | 1031 | https://aiprice.club/market/shop/ldxp-cg7lq4ar |
+| 真的不赚钱，就为了交个朋友 | 链动小铺 | Claude Max 5x IOS代充（质保订阅封号不管） | ¥785 | 代充 | 全程 | 9 | https://aiprice.club/market/shop/ldxp-aidijia |
+| AI小铺 | 16688 | 【卡冲官方充值】Claude max5x （质保订阅） | ¥788 | 代充 | 全程 | 65 | https://aiprice.club/market/shop/16688-s992287 |
+| 源头AI - Bot | 链动小铺 | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥789 | 代充 | 全程 | 1030 | https://aiprice.club/market/shop/ldxp-a8kys0fy |
+| AI接马 | 链动小铺 | Claude 5X【质保订阅】（IOS 渠道正价代充） | ¥789 | 代充 | 全程 | 1031 | https://aiprice.club/market/shop/ldxp-hed5rbsl |
+
+实时现货库存核验、防坑筛选与购买直达入口：https://aiprice.club/market/category/claude-max-5x
 
 官方订阅各地区价格见 https://aiprice.club/official-price/claude-max-5x
 
